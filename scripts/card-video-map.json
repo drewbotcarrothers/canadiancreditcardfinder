@@ -772,6 +772,16 @@
         "td-aeroplan-visa-infinite-card",
         "scotiabank-gold-american-express-card"
       ]
+    },
+    "FgUwSSRavNw": {
+      "cards": [
+        "mbna-rewards-world-elite-mastercard",
+        "amazon-ca-rewards-mastercard",
+        "mbna-smart-cash-platinum-plus-mastercard",
+        "mbna-true-line-gold-mastercard"
+      ],
+      "kind": "best-of",
+      "description": "MBNA's four main credit cards compared: points, Amazon rewards, no-fee cash back and a low-rate option, with the fee, rate and who each one fits."
     }
   },
   "skip": {
