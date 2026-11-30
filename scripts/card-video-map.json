@@ -772,6 +772,14 @@
         "td-aeroplan-visa-infinite-card",
         "scotiabank-gold-american-express-card"
       ]
+    },
+    "dK5uMnmo7sc": {
+      "cards": [
+        "pc-world-elite-mastercard",
+        "triangle-world-elite-mastercard"
+      ],
+      "kind": "head-to-head",
+      "description": "PC World Elite vs Triangle World Elite: two free 3% grocery cards, and where the store restrictions decide the winner."
     }
   },
   "skip": {
