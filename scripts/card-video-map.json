@@ -780,6 +780,14 @@
       ],
       "kind": "head-to-head",
       "description": "PC World Elite vs Triangle World Elite: two free 3% grocery cards, and where the store restrictions decide the winner."
+    },
+    "ulRl-iTspJg": {
+      "cards": [
+        "rogers-red-world-elite-mastercard",
+        "brim-world-elite-mastercard"
+      ],
+      "kind": "head-to-head",
+      "description": "Rogers Red World Elite vs Brim World Elite: does Rogers' 3% in U.S. dollars survive its 2.5% foreign fee, or does Brim's lower fee and stronger travel insurance win for spending abroad?"
     }
   },
   "skip": {
