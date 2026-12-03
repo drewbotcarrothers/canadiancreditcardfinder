@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import CardVideos from '../../components/CardVideos.astro';
 import CardGrid from '../../components/CardGrid';
 import HubLinks from '../../components/HubLinks.astro';
 import RelatedGuide from '../../components/RelatedGuide.astro';
@@ -289,6 +290,10 @@ const jsonLd = [collectionJsonLd, faqJsonLd].filter(Boolean);
         </div>
 
         <CardGrid client:load cards={hubCards} />
+
+        <div class="mt-12 max-w-4xl">
+            <CardVideos path={`/issuer/${issuer}/`} />
+        </div>
 
         {
             faqs.length > 0 && (
