@@ -224,6 +224,7 @@ def main() -> None:
             'description': m.get('description') or short_description(sn.get('description', '')),
             'kind': m.get('kind', 'review'),
             '_auto_desc': not m.get('description'),
+            **({'pages': m['pages']} if m.get('pages') else {}),
         })
 
     for vid in mapped:

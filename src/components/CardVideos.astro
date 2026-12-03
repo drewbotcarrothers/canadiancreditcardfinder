@@ -12,16 +12,20 @@ import {
     buildVideoObjectJsonLd,
     formatDuration,
     getVideosForCard,
+    getVideosForPage,
     youtubeThumbnail,
     youtubeWatchUrl,
 } from '../lib/cardVideos';
 
 interface Props {
-    slug: string;
+    /** Card slug (card pages). */
+    slug?: string;
+    /** Site path with trailing slash (hub, guide or issuer pages), e.g. /best/travel/. */
+    path?: string;
 }
 
-const { slug } = Astro.props;
-const videos = getVideosForCard(slug);
+const { slug, path } = Astro.props;
+const videos = slug ? getVideosForCard(slug) : path ? getVideosForPage(path) : [];
 const buildTime = Date.now();
 const items = videos.map((video) => ({
     video,
@@ -46,7 +50,7 @@ const jsonLd = items.filter((item) => item.live).map((item) => buildVideoObjectJ
     <section
         id="card-videos"
         class="mb-8 space-y-8"
-        aria-label="Videos about this card"
+        aria-label={slug ? 'Videos about this card' : 'Videos about this topic'}
         data-card-videos
         hidden={!anyLive}
         data-publish-at={!anyLive ? earliestScheduled : undefined}
@@ -98,7 +102,7 @@ const jsonLd = items.filter((item) => item.live).map((item) => buildVideoObjectJ
                 <div class="mt-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-sm">
                     <p class="text-gray-500">
                         Published {published}{duration && <> · {duration}</>}. Offers and rates may have
-                        changed since recording; check the details above.
+                        changed since recording; check the details {slug ? 'above' : 'on this page'}.
                     </p>
                     <a
                         href={youtubeWatchUrl(video.videoId)}

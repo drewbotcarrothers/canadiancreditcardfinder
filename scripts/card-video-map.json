@@ -1,5 +1,5 @@
 {
-  "_doc": "Manual video -> card mapping for scripts/sync_card_videos.py. Only long-form videos listed under 'videos' are embedded. Single-card review -> that card; head-to-head -> both cards; roundup/persona -> only the clear main picks (max ~4). Unknown/unsure videos go under 'skip' with a reason. Optional per-video keys: 'description' (short blurb override), 'title' (display-title override). Card slugs are validated against the live card sheet. Merge-safe: the sync never drops a video that is already embedded; to take one off the site, list it under 'remove' as {\"<videoId>\": \"reason\"}.",
+  "_doc": "Manual video -> card mapping for scripts/sync_card_videos.py. Only long-form videos listed under 'videos' are embedded. Single-card review -> that card; head-to-head -> both cards; roundup/persona -> only the clear main picks (max ~4). Unknown/unsure videos go under 'skip' with a reason. Optional per-video keys: 'description' (short blurb override), 'title' (display-title override). Card slugs are validated against the live card sheet. Merge-safe: the sync never drops a video that is already embedded; to take one off the site, list it under 'remove' as {\"<videoId>\": \"reason\"}. Optional per-video key 'pages': site paths (e.g. /best/travel/, /guides/<slug>/, /issuer/<slug>/) where the same video is also embedded; max 3 videos per page, newest first.",
   "videos": {
     "iDF-WmTz7pM": {
       "cards": [
@@ -9,7 +9,10 @@
         "td-rewards-visa-card"
       ],
       "kind": "offers",
-      "description": "Four TD credit cards ranked by welcome offer value, with the spend target, annual fee and who each one fits."
+      "description": "Four TD credit cards ranked by welcome offer value, with the spend target, annual fee and who each one fits.",
+      "pages": [
+        "/issuer/td/"
+      ]
     },
     "HyiTOhFK3jM": {
       "cards": [
@@ -20,7 +23,10 @@
       ],
       "kind": "best-of",
       "note": "5 picks in the video; Rogers Red World Elite (#5, Rogers customers) left off to respect the ~4-card cap.",
-      "description": "The best no annual fee credit cards in Canada still pull their weight: picks for custom categories, everyday cash back, Sobeys shoppers and Loblaw shoppers, all with a true $0 annual fee."
+      "description": "The best no annual fee credit cards in Canada still pull their weight: picks for custom categories, everyday cash back, Sobeys shoppers and Loblaw shoppers, all with a true $0 annual fee.",
+      "pages": [
+        "/best/no-annual-fee/"
+      ]
     },
     "pScfN6Ew-1s": {
       "cards": [
@@ -30,7 +36,10 @@
       ],
       "kind": "guide",
       "note": "Guide explainer (year-two test): the 3 premium cards are the main worked examples; the mid-fee alternatives (Passport VI, Dividend VI) are only name-checked and not mapped.",
-      "description": "Are premium credit cards worth the annual fee in Canada? The year-two test: keep a $599 or $799 card only if the perks you'd actually use beat the fee after the welcome bonus is gone."
+      "description": "Are premium credit cards worth the annual fee in Canada? The year-two test: keep a $599 or $799 card only if the perks you'd actually use beat the fee after the welcome bonus is gone.",
+      "pages": [
+        "/guides/are-premium-credit-cards-worth-it-canada/"
+      ]
     },
     "8dGbhNKbd0A": {
       "cards": [
@@ -48,14 +57,20 @@
       ],
       "kind": "best-of",
       "note": "5 picks in the video; Amex Gold Rewards (#5, 'points & travel perks', only 2x grocery) left off to respect the ~4-card cap; the Gold page already gets the Cobalt vs Gold video.",
-      "description": "The best grocery credit card in Canada is the one your supermarket accepts: picks for Loblaw banners, any Visa or Mastercard grocer, and stand-alone grocers that take Amex."
+      "description": "The best grocery credit card in Canada is the one your supermarket accepts: picks for Loblaw banners, any Visa or Mastercard grocer, and stand-alone grocers that take Amex.",
+      "pages": [
+        "/best/groceries/"
+      ]
     },
     "VFFQ5dZIT9U": {
       "cards": [
         "american-express-cobalt-card",
         "american-express-gold-rewards-card"
       ],
-      "kind": "head-to-head"
+      "kind": "head-to-head",
+      "pages": [
+        "/guides/amex-cobalt-vs-gold-rewards/"
+      ]
     },
     "RRCgr8r2kyQ": {
       "cards": [
@@ -64,7 +79,10 @@
         "scotiabank-passport-visa-infinite-card"
       ],
       "kind": "persona",
-      "note": "Family stack: the 3 'jobs' cards are the main picks; the optional travel card chapter is not mapped."
+      "note": "Family stack: the 3 'jobs' cards are the main picks; the optional travel card chapter is not mapped.",
+      "pages": [
+        "/best/groceries/"
+      ]
     },
     "ZNuvrkUNJaQ": {
       "cards": [
@@ -501,7 +519,10 @@
         "scotiabank-passport-visa-infinite-privilege-card"
       ],
       "kind": "best-of",
-      "description": "Best travel credit cards in Canada for 2026: pick by airline program — Aeroplan, WestJet, Porter or Scene+ — with fees, earn rates and who each card fits."
+      "description": "Best travel credit cards in Canada for 2026: pick by airline program — Aeroplan, WestJet, Porter or Scene+ — with fees, earn rates and who each card fits.",
+      "pages": [
+        "/best/travel/"
+      ]
     },
     "v9IkUYTTPyE": {
       "cards": [
@@ -519,7 +540,10 @@
       ],
       "kind": "guide",
       "note": "Guide explainer: the 3 mid-fee travel cards (one per points currency) are the main worked examples.",
-      "description": "How to choose a travel credit card in Canada: start with the points you'll actually redeem (Aeroplan, Avion or Scene+), count your trips, price foreign transaction fees and read the insurance certificate."
+      "description": "How to choose a travel credit card in Canada: start with the points you'll actually redeem (Aeroplan, Avion or Scene+), count your trips, price foreign transaction fees and read the insurance certificate.",
+      "pages": [
+        "/guides/how-to-choose-travel-credit-card-canada/"
+      ]
     },
     "iJNnQDhmwBI": {
       "cards": [
@@ -529,7 +553,10 @@
         "scotiabank-american-express-card-for-students"
       ],
       "kind": "best-of",
-      "description": "The best student credit cards in Canada with a $0 annual fee: picks for grocery cash back, a Visa that earns Scene+, everyday cash back with a welcome offer, and higher Scene+ earn if your campus takes Amex."
+      "description": "The best student credit cards in Canada with a $0 annual fee: picks for grocery cash back, a Visa that earns Scene+, everyday cash back with a welcome offer, and higher Scene+ earn if your campus takes Amex.",
+      "pages": [
+        "/best/students/"
+      ]
     },
     "cTdSgs5yyEQ": {
       "cards": [
@@ -539,7 +566,10 @@
         "rbc-ion-plus-visa"
       ],
       "kind": "offers",
-      "description": "RBC credit cards ranked by welcome offer (October 2026): Avion Visa Infinite, WestJet RBC World Elite, Cash Back Preferred World Elite and ION+ Visa, with the spend target, annual fee and who each one fits."
+      "description": "RBC credit cards ranked by welcome offer (October 2026): Avion Visa Infinite, WestJet RBC World Elite, Cash Back Preferred World Elite and ION+ Visa, with the spend target, annual fee and who each one fits.",
+      "pages": [
+        "/issuer/rbc/"
+      ]
     },
     "BD4qYHIqY2g": {
       "cards": [
@@ -550,7 +580,10 @@
       ],
       "kind": "persona",
       "note": "Frequent traveller stack: 4 slots (points earner, $0 backup, no-FX card, optional Aeroplan card); all 4 are the video's picks.",
-      "description": "A frequent traveller credit card stack for Canada: one points earner, a $0 backup, a no foreign transaction fee card and an optional Aeroplan card, with no wasted annual fees."
+      "description": "A frequent traveller credit card stack for Canada: one points earner, a $0 backup, a no foreign transaction fee card and an optional Aeroplan card, with no wasted annual fees.",
+      "pages": [
+        "/best/premium/"
+      ]
     },
     "Omu1AVOOBH4": {
       "cards": [
@@ -569,7 +602,10 @@
       ],
       "kind": "best-of",
       "note": "5 picks in the video; Rogers Red World Elite (#5, Rogers customers) left off to respect the ~4-card cap.",
-      "description": "Best cash back credit cards in Canada for 2026: a flat rate on everything or bonus categories? Picks for groceries, everyday spending and a $0 fee, with earn rates, annual fees and who each card fits."
+      "description": "Best cash back credit cards in Canada for 2026: a flat rate on everything or bonus categories? Picks for groceries, everyday spending and a $0 fee, with earn rates, annual fees and who each card fits.",
+      "pages": [
+        "/best/cash-back/"
+      ]
     },
     "FCISQYKW1zw": {
       "cards": [
@@ -586,7 +622,10 @@
         "rbc-avion-visa-infinite"
       ],
       "kind": "guide",
-      "description": "Cash back or points in Canada? A simple break-even test using Tangerine Money-Back, SimplyCash Preferred and RBC Avion to show when points beat straight cash back."
+      "description": "Cash back or points in Canada? A simple break-even test using Tangerine Money-Back, SimplyCash Preferred and RBC Avion to show when points beat straight cash back.",
+      "pages": [
+        "/guides/best-cash-back-credit-cards-canada/"
+      ]
     },
     "UbXBACps7dA": {
       "cards": [
@@ -596,7 +635,10 @@
         "bmo-eclipse-visa-infinite-privilege-card"
       ],
       "kind": "best-of",
-      "description": "Best premium credit cards in Canada for 2026: The Platinum Card, Aeroplan Reserve, Scotiabank Passport Visa Infinite Privilege and BMO Eclipse Visa Infinite Privilege compared on annual fees, yearly credits, lounge access and who each card fits."
+      "description": "Best premium credit cards in Canada for 2026: The Platinum Card, Aeroplan Reserve, Scotiabank Passport Visa Infinite Privilege and BMO Eclipse Visa Infinite Privilege compared on annual fees, yearly credits, lounge access and who each card fits.",
+      "pages": [
+        "/best/premium/"
+      ]
     },
     "CDjGxVa5bIw": {
       "cards": [
@@ -628,7 +670,10 @@
         "scotia-momentum-visa-infinite-card"
       ],
       "kind": "guide",
-      "description": "Low interest or rewards card in Canada? A simple break-even on a carried balance using the TD Low Rate Visa, RBC Visa Classic Low Rate Option and Scotia Momentum Visa Infinite."
+      "description": "Low interest or rewards card in Canada? A simple break-even on a carried balance using the TD Low Rate Visa, RBC Visa Classic Low Rate Option and Scotia Momentum Visa Infinite.",
+      "pages": [
+        "/guides/low-interest-vs-rewards-credit-cards-canada/"
+      ]
     },
     "npKYv2Wd6p4": {
       "cards": [
@@ -647,7 +692,10 @@
       ],
       "kind": "best-of",
       "note": "5 picks in the video; RBC Visa Classic Low Rate Option left off (max 4 main picks).",
-      "description": "Five low interest credit cards in Canada ranked by purchase rate and annual fee, with who each one fits if you carry a balance."
+      "description": "Five low interest credit cards in Canada ranked by purchase rate and annual fee, with who each one fits if you carry a balance.",
+      "pages": [
+        "/best/low-interest/"
+      ]
     },
     "JGUVTXuAnaA": {
       "cards": [
@@ -657,7 +705,10 @@
         "cibc-costco-mastercard"
       ],
       "kind": "offers",
-      "description": "CIBC credit cards ranked by welcome offer (October 2026): Aventura Visa Infinite, Aeroplan Visa Infinite, Dividend Visa Infinite and Costco Mastercard, with the spend target, annual fee and who each one fits."
+      "description": "CIBC credit cards ranked by welcome offer (October 2026): Aventura Visa Infinite, Aeroplan Visa Infinite, Dividend Visa Infinite and Costco Mastercard, with the spend target, annual fee and who each one fits.",
+      "pages": [
+        "/issuer/cibc/"
+      ]
     },
     "WAdY7HaAgkA": {
       "cards": [
@@ -678,7 +729,10 @@
       ],
       "kind": "best-of",
       "note": "5 picks in the video; RBC Avion Visa Infinite left off (max 4 main picks).",
-      "description": "Five Canadian rewards credit cards ranked by what their points are actually worth when you redeem them, from Amex Membership Rewards to Scene+ and MBNA."
+      "description": "Five Canadian rewards credit cards ranked by what their points are actually worth when you redeem them, from Amex Membership Rewards to Scene+ and MBNA.",
+      "pages": [
+        "/best/rewards/"
+      ]
     },
     "QA4a229ga_c": {
       "cards": [
@@ -688,7 +742,10 @@
         "scotiabank-scene-plus-visa-card"
       ],
       "kind": "best-of",
-      "description": "Scotiabank credit cards ranked by welcome offer: the Gold Amex, Passport Visa Infinite, Momentum Visa Infinite and Scene+ Visa, with what the same first-months spend earns on each and who each card fits."
+      "description": "Scotiabank credit cards ranked by welcome offer: the Gold Amex, Passport Visa Infinite, Momentum Visa Infinite and Scene+ Visa, with what the same first-months spend earns on each and who each card fits.",
+      "pages": [
+        "/issuer/scotiabank/"
+      ]
     },
     "iCQ4H7frilA": {
       "cards": [
@@ -697,7 +754,10 @@
         "scotiabank-passport-visa-infinite-card"
       ],
       "kind": "persona",
-      "description": "A three-card family stack for Canada: one card for groceries, one for Costco, and one fee card for trips, with when the fee pays off."
+      "description": "A three-card family stack for Canada: one card for groceries, one for Costco, and one fee card for trips, with when the fee pays off.",
+      "pages": [
+        "/guides/best-grocery-credit-cards-canada/"
+      ]
     },
     "_QvzEttCjgU": {
       "cards": [
@@ -716,7 +776,10 @@
       ],
       "kind": "best-of",
       "note": "5 picks in the video; RBC U.S. Dollar Visa Gold (#5, heavy-spender pick; already has its own review video) left off to respect the ~4-card cap.",
-      "description": "The U.S. dollar credit cards from TD, BMO, RBC, CIBC and Scotiabank compared: fees, the U.S. spending each needs to break even, and the catch that you pay the bill in U.S. dollars."
+      "description": "The U.S. dollar credit cards from TD, BMO, RBC, CIBC and Scotiabank compared: fees, the U.S. spending each needs to break even, and the catch that you pay the bill in U.S. dollars.",
+      "pages": [
+        "/best/us-dollar/"
+      ]
     },
     "h34Y3Z_51l4": {
       "cards": [
@@ -743,7 +806,10 @@
         "scotiabank-passport-visa-infinite-card"
       ],
       "kind": "guide",
-      "description": "USD credit cards vs no-foreign-fee cards for Canadians spending in the States: the funding test that decides whether TD or BMO's U.S. dollar card, or Scotiabank Passport Visa Infinite, actually skips the conversion."
+      "description": "USD credit cards vs no-foreign-fee cards for Canadians spending in the States: the funding test that decides whether TD or BMO's U.S. dollar card, or Scotiabank Passport Visa Infinite, actually skips the conversion.",
+      "pages": [
+        "/guides/best-us-dollar-credit-cards-canada/"
+      ]
     },
     "6_12iM0_f9k": {
       "cards": [
@@ -753,7 +819,10 @@
         "tangerine-money-back-credit-card"
       ],
       "kind": "best-of",
-      "description": "$0 Grocery Cards in Canada: PC, Triangle, Costco and Tangerine Compared — match the no-fee card to where you already shop."
+      "description": "$0 Grocery Cards in Canada: PC, Triangle, Costco and Tangerine Compared — match the no-fee card to where you already shop.",
+      "pages": [
+        "/best/groceries/"
+      ]
     },
     "1vgjSsTEpW0": {
       "cards": [
@@ -764,13 +833,19 @@
       ],
       "kind": "offers",
       "note": "5 cards ranked in the video; Green ($0 / 10k) is the no-fee option and left off to respect the ~4-card cap.",
-      "description": "American Express Canada welcome offers ranked three ways: bonus-only value, first-year value after the annual fee, and the spending each offer asks for — Cobalt, Gold Rewards, Platinum and Aeroplan Reserve."
+      "description": "American Express Canada welcome offers ranked three ways: bonus-only value, first-year value after the annual fee, and the spending each offer asks for — Cobalt, Gold Rewards, Platinum and Aeroplan Reserve.",
+      "pages": [
+        "/issuer/american-express/"
+      ]
     },
     "kYAfvYzaGz8": {
       "cards": [
         "rbc-avion-visa-infinite",
         "td-aeroplan-visa-infinite-card",
         "scotiabank-gold-american-express-card"
+      ],
+      "pages": [
+        "/guides/rbc-vs-td-vs-scotiabank-credit-cards/"
       ]
     },
     "dK5uMnmo7sc": {
@@ -790,7 +865,10 @@
       ],
       "kind": "best-of",
       "note": "5 picks in the video; CIBC Dividend Visa Card (#5) left off to respect the ~4-card cap.",
-      "description": "Five no annual fee cash back cards compared on the same illustrative spending: base rate, category caps and income rules decide the payout more than the headline percentage."
+      "description": "Five no annual fee cash back cards compared on the same illustrative spending: base rate, category caps and income rules decide the payout more than the headline percentage.",
+      "pages": [
+        "/best/cash-back/"
+      ]
     },
     "pu0QonbAY-8": {
       "cards": [
@@ -808,7 +886,11 @@
       ],
       "kind": "guide",
       "note": "Guide explainer (Aeroplan for Canadians): the three entry Aeroplan cards compared in the video are mapped.",
-      "description": "Aeroplan explained for Canadians: how points are earned and redeemed, and how to pick between the TD, CIBC and American Express Aeroplan cards."
+      "description": "Aeroplan explained for Canadians: how points are earned and redeemed, and how to pick between the TD, CIBC and American Express Aeroplan cards.",
+      "pages": [
+        "/best/travel/",
+        "/guides/aeroplan-for-beginners-canada/"
+      ]
     },
     "VL6Yc0Tz_Ic": {
       "cards": [
@@ -819,7 +901,10 @@
       ],
       "kind": "roundup",
       "note": "Black Friday no-annual-fee roundup: the four cards featured are mapped.",
-      "description": "Black Friday 2026 in Canada: which no-annual-fee credit card to use at Walmart, Amazon and everywhere else, and for protecting big-ticket buys."
+      "description": "Black Friday 2026 in Canada: which no-annual-fee credit card to use at Walmart, Amazon and everywhere else, and for protecting big-ticket buys.",
+      "pages": [
+        "/best/no-annual-fee/"
+      ]
     },
     "8qCNOYyaVBU": {
       "cards": [
@@ -828,7 +913,10 @@
         "td-aeroplan-visa-infinite-card"
       ],
       "kind": "persona",
-      "description": "A couple's credit card stack for Canada: add your partner as an additional cardholder or get them their own card, with what each choice means for welcome bonuses, rewards and credit history."
+      "description": "A couple's credit card stack for Canada: add your partner as an additional cardholder or get them their own card, with what each choice means for welcome bonuses, rewards and credit history.",
+      "pages": [
+        "/guides/authorized-users-credit-cards-canada/"
+      ]
     },
     "8yKzJrMqu4Y": {
       "cards": [
@@ -843,6 +931,9 @@
         "cibc-aeroplan-visa-infinite-card",
         "american-express-aeroplan-card",
         "american-express-aeroplan-reserve-card"
+      ],
+      "pages": [
+        "/best/travel/"
       ]
     },
     "-EdNZRiD77s": {
@@ -856,6 +947,9 @@
         "national-bank-platinum-mastercard",
         "desjardins-flexi-visa",
         "national-bank-echo-cashback-mastercard"
+      ],
+      "pages": [
+        "/guides/purchase-protection-extended-warranty-canada/"
       ]
     },
     "FgUwSSRavNw": {
@@ -866,7 +960,10 @@
         "mbna-true-line-gold-mastercard"
       ],
       "kind": "best-of",
-      "description": "MBNA's four main credit cards compared: points, Amazon rewards, no-fee cash back and a low-rate option, with the fee, rate and who each one fits."
+      "description": "MBNA's four main credit cards compared: points, Amazon rewards, no-fee cash back and a low-rate option, with the fee, rate and who each one fits.",
+      "pages": [
+        "/issuer/mbna/"
+      ]
     },
     "ulRl-iTspJg": {
       "cards": [
@@ -884,7 +981,11 @@
         "scotiabank-gold-american-express-card"
       ],
       "kind": "best-of",
-      "description": "Best dining credit cards in Canada: Amex Cobalt, MBNA Rewards World Elite, RBC ION+ and Scotiabank Gold Amex for restaurants and delivery."
+      "description": "Best dining credit cards in Canada: Amex Cobalt, MBNA Rewards World Elite, RBC ION+ and Scotiabank Gold Amex for restaurants and delivery.",
+      "pages": [
+        "/best/rewards/",
+        "/guides/best-dining-restaurant-credit-cards-canada/"
+      ]
     },
     "Om0VzyIDdSQ": {
       "cards": [
@@ -892,7 +993,10 @@
         "student-bmo-cashback-mastercard",
         "scotiabank-american-express-card-for-students"
       ],
-      "kind": "guide"
+      "kind": "guide",
+      "pages": [
+        "/guides/best-student-credit-cards-canada/"
+      ]
     },
     "Y9-sNT0vrGM": {
       "cards": [
@@ -901,7 +1005,10 @@
         "westjet-rbc-world-elite-mastercard",
         "desjardins-odyssey-world-elite-mastercard"
       ],
-      "kind": "best-of"
+      "kind": "best-of",
+      "pages": [
+        "/best/travel/"
+      ]
     },
     "eFh9y6yuyB0": {
       "cards": [
@@ -911,7 +1018,10 @@
         "bmo-ascend-world-elite-mastercard"
       ],
       "kind": "offers",
-      "description": "BMO credit cards ranked by welcome offer as of mid-November 2026: CashBack World Elite, Eclipse, VIPorter and Ascend, with spend targets and annual fees."
+      "description": "BMO credit cards ranked by welcome offer as of mid-November 2026: CashBack World Elite, Eclipse, VIPorter and Ascend, with spend targets and annual fees.",
+      "pages": [
+        "/issuer/bmo/"
+      ]
     },
     "dpI9ocuBj5k": {
       "cards": [
@@ -919,7 +1029,10 @@
         "scotiabank-scene-plus-visa-card",
         "cibc-dividend-visa-card"
       ],
-      "kind": "persona"
+      "kind": "persona",
+      "pages": [
+        "/best/no-annual-fee/"
+      ]
     },
     "z2zzPQ0cD6Q": {
       "cards": [
@@ -928,7 +1041,10 @@
         "scotiabank-gold-american-express-card",
         "scotiabank-passport-visa-infinite-card"
       ],
-      "kind": "best-of"
+      "kind": "best-of",
+      "pages": [
+        "/best/rewards/"
+      ]
     },
     "didtcRDydwM": {
       "cards": [
@@ -943,7 +1059,11 @@
         "cibc-aeroplan-visa-card",
         "scotiabank-value-visa-card"
       ],
-      "kind": "guide"
+      "kind": "guide",
+      "pages": [
+        "/best/students/",
+        "/guides/how-credit-scores-work-canada/"
+      ]
     }
   },
   "skip": {

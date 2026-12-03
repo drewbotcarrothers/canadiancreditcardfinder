@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import CardGrid from '../../components/CardGrid';
 import HubLinks from '../../components/HubLinks.astro';
 import Byline from '../../components/Byline.astro';
+import CardVideos from '../../components/CardVideos.astro';
 import { authorJsonLd, publisherJsonLd } from '../../lib/author';
 import { lastModified, latestDate } from '../../lib/contentDates';
 import { getCardsBySlugs } from '../../lib/data';
@@ -145,6 +146,10 @@ const jsonLd = {
                 </div>
             </div>
         </article>
+
+        <div class="mb-2">
+            <CardVideos path={`/guides/${guide.id}/`} />
+        </div>
 
         <section class="mb-10" aria-labelledby="guide-related-cards-heading">
             <h2 id="guide-related-cards-heading" class="text-2xl font-bold text-gray-900 mb-4">
