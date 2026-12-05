@@ -780,6 +780,13 @@
       ],
       "kind": "head-to-head",
       "description": "PC World Elite vs Triangle World Elite: two free 3% grocery cards, and where the store restrictions decide the winner."
+    },
+    "BRdKNCCWVW8": {
+      "cards": [
+        "rbc-avion-visa-infinite",
+        "american-express-cobalt-card",
+        "cibc-aventura-visa-infinite-card"
+      ]
     }
   },
   "skip": {
