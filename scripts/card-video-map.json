@@ -780,6 +780,16 @@
       ],
       "kind": "head-to-head",
       "description": "PC World Elite vs Triangle World Elite: two free 3% grocery cards, and where the store restrictions decide the winner."
+    },
+    "5aVo4XIsDBw": {
+      "cards": [
+        "td-cash-back-visa-infinite-card",
+        "scotia-momentum-visa-infinite-card",
+        "cibc-dividend-visa-infinite-card",
+        "bmo-cashback-world-elite-mastercard"
+      ],
+      "kind": "offers",
+      "description": "Big-bank welcome offers compared by spend window: Scotia, TD, CIBC and BMO, and what you have to spend and when."
     }
   },
   "skip": {
