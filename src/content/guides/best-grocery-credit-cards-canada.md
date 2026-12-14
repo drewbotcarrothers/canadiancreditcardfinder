@@ -1,6 +1,6 @@
 ---
 title: "Best Credit Cards for Groceries in Canada"
-description: "Best grocery credit cards in Canada for 2026: Amex Gold vs Cobalt, PC Optimum, Scene+ at Sobeys, Tangerine, Costco, and when a 4% Visa Infinite is worth the fee."
+description: "Best grocery credit cards in Canada for 2027: Amex Gold vs Cobalt, PC Optimum, Scene+ at Sobeys, Tangerine, Costco, and when a 4% Visa Infinite is worth the fee."
 excerpt: "Match the card to the banner you already shop. Amex Cobalt and Gold Rewards pay at stand-alone grocers that take Amex; grocery Visas cover the rest; Optimum and Scene+ only pay at their stores."
 primaryKeyword: "best grocery credit card canada"
 publishedAt: 2026-09-20

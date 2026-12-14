@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-aeroplan-visa-card',
-    seoTitle: 'CIBC Aeroplan Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Aeroplan Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Aeroplan Visa Card Review',
     primaryKeyword: 'cibc aeroplan visa card review',
     metaDescription:
-        'CIBC Aeroplan Visa Card review for 2026: $0 annual fee, 1x grocery and Air Canada earn, vs Infinite, welcome bonus, and who should skip it.',
+        'CIBC Aeroplan Visa Card review for 2027: $0 annual fee, 1x grocery and Air Canada earn, vs Infinite, welcome bonus, and who should skip it.',
     intro:
         'The CIBC Aeroplan Visa Card is CIBC’s no-fee Air Canada cobrand: Visa acceptance, 1 Aeroplan point per dollar on eligible groceries, gas, EV charging, and tickets bought directly from Air Canada, and a weaker 1 point per $1.50 on everything else. It is the cobrand you open when you fly Air Canada and cannot (or do not want to) pay for [CIBC Aeroplan Visa Infinite](/card/cibc-aeroplan-visa-infinite-card/). This CIBC Aeroplan Visa Card review covers that 0.67x-class catch-all, the three-part welcome, and when [TD Aeroplan Visa Platinum](/card/td-aeroplan-visa-platinum-credit-card/) is the same idea at the other bank.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current detailed offer has three gates: bonus points on the first purchase, a second deposit after a spend requirement over the first four monthly statement periods, and an anniversary bonus after a higher amount of net purchases over the first twelve statement periods. You need all three to match the “up to” point total and travel value. Eligibility currently talks about a new account, spend gates, Canadian residency, income and credit standards, and generally not having received a bonus for the same card recently. That is vaguer than Infinite’s “switching from another CIBC card” line — still read CIBC’s live terms before you assume a Dividend-to-Aeroplan product-change pays. Hit the spend with planned travel and grocery, not manufactured transactions.',
     faqs: [
         {
-            question: 'Is the CIBC Aeroplan Visa Card worth it in 2026?',
+            question: 'Is the CIBC Aeroplan Visa Card worth it in 2027?',
             answer:
                 'It is worth it for Air Canada households that want a $0 Visa cobrand, cannot or should not pay Infinite’s fee, and will use 1x grocery/gas/Air Canada. It is not worth it if you already qualify for Infinite, you fly WestJet, or you will carry a balance.',
         },

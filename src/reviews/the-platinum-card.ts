@@ -2,7 +2,7 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'the-platinum-card',
-    seoTitle: 'The Platinum Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'The Platinum Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'The Platinum Card Review',
     primaryKeyword: 'the platinum card review',
     metaDescription:

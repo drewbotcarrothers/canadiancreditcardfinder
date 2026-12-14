@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-cashback-world-elite-mastercard',
-    seoTitle: 'BMO CashBack World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO CashBack World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO CashBack World Elite Mastercard Review',
     primaryKeyword: 'bmo cashback world elite mastercard review',
     metaDescription:
-        'BMO CashBack World Elite Mastercard review for 2026: 5% grocery cash back, annual fee, first-year value, income requirements, and whether it is worth it.',
+        'BMO CashBack World Elite Mastercard review for 2027: 5% grocery cash back, annual fee, first-year value, income requirements, and whether it is worth it.',
     intro:
         'The BMO CashBack World Elite Mastercard is a grocery-first cash-back card: a high advertised rate on supermarket spend, extra earn on transit, gas, and recurring bills, and a World Elite fee that BMO often tries to bury with a first-year rebate. It is aimed at high-income households that already spend heavily at grocery stores and would rather see statement credits than Aeroplan. This BMO CashBack World Elite Mastercard review walks through the category stack in plain language, how the current first-year value is pieced together, and when a no-fee card like [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or [Rogers Red World Elite](/card/rogers-red-world-elite-mastercard/) is less work.',
     whoItsFor: [

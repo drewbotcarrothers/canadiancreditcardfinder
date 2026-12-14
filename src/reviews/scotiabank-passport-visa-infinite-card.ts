@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotiabank-passport-visa-infinite-card',
-    seoTitle: 'Scotiabank Passport Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotiabank Passport Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Passport Visa Infinite Card Review',
     primaryKeyword: 'scotiabank passport visa infinite card review',
     metaDescription:
-        'Scotiabank Passport Visa Infinite Card review for 2026: no foreign-transaction fees, lounge visits, Scene+ earn, $150 annual fee, and whether Passport is worth it.',
+        'Scotiabank Passport Visa Infinite Card review for 2027: no foreign-transaction fees, lounge visits, Scene+ earn, $150 annual fee, and whether Passport is worth it.',
     intro:
         'The Scotiabank Passport Visa Infinite Card is a travel card and a Scene+ earner: no foreign-transaction fees, six complimentary lounge visits a year through Visa Airport Companion (DragonPass), and Scene+ points on participating grocers, dining, transit, and hotels and cars booked through Scene+ Travel. The annual fee is $150. It is aimed at Canadians who pay in other currencies often enough that a 2.5% FX markup would exceed that fee, and at Scene+ households who will actually use the grocery rates. This Scotiabank Passport Visa Infinite Card review covers the Ultimate Package fee rebate versus the Preferred Package’s $40 rebate, how the two-step 35,000-point welcome and the annual Scene+ bonus unlock, and when [Passport Visa Infinite Privilege](/card/scotiabank-passport-visa-infinite-privilege-card/) or an Aeroplan cobrand is the better trip card.',
     whoItsFor: [

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-costco-mastercard',
-    seoTitle: 'CIBC Costco Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Costco Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Costco Mastercard Review',
     primaryKeyword: 'cibc costco mastercard review',
     metaDescription:
-        'CIBC Costco Mastercard review for 2026: $0 annual fee, Costco membership requirement, 3% gas and restaurants, warehouse earn, and whether it is worth it.',
+        'CIBC Costco Mastercard review for 2027: $0 annual fee, Costco membership requirement, 3% gas and restaurants, warehouse earn, and whether it is worth it.',
     intro:
         'The CIBC Costco Mastercard is the warehouse club’s cobrand, not a supermarket cash-back clone: you need an active Costco membership to apply, there is no annual fee, and the best rates sit at Costco gas and at restaurants — not in the aisle where most people assume the bonus lives. In-warehouse purchases currently earn the same 1% as “everything else.” This CIBC Costco Mastercard review explains those category caps, the welcome offer that only applies to new Executive members, and when a grocery Visa such as [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/) or a $0 Mastercard like [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) will earn more outside the club.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'CIBC’s card page does not show a general welcome bonus for this personal card. The offer on Costco’s site is a $65 statement credit for new Costco members (or memberships expired for more than 18 months) who buy a new Executive Membership and are approved for the card on the same day, then spend $65 within 120 days. The $100 statement credit for $3,000 in spend that you may see on Costco’s site is for the CIBC Costco Business Mastercard, not this card. Membership upgrades and existing members do not qualify for the $65 credit. Confirm the live Costco and CIBC pages before you apply.',
     faqs: [
         {
-            question: 'Is the CIBC Costco Mastercard worth it in 2026?',
+            question: 'Is the CIBC Costco Mastercard worth it in 2027?',
             answer:
                 'It is worth it if you are already a Costco member, will use Mastercard at the warehouse and gas bar, and want 3% restaurants without an annual fee. It is not worth it as a 4% grocery substitute, and it is not available if you will not hold a Costco membership.',
         },

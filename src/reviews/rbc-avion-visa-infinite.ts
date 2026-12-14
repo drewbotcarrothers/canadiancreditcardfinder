@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-avion-visa-infinite',
-    seoTitle: 'RBC Avion Visa Infinite Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC Avion Visa Infinite Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC Avion Visa Infinite Review',
     primaryKeyword: 'rbc avion visa infinite review',
     metaDescription:
-        'RBC Avion Visa Infinite review for 2026: annual fee, 1.25x travel Avion earn, welcome bonus, income requirements, and whether Avion is worth it.',
+        'RBC Avion Visa Infinite review for 2027: annual fee, 1.25x travel Avion earn, welcome bonus, income requirements, and whether Avion is worth it.',
     intro:
         'The RBC Avion Visa Infinite is RBC’s flexible travel-points card, not an airline cobrand. You earn Avion on everyday spend, a slightly higher rate on eligible travel, and then decide later whether those points become flights, hotels, or a statement credit. It sits between a no-fee RBC card and [Avion Visa Infinite Privilege](/card/rbc-avion-visa-infinite-privilege/) on both fee and income. This RBC Avion Visa Infinite review covers who actually uses the 1.25x travel bump, how the current welcome offer is split, and when a WestJet cobrand or a cash-back Visa is less work.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer is three steps, not one: a welcome deposit of Avion points on approval, a second deposit if you post a listed amount of qualifying spend in the first six months, and a one-time anniversary bonus credited after the account’s first anniversary if it is still open and in good standing. You need all three to match the “up to” point total and the estimated travel value, so part of the bonus only arrives once year two (and its annual fee) has started. The offer is for new applications within a stated window; existing RBC personal cardholders transferring into this card, co-applicants and authorized users are excluded — confirm the live terms rather than assuming you can product-change into this bonus. Do not invent spend to clear the hurdle if that is not already in the budget.',
     faqs: [
         {
-            question: 'Is the RBC Avion Visa Infinite worth it in 2026?',
+            question: 'Is the RBC Avion Visa Infinite worth it in 2027?',
             answer:
                 'It is worth it when you want flexible travel points on a Visa Infinite card, will use the 1.25x travel category, and can hit the welcome spend without stretching. It is not worth it as a grocery earner, an Air Canada cobrand substitute, or a card you plan to revolve.',
         },

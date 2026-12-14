@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'amazon-ca-rewards-mastercard',
-    seoTitle: 'Amazon.ca Rewards Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Amazon.ca Rewards Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Amazon.ca Rewards Mastercard Review',
     primaryKeyword: 'amazon.ca rewards mastercard review',
     metaDescription:
-        'Amazon.ca Rewards Mastercard review for 2026: $0 annual fee, 2.5% at Amazon.ca and Whole Foods with Prime, 5% welcome offer, 1% elsewhere, and whether it is worth it.',
+        'Amazon.ca Rewards Mastercard review for 2027: $0 annual fee, 2.5% at Amazon.ca and Whole Foods with Prime, 5% welcome offer, 1% elsewhere, and whether it is worth it.',
     intro:
         'The Amazon.ca Rewards Mastercard is MBNA’s no-fee cobrand for people who already shop Amazon.ca: 2.5% back at Amazon.ca and Whole Foods Market stores in Canada for eligible Prime members (1.5% without Prime), 1% everywhere else, and a 5% welcome rate for the first six months. It is a Canadian Mastercard, not an American Express, and not a grocery World Elite. This Amazon.ca Rewards Mastercard review covers how the Prime tiers work, the foreign-currency rebate, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or [Rogers Red World Elite](/card/rogers-red-world-elite-mastercard/) is the better everyday card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For the first six months after your account opens, you get 5% back at Amazon.ca, Whole Foods Market stores in Canada, grocery stores and restaurants, on your first $3,000 in eligible purchases. That 5% replaces the regular earn rates rather than adding to them; regular rates apply after $3,000 or six months. It is one welcome offer per new account, and MBNA and Amazon can change or cancel it at any time.',
     faqs: [
         {
-            question: 'Is the Amazon.ca Rewards Mastercard worth it in 2026?',
+            question: 'Is the Amazon.ca Rewards Mastercard worth it in 2027?',
             answer:
                 'It is worth it when Amazon.ca (and Whole Foods, with Prime) is already a major bill and you want a $0 Mastercard for that spend. It is not worth it as your only card if groceries, gas, and dining dwarf Amazon.',
         },

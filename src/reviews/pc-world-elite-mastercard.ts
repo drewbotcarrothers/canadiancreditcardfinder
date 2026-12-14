@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'pc-world-elite-mastercard',
-    seoTitle: 'PC World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'PC World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'PC World Elite Mastercard Review',
     primaryKeyword: 'pc world elite mastercard review',
     metaDescription:
-        'PC World Elite Mastercard review for 2026: $0 annual fee, PC Optimum earn, World Elite income, and how it compares with PC World and grocery cash back.',
+        'PC World Elite Mastercard review for 2027: $0 annual fee, PC Optimum earn, World Elite income, and how it compares with PC World and grocery cash back.',
     intro:
         'The PC World Elite Mastercard is the top of PC Financial’s no-fee Optimum ladder: a $80,000 personal or $150,000 household income bar, the highest earn rates in that family (3% back in points at PC grocery stores and Joe Fresh, 4.5% at Shoppers Drug Mart and Pharmaprix, at least 30 points per litre at Esso and Mobil, 1% everywhere else), and points that land in the same PC Optimum wallet you already swipe at Loblaws, No Frills, and Superstore. It is a store-ecosystem card, not a 5% cash-back Visa. This PC World Elite Mastercard review explains who actually needs World Elite instead of [PC World](/card/pc-world-mastercard/) or the entry [PC Mastercard](/card/pc-mastercard/), what the built-in travel medical and rental car coverage add, and when [BMO CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/) is the simpler grocery product.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'New PC Financial Mastercard cardholders who apply by December 31, 2026 get 50,000 bonus PC Optimum points (worth $50 in store) after spending $100 or more with the new card within 60 days of approval at participating Loblaw banner grocery stores, The Mobile Shop, Joe Fresh, Shoppers Drug Mart, Pharmaprix, Esso or Mobil stations in Canada. The offer is one per new account and cannot be combined with other promotions, and points take 4–6 weeks to arrive.',
     faqs: [
         {
-            question: 'Is the PC World Elite Mastercard worth it in 2026?',
+            question: 'Is the PC World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you already shop PC Optimum partners, you meet the World Elite income bar, and you want the top no-fee earn rate in that family. It is not worth it if your grocer is outside the Loblaws ecosystem or you cannot qualify on income.',
         },

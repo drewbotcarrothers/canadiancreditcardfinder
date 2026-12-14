@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'national-bank-echo-cashback-mastercard',
     seoTitle:
-        'National Bank ECHO Cashback Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'National Bank ECHO Cashback Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank ECHO Cashback Mastercard Review',
     primaryKeyword: 'national bank echo cashback mastercard review',
     metaDescription:
-        'National Bank ECHO Cashback Mastercard review for 2026: $30 fee, 1.5% on gas, grocery and online up to $25,000 a year, $10 redemption minimum.',
+        'National Bank ECHO Cashback Mastercard review for 2027: $30 fee, 1.5% on gas, grocery and online up to $25,000 a year, $10 redemption minimum.',
     intro:
         'The National Bank ECHO Cashback Mastercard is National Bank’s everyday dollars card: 1.5% on eligible gas, grocery, and online purchases on the first $25,000 of those purchases each year (then 1%), 1% on other eligible purchases, cash back you can apply to the account any time once you have $10, and purchase protection plus extended warranty. It is not the [National Bank World Elite Mastercard](/card/national-bank-world-elite-mastercard/)’s 5x grocery-and-lounge travel product, and it is not a $0 Tangerine clone. This National Bank ECHO Cashback Mastercard review covers that modest 1.5% / 1% mix after a $30-class fee, the redemption floor, and when a no-fee category card is the clearer everyday plastic.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'This card currently lists no welcome bonus, detailed offer, dollar value, or eligibility text. Treat that as “none on file.” If National Bank is running a cash offer on the ECHO application page, use that page. Purchase protection and extended warranty are ongoing benefits, not a signup bonus, and they only count if you actually claim them.',
     faqs: [
         {
-            question: 'Is the National Bank ECHO Cashback Mastercard worth it in 2026?',
+            question: 'Is the National Bank ECHO Cashback Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you already bank at National Bank, will use the 1.5% / 1% mix and the warranty extras after a $30 fee, and you pay in full. It is not worth it as a 2% Tangerine substitute, a World Elite travel card, or a card you revolve.',
         },

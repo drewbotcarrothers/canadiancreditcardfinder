@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-select-visa-card',
-    seoTitle: 'CIBC Select Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Select Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Select Visa Card Review',
     primaryKeyword: 'cibc select visa card review',
     metaDescription:
-        'CIBC Select Visa Card review for 2026: 13.99% purchase rate, $29 fee, 0% balance transfers vs BMO Preferred Rate and TD Low Rate, and who should skip it.',
+        'CIBC Select Visa Card review for 2027: 13.99% purchase rate, $29 fee, 0% balance transfers vs BMO Preferred Rate and TD Low Rate, and who should skip it.',
     intro:
         'The CIBC Select Visa Card is CIBC’s low-rate Visa with a transfer-shaped welcome and a couple of side perks: a 13.99%-class purchase rate that currently matches the cash-advance rate, a $29-class annual fee rebated in year one, 0% interest on balance transfers of a listed minimum for up to ten months with a transfer fee and a cap at half your assigned limit, plus Journie Rewards cents-off at named gas banners and no CIBC Global Money Transfer transaction fees in the card’s features. It is not [CIBC Dividend Visa](/card/cibc-dividend-visa-card/) if you pay in full, and it is not [TD Low Rate](/card/td-low-rate-visa-card/)’s 0%-on-purchases teaser. This CIBC Select Visa Card review keeps the rate-versus-rewards tradeoff in front, and compares the transfer window with [BMO Preferred Rate Mastercard](/card/bmo-preferred-rate-mastercard/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current welcome line is 0% interest for up to ten months on a balance transfer of a listed minimum, with a transfer fee, plus a first-year annual-fee rebate. The detailed feature list adds that you can transfer up to 50% of your assigned credit limit. The welcome-value estimate is empty, which is honest: 0% is not a dollar wrap. No bonus eligibility terms are listed. Do not treat this as a 0%-on-purchases offer copied from TD. Do not transfer more than you can repay before the window ends, and do not assume the other 50% of a large balance will move for free.',
     faqs: [
         {
-            question: 'Is the CIBC Select Visa Card worth it in 2026?',
+            question: 'Is the CIBC Select Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you will complete a transfer inside the cap and fee, the 0% window beats the card you have now, and you have a payoff date. It is not worth it as a Dividend grocery card or as a card you pay in full.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotiabank-scene-plus-visa-card',
-    seoTitle: 'Scotiabank Scene+ Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotiabank Scene+ Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Scene+ Visa Card Review',
     primaryKeyword: 'scotiabank scene+ visa card review',
     metaDescription:
-        'Scotiabank Scene+ Visa Card review for 2026: no annual fee, 2x Sobeys Scene+, 1x everywhere else, welcome bonus, and vs Gold Amex and Momentum.',
+        'Scotiabank Scene+ Visa Card review for 2027: no annual fee, 2x Sobeys Scene+, 1x everywhere else, welcome bonus, and vs Gold Amex and Momentum.',
     intro:
         'The Scotiabank Scene+ Visa Card is the no-fee Scene+ earner: two points per dollar at Sobeys, Safeway, IGA, Foodland, participating Co-ops, and other banners in the detailed features, and one point per dollar everywhere else. It is the card you open when you already shop those grocers and will not pay for [Gold American Express](/card/scotiabank-gold-american-express-card/) or Passport. This Scotiabank Scene+ Visa Card review covers the two-year Scotiabank-card exclusion on welcome offers, and when [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) or [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the better $0-or-paid everyday card.',
     whoItsFor: [
@@ -41,7 +41,7 @@ const review: CardEditorialReview = {
         'The current offer, for new accounts opened November 2, 2026 to April 30, 2027, is up to 10,000 bonus Scene+ points (about $100): 2,500 for $500 in purchases in the first three months and 7,500 more at $1,500 in the same window, plus a 0.99% introductory rate on balance transfers for 9 months (2% fee per transfer, then 22.99%). Scotiabank’s offers exclude current and former primary or secondary cardholders of a Scotiabank personal credit card in the past two years, people who switch from an existing Scotiabank personal card, and Scotiabank employees. Do not open the Scene+ Visa as a product-change from Momentum and expect a bonus.',
     faqs: [
         {
-            question: 'Is the Scotiabank Scene+ Visa Card worth it in 2026?',
+            question: 'Is the Scotiabank Scene+ Visa Card worth it in 2027?',
             answer:
                 'It is worth it as a $0 Scene+ grocery Visa if you already shop eligible Sobeys-family stores and will redeem the points. It is not worth it if your grocer is outside that family, you wanted cash back,.',
         },

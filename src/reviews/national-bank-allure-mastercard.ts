@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'national-bank-allure-mastercard',
-    seoTitle: 'National Bank Allure Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'National Bank Allure Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank Allure Mastercard Review',
     primaryKeyword: 'national bank allure mastercard review',
     metaDescription:
-        'National Bank Allure Mastercard review for 2026: $0 fee, 1 point per $2 paid out as yearly cash back, 1% donated to breast cancer research, vs ECHO.',
+        'National Bank Allure Mastercard review for 2027: $0 fee, 1 point per $2 paid out as yearly cash back, 1% donated to breast cancer research, vs ECHO.',
     intro:
         'The National Bank Allure Mastercard is National Bank’s no-fee cause card: 1 point per $2 spent, credited automatically as $10 cash back for every 1,000 points each January, a donation by National Bank of 1% of purchases to the Quebec Breast Cancer Foundation, purchase protection and extended warranty, extra cards at $0, and no welcome bonus. It is not [ECHO Cashback](/card/national-bank-echo-cashback-mastercard/)’s 1.5% gas, grocery and online mix, and it is not World Elite. This National Bank Allure Mastercard review treats 0.5x-class points plus a donation as a values product, not a grocery earner, and tells you when ECHO or [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the clearer everyday card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'This card currently lists no welcome bonus, detailed offer, dollar value, or eligibility text. Treat that as “none on file.” If National Bank is running an Allure points offer on the live application, use that page. The donation is an ongoing feature, not a signup bonus.',
     faqs: [
         {
-            question: 'Is the National Bank Allure Mastercard worth it in 2026?',
+            question: 'Is the National Bank Allure Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you already bank at National Bank, care about the Quebec Breast Cancer Foundation donation, and accept a 0.5x-class earn table at $0. It is not worth it as a 2% Tangerine substitute or as a card you revolve.',
         },

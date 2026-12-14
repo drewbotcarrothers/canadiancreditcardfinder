@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotiabank-american-express-card',
-    seoTitle: 'Scotiabank American Express Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotiabank American Express Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank American Express Card Review',
     primaryKeyword: 'scotiabank american express card review',
     metaDescription:
-        'Scotiabank American Express Card review for 2026: $0 fee, 3x Sobeys Scene+, vs Gold and Platinum Amex, welcome bonus, and who should skip it.',
+        'Scotiabank American Express Card review for 2027: $0 fee, 3x Sobeys Scene+, vs Gold and Platinum Amex, welcome bonus, and who should skip it.',
     intro:
         'The Scotiabank American Express Card is the no-fee Scene+ Amex: 3x at Sobeys-family grocers, 2x on dining, other grocery, entertainment, gas, daily transit, and select streaming, and 1x everywhere else (the 3x and 2x rates cover the first $50,000 a year in those categories). It is the card you open when you already shop those banners and will not pay for [Gold American Express](/card/scotiabank-gold-american-express-card/) or [Platinum](/card/scotiabank-platinum-american-express-card/). This Scotiabank American Express Card review covers the earn caps, the two-year Scotiabank-card exclusion on welcome offers, and when the $0 [Scene+ Visa](/card/scotiabank-scene-plus-visa-card/) is the better no-fee grocer card because it is a Visa.',
     whoItsFor: [
@@ -41,7 +41,7 @@ const review: CardEditorialReview = {
         'The current offer, for new accounts opened November 2, 2026 to July 1, 2027, is up to 5,000 bonus Scene+ points (about $50 toward travel): 2,500 for $250 in purchases in the first three months and 2,500 more at $1,000 in the same window. That is half the previous 10,000-point offer. Scotiabank’s offers exclude current and former primary or secondary cardholders of a Scotiabank personal credit card in the past two years, people who switch from an existing Scotiabank personal card, and Scotiabank employees. Do not open this Amex as a product-change and expect a bonus.',
     faqs: [
         {
-            question: 'Is the Scotiabank American Express Card worth it in 2026?',
+            question: 'Is the Scotiabank American Express Card worth it in 2027?',
             answer:
                 'It is worth it as a $0 Scene+ grocery Amex if you already shop eligible Sobeys-family stores, those tills take Amex, and you will redeem the points. It is not worth it if your grocer is outside that family, you needed Visa,.',
         },

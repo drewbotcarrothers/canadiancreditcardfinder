@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'desjardins-cash-back-world-elite-mastercard',
     seoTitle:
-        'Desjardins Cash Back World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Desjardins Cash Back World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Cash Back World Elite Mastercard Review',
     primaryKeyword: 'desjardins cash back world elite mastercard review',
     metaDescription:
-        'Desjardins Cash Back World Elite Mastercard review for 2026: $100 fee, 4% groceries, 3% dining, entertainment and transit, 1% elsewhere, caps, perks, and who should skip it.',
+        'Desjardins Cash Back World Elite Mastercard review for 2027: $100 fee, 4% groceries, 3% dining, entertainment and transit, 1% elsewhere, caps, perks, and who should skip it.',
     intro:
         'The Desjardins Cash Back World Elite Mastercard is the paid top of Desjardins’ cash-back ladder: 4% back on groceries, 3% on restaurants, entertainment and alternative transportation, 1% on everything else, for a $100-class annual fee. Unlike the $0 [Desjardins Cash Back Mastercard](/card/desjardins-cash-back-mastercard/), it has a real grocery rate and a 1% base instead of 0.5%. This Desjardins Cash Back World Elite Mastercard review covers the $10,000 grocery and $6,000 dining caps, the income test, the insurance and lounge-pass extras, and whether the fee clears versus the free siblings.',
     whoItsFor: [
@@ -45,7 +45,7 @@ const review: CardEditorialReview = {
         'Desjardins does not currently advertise a welcome bonus on the Cash Back World Elite Mastercard product page. Judge the card on ongoing earn versus the annual fee. If Desjardins adds an offer on the application page, read its terms there.',
     faqs: [
         {
-            question: 'Is the Desjardins Cash Back World Elite Mastercard worth it in 2026?',
+            question: 'Is the Desjardins Cash Back World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it if you meet the income or assets test, spend several hundred dollars a month on groceries, and pay in full — the 4% grocery rate and 1% base clear the fee quickly at that level. It is not worth it if your spend is mostly dining, bills and transit, where the $0 Cash Back Mastercard already pays 2%.',
         },

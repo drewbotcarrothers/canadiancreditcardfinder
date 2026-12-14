@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-viporter-world-elite-mastercard',
-    seoTitle: 'BMO VIPorter World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO VIPorter World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO VIPorter World Elite Mastercard Review',
     primaryKeyword: 'bmo viporter world elite mastercard review',
     metaDescription:
-        'BMO VIPorter World Elite Mastercard review for 2026: $199 fee waived in year one, up to 70,000 VIPorter points and a companion pass, and Porter perks.',
+        'BMO VIPorter World Elite Mastercard review for 2027: $199 fee waived in year one, up to 70,000 VIPorter points and a companion pass, and Porter perks.',
     intro:
         'The BMO VIPorter World Elite Mastercard is BMO’s Porter Airlines cobrand. It earns VIPorter points, not Eclipse’s BMO Rewards: 3 points per dollar on Porter, 2 points on gas and transportation, dining and groceries, and hotels, inside annual caps, and 1 point on everything else. The primary annual fee is $199, rebated in year one. Additional cards are $75 each, and you can add up to nine authorized users. World Elite income is $80,000 individual or $150,000 household. Purchases are 21.99% and cash advances are 23.99% (21.99% in Quebec). It is a loyalty card for people who already fly Porter, not a substitute for [BMO Eclipse Visa Infinite](/card/bmo-eclipse-visa-infinite-card/). BMO’s offer terms accept applications for the welcome offer until October 31, 2027.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For applications received between March 21, 2025 and October 31, 2027, the welcome is up to 70,000 VIPorter points: 20,000 points after $5,000 in purchases in the first 110 days, another 20,000 after $9,000 in the first 180 days, and another 30,000 after $18,000 in the first 365 days. A companion pass posts after $9,000 in the first 180 days. An annual companion pass posts after $50,000 in the first 365 days. The primary annual fee is rebated in year one. BMO values the 70,000 points at $1,050 ($0.015 a point); we don’t count its older “up to $2,400” package figure, whose terms said it ended October 31, 2026. Do not force extra spend to chase the last 30,000 points if those Porter trips were not already in the calendar. A companion pass you cannot seat is a marketing line, not a ticket.',
     faqs: [
         {
-            question: 'Is the BMO VIPorter World Elite Mastercard worth it in 2026?',
+            question: 'Is the BMO VIPorter World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when Porter is already how you fly, you will use the 3x Porter earn and the bag, carry-on, and PorterClassic seat perks, and you meet the $80,000 / $150,000 income test. The $199 fee is rebated in year one. The welcome offer is up to 70,000 points and a companion pass. It is not worth it as an Eclipse substitute or as a card for Air Canada or WestJet.',
         },

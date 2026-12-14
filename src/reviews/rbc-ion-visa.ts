@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-ion-visa',
-    seoTitle: 'RBC ION Visa Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC ION Visa Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC ION Visa Review',
     primaryKeyword: 'rbc ion visa review',
     metaDescription:
-        'RBC ION Visa review for 2026: $0 fee, 1.5x Avion on groceries gas and streaming, vs ION+, welcome bonus, and who should skip it.',
+        'RBC ION Visa review for 2027: $0 fee, 1.5x Avion on groceries gas and streaming, vs ION+, welcome bonus, and who should skip it.',
     intro:
         'The RBC ION Visa is RBC’s no-fee everyday Avion card: 1.5x Avion on groceries, rides, gas, EV charging, streaming, and digital gaming in the current features, 1x on everything else, and extra cards listed at $0. It is not [ION+](/card/rbc-ion-plus-visa/) and it is not [Avion Platinum](/card/rbc-avion-visa-platinum/). This RBC ION Visa review covers the two-step welcome, why dining is the reason to pay for ION+, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the simpler $0 card if you do not want Avion at all.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For new RBC ION Visa applications received November 5, 2026 to January 12, 2027 and approved, RBC pays 3,500 Avion Welcome Points within 60 days of approval, plus 3,500 more when $500 in qualifying purchases post in the first three months (credited about 60 days after you qualify). That is up to 7,000 points, which RBC values at up to $50 in gift cards. Additional cardholders and existing RBC personal cardholders switching to ION during the offer period are not eligible, and the account must be in good standing when points post. Do not invent spend to clear the $500 hurdle if grocery and gas were not already in the budget.',
     faqs: [
         {
-            question: 'Is the RBC ION Visa worth it in 2026?',
+            question: 'Is the RBC ION Visa worth it in 2027?',
             answer:
                 'It is worth it when grocery, gas, and subscriptions will use 1.5x Avion and you want that currency at $0. It is not worth it as a dining card, a travel Infinite substitute, or a card you revolve.',
         },

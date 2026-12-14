@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'simplycash-preferred-card-from-american-express',
     seoTitle:
-        'SimplyCash Preferred Card from American Express Review (2026) — Fees, Rewards & Is It Worth It?',
+        'SimplyCash Preferred Card from American Express Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'SimplyCash Preferred Card from American Express Review',
     primaryKeyword: 'simplycash preferred card from american express review',
     metaDescription:
-        'SimplyCash Preferred Card from American Express review for 2026: 2% cash back, 4% gas and grocery caps, monthly fee, and vs the no-fee SimplyCash Card.',
+        'SimplyCash Preferred Card from American Express review for 2027: 2% cash back, 4% gas and grocery caps, monthly fee, and vs the no-fee SimplyCash Card.',
     intro:
         'The SimplyCash Preferred Card from American Express is the paid sibling of Amex’s no-fee cash-back card: a monthly fee, 4% on eligible gas and grocery (on up to $30,000 a year combined), and 2% on everything else. It is for people who want a flat-ish cash-back Amex rather than Membership Rewards on Cobalt or Gold. This SimplyCash Preferred review explains when that 2% catch-all actually clears the fee versus the [SimplyCash Card](/card/simplycash-card-from-american-express/), what the current welcome offer (up to $250) is worth, and when a Visa grocery Infinite is less hassle at merchants that still skip American Express.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current offer is up to $250: a bonus 10% cash back on all purchases in your first 3 months as a new Cardmember, on up to $2,000 in purchases (up to $200), on top of the regular rates, plus a $50 statement credit if you make a purchase in month 13. Current or former SimplyCash Preferred Cardmembers are not eligible. The $50 only arrives after a full year of monthly fees, so count it only if you plan to keep the card. The no-fee SimplyCash Card has a separate welcome of up to $100 (bonus 5% on the first $2,000 in purchases, or the first 3 months, whichever comes first). Compare the two cards on ongoing rates first.',
     faqs: [
         {
-            question: 'Is the SimplyCash Preferred Card worth it in 2026?',
+            question: 'Is the SimplyCash Preferred Card worth it in 2027?',
             answer:
                 'It is worth it when enough of your spend lands on American Express that 2% (and capped 4% grocery/gas) beats the monthly fee versus the no-fee SimplyCash Card. It is not worth it as a Costco card, a Membership Rewards earner, or a card you revolve.',
         },

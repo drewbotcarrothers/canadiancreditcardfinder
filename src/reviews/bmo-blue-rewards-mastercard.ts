@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-blue-rewards-mastercard',
-    seoTitle: 'BMO Blue Rewards Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO Blue Rewards Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO Blue Rewards Mastercard Review',
     primaryKeyword: 'bmo blue rewards mastercard review',
     metaDescription:
-        'BMO Blue Rewards Mastercard review for 2026: $0 fee, 5/1/0.5 Blue Points with caps, 20,000-point welcome, and who should skip it.',
+        'BMO Blue Rewards Mastercard review for 2027: $0 fee, 5/1/0.5 Blue Points with caps, 20,000-point welcome, and who should skip it.',
     intro:
         'The BMO Blue Rewards Mastercard is the no-fee card in the program that replaced AIR MILES: 5 Blue Points per $1 at participating partners, 1 point per $1 on groceries, gas, EV charging, wholesale clubs, and alcohol, and 0.5 points per $1 on everything else, with extra cards at $0. It is not Eclipse, and it is not [CashBack](/card/bmo-cashback-mastercard/). This BMO Blue Rewards Mastercard review covers those caps, the 20,000-point welcome worth up to $133 at BMO’s in-store rate, when [Blue Rewards World Elite](/card/bmo-blue-rewards-world-elite-mastercard/) is the paid jump, and why partner density still matters more than a $0 fee.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For applications received between June 2, 2026 and October 31, 2027, the offer is 20,000 Bonus Points, posted 110 days after the account open date when you spend at least $1,500 in net card purchases in the first 110 days. The issuer values that at up to $133 using BMO’s 1,500 Points = $10 in-store and eGift rate. Points are credited to the primary cardholder up to 8 weeks after the conditions are met, and they may be cancelled if the card is cancelled within 365 days. There is also a 0.99% promotional rate on balance transfers posted in the first 9 statement periods, with a 2% fee per transfer, then the standard cash-advance rate. Current or former BMO Blue Rewards cardholders who reinstate a closed account or open the same card during the offer, and existing BMO cardholders who transfer into this product, are not eligible. Do not force extra spend to chase points if grocery and gas were not already in the budget.',
     faqs: [
         {
-            question: 'Is the BMO Blue Rewards Mastercard worth it in 2026?',
+            question: 'Is the BMO Blue Rewards Mastercard worth it in 2027?',
             answer:
                 'It is worth it as a $0 way to stay in Blue Points if you will use the grocery, gas, and wholesale accelerators and do not need 10 points per $1 at partners. It is not worth it as a 3% grocery cash-back substitute.',
         },

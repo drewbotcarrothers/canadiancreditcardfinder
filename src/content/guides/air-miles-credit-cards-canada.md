@@ -1,6 +1,6 @@
 ---
-title: "Air Miles Credit Cards in Canada (2026): What Happened and What to Get Instead"
-description: "No credit card in Canada earns AIR MILES in 2026: the program became BMO's Blue Rewards in June 2026 and BMO's AIR MILES Mastercards now earn Blue Points. Here's what changed, what the Blue Rewards cards earn, and the best alternatives."
+title: "Air Miles Credit Cards in Canada (2027): What Happened and What to Get Instead"
+description: "No credit card in Canada earns AIR MILES in 2027: the program became BMO's Blue Rewards in June 2026 and BMO's AIR MILES Mastercards now earn Blue Points. Here's what changed, what the Blue Rewards cards earn, and the best alternatives."
 excerpt: "AIR MILES is now Blue Rewards. BMO's former AIR MILES Mastercards earn Blue Points instead of Miles, balances converted with no loss of value, and there are good alternatives if you'd rather not follow the program."
 primaryKeyword: "air miles credit card canada"
 publishedAt: 2026-10-23T12:00:00-04:00

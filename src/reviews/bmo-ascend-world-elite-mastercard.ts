@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-ascend-world-elite-mastercard',
-    seoTitle: 'BMO Ascend World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO Ascend World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO Ascend World Elite Mastercard Review',
     primaryKeyword: 'bmo ascend world elite mastercard review',
     metaDescription:
-        'BMO Ascend World Elite Mastercard review for 2026: 5x travel BMO Rewards with a $15,000 cap, 3x dining and bills, a $150 annual fee and a 0% balance-transfer offer, and who should skip it.',
+        'BMO Ascend World Elite Mastercard review for 2027: 5x travel BMO Rewards with a $15,000 cap, 3x dining and bills, a $150 annual fee and a 0% balance-transfer offer, and who should skip it.',
     intro:
         'The BMO Ascend World Elite Mastercard is BMO’s travel-tilted Rewards Mastercard: 5 BMO Rewards points per dollar on eligible travel (up to $15,000 a year), 3x on entertainment, dining, and recurring bills (up to $10,000 a year in each of those categories), and 1x everywhere else, with a $150 annual fee. It is not [Eclipse Visa Infinite](/card/bmo-eclipse-visa-infinite-card/), which puts the 5x on groceries, dining, gas, and transit instead. This BMO Ascend World Elite Mastercard review covers that inverted category map, the 0% balance-transfer offer (the staged welcome of up to 115,000 points ended for applications after December 8, 2026), and when [Eclipse Infinite Privilege](/card/bmo-eclipse-visa-infinite-privilege-card/) is the wider 5x stack you actually wanted.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The up-to-115,000 BMO Rewards points welcome (up to $767 in travel value; BMO’s package headline was up to $1,900) was for applications received between September 15, 2026 and December 8, 2026, and has ended. BMO has not posted a new points offer. There is also a 0% introductory rate on balance transfers for 12 months with a 2% transfer fee, for new customers on applications submitted on or after December 15, 2025 (no end date stated). Balances from other BMO credit cards are not eligible, and balance transfers do not earn points.',
     faqs: [
         {
-            question: 'Is the BMO Ascend World Elite Mastercard worth it in 2026?',
+            question: 'Is the BMO Ascend World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when eligible travel, dining, entertainment, and bills are the statement, you stay aware of the $15,000 and $10,000 caps, you meet World Elite income, and you will redeem BMO Rewards. It is not worth it as a 5x grocery card or as a cash-back substitute.',
         },

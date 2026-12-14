@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'national-bank-mc1-mastercard',
-    seoTitle: 'National Bank MC1 Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'National Bank MC1 Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank MC1 Mastercard Review',
     primaryKeyword: 'national bank mc1 mastercard review',
     metaDescription:
-        'National Bank MC1 Mastercard review for 2026: $0 simple Mastercard, no rewards, 20.99% rate despite Low Interest category, vs mycredit and Syncro.',
+        'National Bank MC1 Mastercard review for 2027: $0 simple Mastercard, no rewards, 20.99% rate despite Low Interest category, vs mycredit and Syncro.',
     intro:
         'The National Bank MC1 Mastercard is National Bank’s no-fee, no-rewards starter Mastercard: purchase protection and Mastercard Zero Liability in the current features, extra cards at $0, and a 20.99%-class purchase rate that matches ECHO and Allure — not Syncro’s 8.90%-class rate. The card is still categorized as Low Interest. This National Bank MC1 Mastercard review takes that mismatch seriously: MC1 is simple plastic for people who needed a Mastercard, not a rate card and not [mycredit](/card/national-bank-mycredit-mastercard/)’s 1% restaurant cash back. If you wanted a lower purchase rate, [Syncro](/card/national-bank-syncro-mastercard/) is the National Bank product that currently prints one.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'This card currently lists no welcome bonus, detailed offer, dollar value, or eligibility text. Treat that as “none on file.” Purchase protection is an ongoing benefit, not a signup bonus. Do not copy an ECHO or Platinum rumour onto this starter card.',
     faqs: [
         {
-            question: 'Is the National Bank MC1 Mastercard worth it in 2026?',
+            question: 'Is the National Bank MC1 Mastercard worth it in 2027?',
             answer:
                 'It is worth it as $0 Mastercard plastic with purchase-protection language if you pay in full and do not need rewards. It is not worth it as a low-interest card — the rate listing currently says otherwise — or as a cash-back card.',
         },

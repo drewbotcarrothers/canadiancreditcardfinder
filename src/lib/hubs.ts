@@ -52,10 +52,10 @@ const BASIC_CASH_BACK_NAME = /simplii financial cash back|simplycash card from/i
 export const HUBS: HubDefinition[] = [
     {
         slug: 'travel',
-        title: 'Best Travel Credit Cards in Canada (2026), Compared',
-        h1: 'Best Travel Credit Cards in Canada (2026)',
+        title: 'Best Travel Credit Cards in Canada (2027), Compared',
+        h1: 'Best Travel Credit Cards in Canada (2027)',
         description:
-            'Compare the best travel credit cards in Canada for 2026: Aeroplan, WestJet, hotel and flexible points cards, with annual fees, welcome bonuses and reviews.',
+            'Compare the best travel credit cards in Canada for 2027: Aeroplan, WestJet, hotel and flexible points cards, with annual fees, welcome bonuses and reviews.',
         intro:
             'Choosing a travel credit card in Canada usually comes down to how you fly and how you redeem points. Airline-branded cards can be a strong fit if you already use that program, while hotel and flexible rewards cards may suit mixed travel. Weigh the annual fee against welcome bonuses, travel insurance, and lounge or companion benefits before you apply. The cards below are categorized as travel or earn a well-known travel rewards program.',
         navLabel: 'Travel',
@@ -81,10 +81,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'cash-back',
-        title: 'Best Cash Back Credit Cards in Canada (2026): No-Fee Picks',
-        h1: 'Best Cash Back Credit Cards in Canada (2026)',
+        title: 'Best Cash Back Credit Cards in Canada (2027): No-Fee Picks',
+        h1: 'Best Cash Back Credit Cards in Canada (2027)',
         description:
-            'The best cash back credit cards in Canada for 2026, including no annual fee cash back cards and premium picks. Compare earn rates, fees and welcome bonuses.',
+            'The best cash back credit cards in Canada for 2027, including no annual fee cash back cards and premium picks. Compare earn rates, fees and welcome bonuses.',
         intro:
             'Cash back credit cards return a percentage of what you spend, typically as a statement credit. They are often the simplest rewards option in Canada if you would rather not track points or airline programs. Compare bonus categories such as groceries and gas, how cash back is redeemed, and whether a higher annual fee is worth the extra earning rate. No annual fee cash back cards sit in the same list as paid ones, so check the annual fee on each card. This list includes every cash back card we currently track.',
         navLabel: 'Cash Back',
@@ -94,10 +94,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'no-annual-fee',
-        title: 'Best No Fee Credit Cards in Canada (2026): $0 Annual Fee',
-        h1: 'Best No Annual Fee Credit Cards in Canada (2026)',
+        title: 'Best No Fee Credit Cards in Canada (2027): $0 Annual Fee',
+        h1: 'Best No Annual Fee Credit Cards in Canada (2027)',
         description:
-            'Compare the best no fee credit cards in Canada for 2026. Every card here lists a $0 annual fee: cash back, rewards and travel options with full reviews.',
+            'Compare the best no fee credit cards in Canada for 2027. Every card here lists a $0 annual fee: cash back, rewards and travel options with full reviews.',
         intro:
             'No annual fee credit cards charge $0 per year to keep the account open. That can make them a practical everyday card, a student option, or a complement to a premium travel card. Compare earning rates, welcome bonuses, and purchase interest rates — a $0 fee does not automatically mean the best overall value. The cards below currently list a $0 annual fee.',
         navLabel: 'No Annual Fee',
@@ -107,10 +107,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'students',
-        title: 'Best Student Credit Cards in Canada (2026), Compared',
-        h1: 'Best Student Credit Cards in Canada (2026)',
+        title: 'Best Student Credit Cards in Canada (2027), Compared',
+        h1: 'Best Student Credit Cards in Canada (2027)',
         description:
-            'Compare the best student credit cards in Canada for 2026. See no-fee and student versions of cash back, travel, and rewards cards with current fees.',
+            'Compare the best student credit cards in Canada for 2027. See no-fee and student versions of cash back, travel, and rewards cards with current fees.',
         intro:
             'Student credit cards in Canada are usually built for thinner credit files and often carry no annual fee. Many are student versions of cash-back or travel cards, with similar earn rates and lower or waived fees. Compare how you qualify, whether the card reports to the credit bureau, and if you can keep the product after graduation. The cards below currently list Student as the category, or include student in the card name.',
         navLabel: 'Students',
@@ -146,10 +146,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'rewards',
-        title: 'Best Rewards Credit Cards in Canada (2026), Compared',
-        h1: 'Best Rewards Credit Cards in Canada (2026)',
+        title: 'Best Rewards Credit Cards in Canada (2027), Compared',
+        h1: 'Best Rewards Credit Cards in Canada (2027)',
         description:
-            'Compare the best rewards credit cards in Canada for 2026. See Visa and Mastercard points cards side by side with annual fees, welcome bonuses and reviews.',
+            'Compare the best rewards credit cards in Canada for 2027. See Visa and Mastercard points cards side by side with annual fees, welcome bonuses and reviews.',
         intro:
             'Rewards credit cards earn points you can redeem for travel, merchandise, or statement credits, rather than automatic cash back. In Canada that includes Membership Rewards, Scene+, Avion, Aventura, and store programs such as PC Optimum. Compare welcome bonuses, annual fees, and whether you will actually use the redemption options. This list includes every points-based rewards card we currently track.',
         navLabel: 'Rewards',
@@ -157,10 +157,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'groceries',
-        title: 'Best Grocery Credit Cards in Canada (2026), Compared',
-        h1: 'Best Grocery Credit Cards in Canada (2026)',
+        title: 'Best Grocery Credit Cards in Canada (2027), Compared',
+        h1: 'Best Grocery Credit Cards in Canada (2027)',
         description:
-            'Compare the best grocery credit cards in Canada for 2026: PC Optimum, Costco and cash back cards that earn more at the supermarket, with fees and reviews.',
+            'Compare the best grocery credit cards in Canada for 2027: PC Optimum, Costco and cash back cards that earn more at the supermarket, with fees and reviews.',
         intro:
             'Grocery credit cards pay a higher rate on supermarket spending than on general purchases. Some return cash back in grocery categories; others earn PC Optimum, Scene+ at Sobeys-family stores, or Costco-focused cash back. Compare annual fees against how much you spend on groceries, and whether a store or club membership is required. The cards below currently list grocery as a bonus earn category or belong to a grocery-focused program.',
         navLabel: 'Groceries',
@@ -168,10 +168,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'low-interest',
-        title: 'Best Low Interest Credit Cards in Canada (2026), Compared',
-        h1: 'Best Low Interest Credit Cards in Canada (2026)',
+        title: 'Best Low Interest Credit Cards in Canada (2027), Compared',
+        h1: 'Best Low Interest Credit Cards in Canada (2027)',
         description:
-            'Looking for a low interest credit card? Compare the best low interest credit cards in Canada for 2026 by purchase rate, annual fee and balance transfer terms.',
+            'Looking for a low interest credit card? Compare the best low interest credit cards in Canada for 2027 by purchase rate, annual fee and balance transfer terms.',
         intro:
             'Low interest credit cards charge a lower purchase rate than typical Canadian cards, which can matter if you sometimes carry a balance. Rewards are usually modest compared with cash-back or travel cards. Compare the annual fee against the rate difference, and whether a promotional rate expires. The cards below are the low-interest cards we currently track.',
         navLabel: 'Low Interest',
@@ -209,10 +209,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'us-dollar',
-        title: 'Best U.S. Dollar Credit Cards in Canada (2026), Compared',
-        h1: 'Best U.S. Dollar Credit Cards in Canada (2026)',
+        title: 'Best U.S. Dollar Credit Cards in Canada (2027), Compared',
+        h1: 'Best U.S. Dollar Credit Cards in Canada (2027)',
         description:
-            'Compare the best U.S. dollar credit cards in Canada for 2026. See USD billing, foreign-exchange savings, fees, and rewards.',
+            'Compare the best U.S. dollar credit cards in Canada for 2027. See USD billing, foreign-exchange savings, fees, and rewards.',
         intro:
             'U.S. dollar credit cards issued in Canada bill in USD, which can reduce conversion fees when you spend with U.S. merchants. You typically need a U.S. dollar bank account to pay the statement. Compare annual fees, rewards, and whether the card is worth it for how often you pay in USD. The cards below are the U.S. dollar cards we currently track.',
         navLabel: 'U.S. Dollar',
@@ -248,10 +248,10 @@ export const HUBS: HubDefinition[] = [
     },
     {
         slug: 'premium',
-        title: 'Best Premium Credit Cards in Canada (2026): Perks & Fees',
-        h1: 'Best Premium Credit Cards in Canada (2026)',
+        title: 'Best Premium Credit Cards in Canada (2027): Perks & Fees',
+        h1: 'Best Premium Credit Cards in Canada (2027)',
         description:
-            'Compare the best premium credit cards in Canada for 2026: lounge access, travel insurance, annual credits and higher earn rates, weighed against the annual fee.',
+            'Compare the best premium credit cards in Canada for 2027: lounge access, travel insurance, annual credits and higher earn rates, weighed against the annual fee.',
         intro:
             'Premium credit cards in Canada usually charge a higher annual fee in exchange for stronger earn rates, travel insurance, lounge access, or a larger welcome bonus. Typical names include Visa Infinite Privilege, World Elite, Reserve, and The Platinum Card. Weigh the fee against benefits you will actually use — a $150 card can be a better fit than a $599 card if you will not use the extras. The cards below currently list an annual fee of at least $120, excluding student products and basic cash-back cards that only meet the fee cut.',
         navLabel: 'Premium',

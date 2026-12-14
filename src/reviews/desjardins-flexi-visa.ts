@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'desjardins-flexi-visa',
-    seoTitle: 'Desjardins Flexi Visa Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Desjardins Flexi Visa Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Flexi Visa Review',
     primaryKeyword: 'desjardins flexi visa review',
     metaDescription:
-        'Desjardins Flexi Visa review for 2026: 10.90% purchase rate, $0 fee, vs TD Low Rate and Bonus Visa, short-trip insurance note, who should skip it.',
+        'Desjardins Flexi Visa review for 2027: 10.90% purchase rate, $0 fee, vs TD Low Rate and Bonus Visa, short-trip insurance note, who should skip it.',
     intro:
         'The Desjardins Flexi Visa is the caisse’s no-fee rate Visa: a 10.90%-class purchase rate, 12.90%-class cash advances, extra cards currently at $0, and no rewards program. Features currently add travel insurance for trips up to three days, mobile-device insurance, purchase protection, and extended warranty — short-trip coverage, not a two-week medical policy. This Desjardins Flexi Visa review treats the product as a rate tool that currently undercuts [TD Low Rate Visa](/card/td-low-rate-visa-card/)’s 12.90%-class purchase rate and $25-class fee, and tells you when [Desjardins Bonus Visa](/card/desjardins-bonus-visa/) or Cash Back Visa is the better card because you pay in full.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'This card currently lists no welcome bonus, detailed offer, dollar value, or eligibility text. Treat that as “none on file.” If Desjardins is running a 0% window on the Flexi application page, use that page. Do not copy TD’s six-month purchase teaser onto this card.',
     faqs: [
         {
-            question: 'Is the Desjardins Flexi Visa worth it in 2026?',
+            question: 'Is the Desjardins Flexi Visa worth it in 2027?',
             answer:
                 'It is worth it when you will carry a purchase balance, 10.90% plus $0 beats the card you have now, and you pay it down. It is not worth it as a rewards Visa or as a card you pay in full.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'simplycash-card-from-american-express',
-    seoTitle: 'SimplyCash Card from American Express Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'SimplyCash Card from American Express Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'SimplyCash Card from American Express Review',
     primaryKeyword: 'simplycash card from american express review',
     metaDescription:
-        'SimplyCash Card from American Express review for 2026: no annual fee, 2% gas and grocery up to $15,000, 1.25% on other purchases, up to $100 welcome.',
+        'SimplyCash Card from American Express review for 2027: no annual fee, 2% gas and grocery up to $15,000, 1.25% on other purchases, up to $100 welcome.',
     intro:
         'The SimplyCash Card from American Express is the no-fee cash-back Amex: no January membership, 2% cash back at stand-alone gas stations and stand-alone grocery stores in Canada on up to $15,000 in combined purchases a year, and 1.25% on everything else. Cash back is applied once a year as a statement credit on your September statement. It is the card you keep when you like American Express but will not pay for Preferred’s 2% catch-all. This SimplyCash Card review covers that annual payout, the current welcome of up to $100, and when [SimplyCash Preferred](/card/simplycash-preferred-card-from-american-express/) or [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the better everyday card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'New SimplyCash cardmembers earn a bonus 5% cash back on all purchases in the first 3 months of Cardmembership, up to a maximum of $2,000 in purchases, which is up to $100 in bonus cash back, on top of the regular cash-back rates. Once $2,000 in purchases is reached, or after 3 months, whichever comes first, the regular rates apply. Cash back, including the bonus, is credited annually on your September statement. Only new SimplyCash Card from American Express cardmembers are eligible. Current or former SimplyCash cardmembers may be approved and are not eligible for this cash back offer. Do not force extra spend past $2,000 to chase a bonus that has already capped. Compare SimplyCash with Preferred on the ongoing 1.25% versus 2% gap, not on a $100 signup.',
     faqs: [
         {
-            question: 'Is the SimplyCash Card from American Express worth it in 2026?',
+            question: 'Is the SimplyCash Card from American Express worth it in 2027?',
             answer:
                 'It is worth it as a $0 Amex cash-back card when enough of your spend lands at stand-alone gas stations and grocery stores that take American Express, inside the $15,000 combined cap, and you will not clear Preferred’s monthly fee. It is not worth it as a Costco card, a superstore card, or a card you revolve.',
         },

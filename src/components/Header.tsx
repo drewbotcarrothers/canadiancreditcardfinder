@@ -45,18 +45,18 @@ export default function Header() {
                         </picture>
                     </a>
 
-                    <nav className="hidden md:flex items-center space-x-8">
-                        <a
-                            href="/"
-                            className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
-                        >
-                            Home
-                        </a>
+                    <nav className="hidden md:flex items-center space-x-6">
                         <a
                             href="/finder/"
                             className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
                         >
                             Finder
+                        </a>
+                        <a
+                            href="/credit-card-offers/"
+                            className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                        >
+                            Offers
                         </a>
                         <a
                             href="/guides/"
@@ -71,10 +71,10 @@ export default function Header() {
                             Stacks
                         </a>
                         <a
-                            href="/about/"
+                            href="/tools/points-value-calculator/"
                             className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
                         >
-                            About
+                            Tools
                         </a>
                         <a
                             href="/playbook/?utm_source=site&utm_medium=cta&utm_campaign=ebook&utm_content=nav"
@@ -125,7 +125,14 @@ export default function Header() {
                                 className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
                                 onClick={() => setMobileMenuOpen(false)}
                             >
-                                Finder
+                                Finder &amp; Spend Calculator
+                            </a>
+                            <a
+                                href="/credit-card-offers/"
+                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                onClick={() => setMobileMenuOpen(false)}
+                            >
+                                Card Offers This Month
                             </a>
                             <a
                                 href="/guides/"
@@ -142,25 +149,32 @@ export default function Header() {
                                 Stacks
                             </a>
                             <a
+                                href="/tools/points-value-calculator/"
+                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                onClick={() => setMobileMenuOpen(false)}
+                            >
+                                Points Value Calculator
+                            </a>
+                            <a
+                                href="/no-foreign-transaction-fee-credit-cards/"
+                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                onClick={() => setMobileMenuOpen(false)}
+                            >
+                                No FX Fee Cards
+                            </a>
+                            <a
+                                href="/data/credit-card-index/"
+                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                onClick={() => setMobileMenuOpen(false)}
+                            >
+                                Credit Card Index
+                            </a>
+                            <a
                                 href="/about/"
                                 className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
                                 onClick={() => setMobileMenuOpen(false)}
                             >
                                 About
-                            </a>
-                            <a
-                                href="/editorial-policy/"
-                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
-                                onClick={() => setMobileMenuOpen(false)}
-                            >
-                                Editorial Policy
-                            </a>
-                            <a
-                                href="/contact/"
-                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
-                                onClick={() => setMobileMenuOpen(false)}
-                            >
-                                Contact
                             </a>
                             <a
                                 href="/playbook/?utm_source=site&utm_medium=cta&utm_campaign=ebook&utm_content=nav-mobile"

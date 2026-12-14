@@ -57,7 +57,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Pays in full, wants a fair return, and does not want to juggle cards.',
         stackSummary: 'One $0 cash-back card (Tangerine, SimplyCash, or Rogers Red).',
         h1: 'The set-and-forget cash back stack (Canada)',
-        metaTitle: 'Set-and-Forget Cash Back Credit Card Stack (Canada 2026)',
+        metaTitle: 'Set-and-Forget Cash Back Credit Card Stack (Canada 2027)',
         metaDescription:
             'A simple Canadian cash-back stack: one no-fee card for everyday spend. See Tangerine, SimplyCash, and Rogers Red with live fees from our catalog.',
         complexity: '1-card',
@@ -144,7 +144,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Comfortable with a few cards so every everyday dollar earns its best rate.',
         stackSummary: 'Cobalt for food + Passport VI backup ± flat Mastercard catch-all.',
         h1: 'The category maximizer credit card stack (Canada)',
-        metaTitle: 'Category Maximizer Credit Card Stack Canada (2026)',
+        metaTitle: 'Category Maximizer Credit Card Stack Canada (2027)',
         metaDescription:
             'Build a Canadian everyday stack: high-earn food card, Visa or Mastercard backup, and optional catch-all. Live fees from our catalog.',
         complexity: '3+ card',
@@ -245,7 +245,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Family shop runs through Costco and a Loblaw banner — acceptance comes first.',
         stackSummary: 'CIBC Costco + PC World Elite (or PC World) ± bills/travel Visa.',
         h1: 'The Costco and family household credit card stack (Canada)',
-        metaTitle: 'Costco & Family Credit Card Stack Canada (2026)',
+        metaTitle: 'Costco & Family Credit Card Stack Canada (2027)',
         metaDescription:
             'Canadian family stack built around Costco Mastercard acceptance and Loblaws-family PC Optimum, with live fees from our catalog.',
         complexity: '2–3 card',
@@ -342,7 +342,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Collects toward a trip from normal spending — not from opening cards every month.',
         stackSummary: 'Cobalt + Aeroplan Visa Infinite + Passport VI (or Scene+ path).',
         h1: 'The points traveller credit card stack (Canada)',
-        metaTitle: 'Points Traveller Credit Card Stack Canada (2026)',
+        metaTitle: 'Points Traveller Credit Card Stack Canada (2027)',
         metaDescription:
             'Canadian travel points stack: flexible earner, airline cobrand, and no-foreign-fee backup. Live fees from our catalog.',
         complexity: '2–3+ card',
@@ -439,7 +439,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Tracks welcome offers and issuer rules — this page covers keepers and eligibility only.',
         stackSummary: 'Keeper examples: Cobalt, Passport VI, Aeroplan Infinite — plus offer hygiene.',
         h1: 'Welcome offers and keeper cards (Canada)',
-        metaTitle: 'Credit Card Welcome Offers & Keeper Cards Canada (2026)',
+        metaTitle: 'Credit Card Welcome Offers & Keeper Cards Canada (2027)',
         metaDescription:
             'How Canadians think about welcome-offer eligibility and long-term keeper cards. No churning how-to — live fees and rules from our catalog.',
         complexity: '3+ (pipeline + keepers)',
@@ -528,7 +528,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Needs approval and a Canadian credit file before earn rates matter.',
         stackSummary: 'Amex Green, RBC ION, or a student $0 card — then upgrade later.',
         h1: 'The newcomer and credit builder stack (Canada)',
-        metaTitle: 'First Credit Card Stack for Newcomers & Students (Canada 2026)',
+        metaTitle: 'First Credit Card Stack for Newcomers & Students (Canada 2027)',
         metaDescription:
             'Start Canadian credit with $0 cards from our catalog: Amex Green, RBC ION, and student options. Approval is never guaranteed.',
         complexity: '1-card',
@@ -620,7 +620,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Snowbirds, US shoppers, and anyone tired of paying ~2.5% on foreign currency.',
         stackSummary: 'Add Passport VI (or Home Trust / Scotia Gold Amex) to your domestic stack.',
         h1: 'The cross-border and no-FX credit card stack (Canada)',
-        metaTitle: 'No Foreign Transaction Fee Credit Card Stack Canada (2026)',
+        metaTitle: 'No Foreign Transaction Fee Credit Card Stack Canada (2027)',
         metaDescription:
             'Add a no-FX Canadian card for USD and travel spend: Passport Infinite, Scotia Gold Amex, or Home Trust.',
         complexity: '+1 card',
@@ -707,7 +707,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Wants rewards on rent, taxes, freelancing costs, or landlord expenses.',
         stackSummary: 'Momentum VI or TD Cash Back Infinite for bills ± flat catch-all; freelancer/landlord angles.',
         h1: 'The big-bill payer credit card stack (Canada)',
-        metaTitle: 'Credit Cards for Rent, Bills & Business Spend Canada (2026)',
+        metaTitle: 'Credit Cards for Rent, Bills & Business Spend Canada (2027)',
         metaDescription:
             'Canadian stacks for recurring bills, freelancers, and landlords: Momentum Infinite, TD Cash Back Infinite, and flat catch-alls with live fees.',
         complexity: '1–2 added cards',
@@ -803,7 +803,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Layers portals and store loyalty on top of the card — card choice is tactical.',
         stackSummary: 'Pick the best catalog card per merchant (PC, Costco, Triangle, Tangerine, Amazon).',
         h1: 'The deal stacker approach (Canada)',
-        metaTitle: 'Stack Credit Cards with Portals & Loyalty Canada (2026)',
+        metaTitle: 'Stack Credit Cards with Portals & Loyalty Canada (2027)',
         metaDescription:
             'Canadian deal stacking: choose the right card per merchant — PC Optimum, Costco, Triangle, Tangerine, Amazon — then layer loyalty. Live fees from our catalog.',
         complexity: 'Tactical (any)',
@@ -899,7 +899,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         shortWho: 'Buys lounges, insurance, and travel credits — the fee is fine if the perks get used.',
         stackSummary: 'Amex Platinum ± Cobalt or Gold ± optional Marriott; or Passport VI lounge path.',
         h1: 'The premium perks credit card stack (Canada)',
-        metaTitle: 'Premium Travel Perks Credit Card Stack Canada (2026)',
+        metaTitle: 'Premium Travel Perks Credit Card Stack Canada (2027)',
         metaDescription:
             'Canadian premium stack focused on lounges and travel perks: Amex Platinum, Gold, Cobalt, Passport Infinite. Live fees from our catalog.',
         complexity: '1–3 premium',

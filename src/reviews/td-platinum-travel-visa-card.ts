@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-platinum-travel-visa-card',
-    seoTitle: 'TD Platinum Travel Visa Card Review (2026): Worth It?',
+    seoTitle: 'TD Platinum Travel Visa Card Review (2027): Worth It?',
     h1: 'TD Platinum Travel Visa Card Review',
     primaryKeyword: 'td platinum travel visa card review',
     metaDescription:
-        'TD Platinum Travel Visa Card review for 2026: TD Rewards vs First Class Travel Infinite, Expedia For TD earn, $89 fee, welcome bonus, who should skip it.',
+        'TD Platinum Travel Visa Card review for 2027: TD Rewards vs First Class Travel Infinite, Expedia For TD earn, $89 fee, welcome bonus, who should skip it.',
     intro:
         'The TD Platinum Travel Visa Card is TD’s accessible flexible-travel Visa, not an Air Canada cobrand and not Infinite: TD Rewards points, 6x when you book through Expedia For TD, 4.5x on groceries, dining, and public transit, 3x on recurring bills and streaming, and 1.5x on everything else, at a Platinum fee currently waived in year one. If you wanted [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/), that card is the same shape at higher multipliers and Infinite income. This TD Platinum Travel Visa Card review unpacks the modest 90-day welcome, when Aeroplan Platinum is the cobrand you actually wanted, and why skipping Expedia For TD makes this an expensive 1.5x card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer is several pieces: TD Rewards points on the first purchase, 35,000 more when you spend $3,000 within 180 days of opening, and a first-year annual-fee rebate (primary and first additional cardholder). You need both point stages plus the rebate to match the headline “up to” value. Eligibility currently excludes customers who activated and/or closed a TD Platinum Travel Visa account in the last 12 months. Hit the $3,000 in 180 days with grocery and a booking you would make anyway; do not force spend that is not already in the budget. Still read TD’s live terms.',
     faqs: [
         {
-            question: 'Is the TD Platinum Travel Visa Card worth it in 2026?',
+            question: 'Is the TD Platinum Travel Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you will book through Expedia For TD, grocery and dining spend will use 4.5x, and you want TD Rewards without Infinite income. It is not worth it as an Aeroplan substitute, as a First Class Travel stand-in if you already qualify, or as a card you plan to revolve.',
         },

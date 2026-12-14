@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-british-airways-visa-infinite',
-    seoTitle: 'RBC British Airways Visa Infinite Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC British Airways Visa Infinite Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC British Airways Visa Infinite Review',
     primaryKeyword: 'rbc british airways visa infinite review',
     metaDescription:
-        'RBC British Airways Visa Infinite review for 2026: Avios earn, 3x British Airways, 2x dining, annual fee, welcome bonus, and vs Avion and WestJet.',
+        'RBC British Airways Visa Infinite review for 2027: Avios earn, 3x British Airways, 2x dining, annual fee, welcome bonus, and vs Avion and WestJet.',
     intro:
         'The RBC British Airways Visa Infinite is RBC’s Avios cobrand: three Avios per dollar on eligible British Airways purchases, two on dining and food delivery, and one on everything else, at a mid-fee Visa Infinite price. It is built for Canadians who actually fly British Airways or the wider Avios family (Aer Lingus, Iberia, and partner award seats), not for people who wanted another Avion card with a Union Flag. This RBC British Airways Visa Infinite review covers the 50,000-Avios welcome offer, why Avios is not Avion, and when [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) or the [WestJet RBC World Elite Mastercard](/card/westjet-rbc-world-elite-mastercard/) is the less awkward airline fit.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'New cardholders get 50,000 bonus Avios when $6,000 or more in qualifying net purchases and pre-authorized bill payments posts to the account within the first 90 days. The bonus lands in your British Airways Club account about 15 weeks after you reach $6,000, and the account must stay open and in good standing. RBC publishes no end date for the offer. Eligibility currently excludes existing cardholders on any RBC Royal Bank personal credit card account who transfer to this product. Do not product-change from Avion or WestJet RBC expecting this bonus, and do not force dining spend to look busy on a cobrand you will not fly.',
     faqs: [
         {
-            question: 'Is the RBC British Airways Visa Infinite worth it in 2026?',
+            question: 'Is the RBC British Airways Visa Infinite worth it in 2027?',
             answer:
                 'It is worth it when you fly British Airways or redeem Avios, will use 2x dining, and can apply as a new RBC cardholder and spend $6,000 in the first 90 days. It is not worth it as an Avion substitute, an Air Canada cobrand, or a card you revolve.',
         },

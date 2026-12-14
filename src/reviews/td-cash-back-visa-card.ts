@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-cash-back-visa-card',
-    seoTitle: 'TD Cash Back Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'TD Cash Back Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD Cash Back Visa Card Review',
     primaryKeyword: 'td cash back visa card review',
     metaDescription:
-        'TD Cash Back Visa Card review for 2026: $0 fee, 1% grocery and bills cash back, $5,000 caps, vs Infinite, and who should skip it.',
+        'TD Cash Back Visa Card review for 2027: $0 fee, 1% grocery and bills cash back, $5,000 caps, vs Infinite, and who should skip it.',
     intro:
         'The TD Cash Back Visa Card is TD’s no-fee everyday cash-back card: 1% Cash Back Dollars on grocery, gas, EV charging, public transit, recurring bills, and streaming, then 0.5% on everything else, with extra cards currently at $0. It is the honest product when you cannot (or should not) pay for [TD Cash Back Visa Infinite](/card/td-cash-back-visa-infinite-card/)’s 3% stack. This TD Cash Back Visa Card review covers the per-category annual caps in the detailed features, why no welcome bonus is listed, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or Infinite is the better everyday Visa.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'This card currently lists no welcome bonus, detailed offer, dollar value, or eligibility text. Treat that as “none on file,” not as a hidden 10% window copied from Infinite. If TD is running a limited-time cash offer on the no-fee Visa, it will be on their application page — use that, not this paragraph.',
     faqs: [
         {
-            question: 'Is the TD Cash Back Visa Card worth it in 2026?',
+            question: 'Is the TD Cash Back Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you want TD cash back at $0 and the 1% stack matches how you spend, under the caps. It is not worth it as a 3% Infinite substitute, a 2% Tangerine substitute, or a card you revolve.',
         },

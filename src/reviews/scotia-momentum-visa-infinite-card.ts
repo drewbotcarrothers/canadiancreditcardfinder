@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotia-momentum-visa-infinite-card',
-    seoTitle: 'Scotia Momentum Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotia Momentum Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotia Momentum Visa Infinite Card Review',
     primaryKeyword: 'scotia momentum visa infinite card review',
     metaDescription:
-        'Scotia Momentum Visa Infinite Card review for 2026: 4% grocery and recurring cash back, first-year fee waiver, 10% welcome offer, and who should skip it.',
+        'Scotia Momentum Visa Infinite Card review for 2027: 4% grocery and recurring cash back, first-year fee waiver, 10% welcome offer, and who should skip it.',
     intro:
         'The Scotia Momentum Visa Infinite Card is Scotiabank’s paid grocery-and-bills cash-back Infinite: 4% on groceries and recurring payments and 2% on gas, EV charging, transit, rideshare and food delivery (each on up to $25,000 of spending a year), a first-year annual-fee waiver on the special offer, and a short 10% welcome window — not Scene+ points, and not Passport’s lounge passes. It is for households that already shop and autopay on a Visa and would rather see cash back than movies. This Scotia Momentum Visa Infinite Card review covers the two-year Scotiabank-card exclusion, when the cheaper [Momentum Visa](/card/scotia-momentum-visa-card/) is enough, and how it stacks up against [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer pays 10% cash back on the first $2,000 in purchases in the first three months (up to $200, including your regular cash back) for accounts opened November 2, 2026 to April 30, 2027. The bonus portion can be redeemed about five months after opening. The same offer adds a 0% balance-transfer rate for 12 months (2% fee) and waives the first-year fee on the primary and additional cards. Eligibility is strict: current or former primary or secondary Scotiabank personal cardholders in the past two years, people who switch from an existing Scotiabank personal card, and Scotiabank employees are not eligible. That catches almost everyone who already has Passport, Gold Amex, or another Momentum. Hit the $2,000 cap with grocery and bills you would pay anyway. Do not product-change into Infinite and expect the bonus.',
     faqs: [
         {
-            question: 'Is the Scotia Momentum Visa Infinite Card worth it in 2026?',
+            question: 'Is the Scotia Momentum Visa Infinite Card worth it in 2027?',
             answer:
                 'It is worth it when grocery and recurring bills are large enough that 4% minus the ongoing fee still beats a cheaper Momentum or a $0 card, and when you qualify on income. It is not worth it as a Scene+ substitute or as a card for someone who already held a Scotia card and only wanted the 10% window.',
         },

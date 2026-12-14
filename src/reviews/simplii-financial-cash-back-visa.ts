@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'simplii-financial-cash-back-visa',
-    seoTitle: 'Simplii Financial Cash Back Visa Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Simplii Financial Cash Back Visa Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Simplii Financial Cash Back Visa Review',
     primaryKeyword: 'simplii financial cash back visa review',
     metaDescription:
-        'Simplii Financial Cash Back Visa review for 2026: $0 fee, 4% dining cash back, 1.5% gas and grocery caps, the welcome offer, and whether Simplii is worth it.',
+        'Simplii Financial Cash Back Visa review for 2027: $0 fee, 4% dining cash back, 1.5% gas and grocery caps, the welcome offer, and whether Simplii is worth it.',
     intro:
         'The Simplii Financial Cash Back Visa is CIBC’s digital-bank cash-back card, aimed at people who eat out and want a Visa they can use at almost any till. It has no annual fee for the primary cardholder or up to 3 additional cardholders. It pays 4% cash back on restaurants, bars and coffee shops (first $5,000 a year), 1.5% on gas, groceries, drugstores and pre-authorized payments (first $15,000 a year), and 0.5% on everything else. This Simplii Financial Cash Back Visa review covers the caps, the dining-focused welcome offer, and how the card compares with [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) and CIBC’s own Dividend line.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For new cardholders approved from October 26, 2026, Simplii doubles the dining rate to 8% (the regular 4% plus a 4% bonus) on restaurant, bar and coffee shop purchases for your first 3 monthly statement periods or your first $1,000 of those purchases, whichever comes first. That is up to $80 in total cash back, of which $40 is the bonus. Those purchases still count toward the $5,000 annual dining limit. You are not eligible if you opened or cancelled a Simplii Cash Back Visa in the last 12 months, and Simplii can change or withdraw the offer at any time.',
     faqs: [
         {
-            question: 'Is the Simplii Financial Cash Back Visa worth it in 2026?',
+            question: 'Is the Simplii Financial Cash Back Visa worth it in 2027?',
             answer:
                 'It is worth it when dining and coffee are a real share of spend, you will stay under the caps, and you want a $0 fee Visa. It is not worth it as a points or travel card, or as a 5% grocery card.',
         },

@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'rbc-visa-classic-low-rate-option',
     seoTitle:
-        'RBC Visa Classic Low Rate Option Review (2026) — Fees, Rewards & Is It Worth It?',
+        'RBC Visa Classic Low Rate Option Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC Visa Classic Low Rate Option Review',
     primaryKeyword: 'rbc visa classic low rate option review',
     metaDescription:
-        'RBC Visa Classic Low Rate Option review for 2026: 12.99% rate, $20 fee, 1.9% balance-transfer intro vs BMO Preferred Rate and TD Low Rate, who should skip it.',
+        'RBC Visa Classic Low Rate Option review for 2027: 12.99% rate, $20 fee, 1.9% balance-transfer intro vs BMO Preferred Rate and TD Low Rate, who should skip it.',
     intro:
         'The RBC Visa Classic Low Rate Option is RBC’s fixed low-rate Visa: 12.99% on purchases, 14.99% on cash advances including balance transfers, a $20 annual fee that is waived in year one for new applicants who apply by January 12, 2027, and free additional cards. The current offer adds a 1.9% introductory rate on cash advances, including balance transfers, for the first 10 months. RBC no longer offers the RateAdvantage Visa; this is the RBC rate card. There is no rewards program; partner offers from Petro-Canada, Canadian Tire, Rexall and DoorDash are the extras. This review compares that teaser with [BMO Preferred Rate](/card/bmo-preferred-rate-mastercard/) and [TD Low Rate](/card/td-low-rate-visa-card/), and tells you when [RBC ION Visa](/card/rbc-ion-visa/) is the better RBC card because you pay in full.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current offer is a 1.9% introductory interest rate on cash advances, including balance transfers, for the first 10 full monthly statement periods (about 10 months), plus no annual fee for the first year. You must apply online between November 5, 2026 and January 12, 2027. When the intro period ends, any remaining balance moves to the regular 14.99% cash advance rate. Additional cardholders (co-applicant and authorized users) and existing RBC personal credit cardholders applying for or transferring to this card are not eligible. Do not product-change from ION or Avion Platinum expecting 1.9%. Do not transfer more than you can repay when the window ends.',
     faqs: [
         {
-            question: 'Is the RBC Visa Classic Low Rate Option worth it in 2026?',
+            question: 'Is the RBC Visa Classic Low Rate Option worth it in 2027?',
             answer:
                 'It is worth it when you will complete a qualifying transfer, the 1.9% window and 12.99%-class ongoing rate beat the card you have now after $20, and you have a payoff date. It is not worth it as an Avion card or as a card you pay in full.',
         },

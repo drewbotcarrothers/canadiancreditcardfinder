@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'bmo-blue-rewards-world-elite-mastercard',
     seoTitle:
-        'BMO Blue Rewards World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'BMO Blue Rewards World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO Blue Rewards World Elite Mastercard Review',
     primaryKeyword: 'bmo blue rewards world elite mastercard review',
     metaDescription:
-        'BMO Blue Rewards World Elite Mastercard review for 2026: 10 points at partners, 2x grocery and gas, $80,000 income, up to 100,000 welcome points, and who should skip it.',
+        'BMO Blue Rewards World Elite Mastercard review for 2027: 10 points at partners, 2x grocery and gas, $80,000 income, up to 100,000 welcome points, and who should skip it.',
     intro:
         'The BMO Blue Rewards World Elite Mastercard is BMO’s premium card in the program that replaced AIR MILES: 10 Blue Points per $1 at participating partners (including Blue Rewards Travel powered by Expedia), 2 points per $1 on groceries, gas, EV charging, wholesale clubs, and alcohol, and 1 point per $1 everywhere else, at a $150 World Elite fee that is waived in the first year. It is not Eclipse, and it is not [CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/). This BMO Blue Rewards World Elite Mastercard review covers the partner and category caps, the up-to-100,000-point welcome, when the no-fee [Blue Rewards Mastercard](/card/bmo-blue-rewards-mastercard/) is enough, and why partner density matters more than the 10-point headline.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'For applications received between June 2, 2026 and October 31, 2027, BMO advertises up to $1,600 in value; we count only the points. The points piece is up to 100,000 Bonus Points, worth up to $665 at the in-store and eGift rate of 1,500 Points = $10: 45,000 points after $5,000 in net purchases in the first 110 days, another 20,000 after $10,000 in the first 180 days, and another 35,000 after $20,000 in the first 365 days. The rest of the $1,600 is an up-to-$200 NEXUS statement credit in the first year, the first-year fee rebate ($150 primary, plus $50 per additional card added at application), 4 DragonPass lounge passes (BMO values up to $268), 6 months of Instacart+ with a $10 monthly credit (BMO values up to $200; activate by October 31, 2027), and BMO Roadside Assistance (BMO’s market value $75). There is also a 0% introductory rate on balance transfers for 12 months with a 2% transfer fee. Current or former Blue Rewards cardholders who reinstate or reopen the same card during the offer, and existing BMO cardholders who transfer into this product, are not eligible. Points may be cancelled if you cancel within 365 days. Do not force extra spend to chase points if partner and grocery spend were not already in the budget.',
     faqs: [
         {
-            question: 'Is the BMO Blue Rewards World Elite Mastercard worth it in 2026?',
+            question: 'Is the BMO Blue Rewards World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you will use 10 points per $1 at partners inside the $25,000 cap, 2 points on grocery, gas, and wholesale inside the $500-per-category statement cap, and the first-year fee waiver. It is not worth it as a 5% grocery cash-back substitute.',
         },

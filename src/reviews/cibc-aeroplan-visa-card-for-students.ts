@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'cibc-aeroplan-visa-card-for-students',
     seoTitle:
-        'CIBC Aeroplan Visa Card for Students Review (2026) — Fees, Rewards & Is It Worth It?',
+        'CIBC Aeroplan Visa Card for Students Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Aeroplan Visa Card for Students Review',
     primaryKeyword: 'cibc aeroplan visa card for students review',
     metaDescription:
-        'CIBC Aeroplan Visa Card for Students review for 2026: $0 student cobrand, 1x grocery/Air Canada, vs adult Aeroplan Visa, limits, and after graduation.',
+        'CIBC Aeroplan Visa Card for Students review for 2027: $0 student cobrand, 1x grocery/Air Canada, vs adult Aeroplan Visa, limits, and after graduation.',
     intro:
         'The CIBC Aeroplan Visa Card for Students is CIBC’s campus Air Canada cobrand: $0 annual fee, extra cards currently at $0 for up to three, 1 Aeroplan point per dollar on eligible gas, EV charging, groceries, and Air Canada in the short features, and a three-part welcome that currently matches the adult [$0 Aeroplan Visa](/card/cibc-aeroplan-visa-card/)’s first-purchase / four-statement / anniversary shape. Eligibility currently talks about Canadian students with a limit up to $5,000 and international students up to $2,000 — not Infinite income. This review is about starting an Aeroplan pile on a student file, the 1 point per $1.50 catch-all on everything else, and why you should not assume the adult Visa’s terms stay after you convocate.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current detailed offer matches the adult $0 Aeroplan shape: bonus points on first purchase, another dump after $1,500-class spend in the first four statement periods, and an anniversary dump after $10,000-class net purchases in the first twelve. You need all three to match the “up to 10,000 / $200” wrap. Eligibility currently says you may be approved and still miss every bonus if you already received a welcome, additional, or anniversary bonus on an Aeroplan credit card of the same category type with CIBC or another issuer. That is broader than a simple “no CIBC card in 12 months” rule. Do not open this as a second Aeroplan cobrand expecting a fresh dump.',
     faqs: [
         {
-            question: 'Is the CIBC Aeroplan Visa Card for Students worth it in 2026?',
+            question: 'Is the CIBC Aeroplan Visa Card for Students worth it in 2027?',
             answer:
                 'It is worth it when you fly Air Canada, want a $0 cobrand on a student file, and will pay in full. It is not worth it as a grocery cash-back card or as Infinite-without-the-fee.',
         },

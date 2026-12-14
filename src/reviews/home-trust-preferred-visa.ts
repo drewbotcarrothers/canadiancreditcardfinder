@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'home-trust-preferred-visa',
-    seoTitle: 'Home Trust Preferred Visa Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Home Trust Preferred Visa Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Home Trust Preferred Visa Review',
     primaryKeyword: 'home trust preferred visa review',
     metaDescription:
-        'Home Trust Preferred Visa review for 2026: $0 fee, 1% cash back, 0% foreign conversion charge, not available in Quebec, and who should skip it.',
+        'Home Trust Preferred Visa review for 2027: $0 fee, 1% cash back, 0% foreign conversion charge, not available in Quebec, and who should skip it.',
     intro:
         'The Home Trust Preferred Visa is Home Trust Company’s no-fee travel-friendly Visa: 1% cash back on eligible purchases with no cap, and no foreign currency conversion fee — Home Trust’s disclosure statement sets the conversion charge at 0%. It is not offered in Quebec, and Home Trust is not a bank with an issuer hub on this site. This Home Trust Preferred Visa review covers where the no-FX pitch earns its place, the catch that foreign-currency purchases do not earn cash back, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/), [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/), or [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the better fit.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'Home Trust does not advertise a welcome bonus on this card. If a limited-time offer appears, it will be on hometrust.ca. Judge the card on the 0% conversion charge, the flat 1% on domestic purchases, and whether you live outside Quebec.',
     faqs: [
         {
-            question: 'Is the Home Trust Preferred Visa worth it in 2026?',
+            question: 'Is the Home Trust Preferred Visa worth it in 2027?',
             answer:
                 'It is worth it outside Quebec when you want a $0 Visa for foreign-currency spend and accept that those purchases earn no cash back. It is not worth it as a 2% grocery card, a Quebec application, or a card you revolve.',
         },

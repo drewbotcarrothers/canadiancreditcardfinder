@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotiabank-platinum-american-express-card',
     seoTitle:
-        'Scotiabank Platinum American Express Card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotiabank Platinum American Express Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Platinum American Express Card Review',
     primaryKeyword: 'scotiabank platinum american express card review',
     metaDescription:
-        'Scotiabank Platinum American Express Card review for 2026: 2x Scene+ on every purchase, annual fee, welcome bonus, and vs Gold Amex and Passport.',
+        'Scotiabank Platinum American Express Card review for 2027: 2x Scene+ on every purchase, annual fee, welcome bonus, and vs Gold Amex and Passport.',
     intro:
         'The Scotiabank Platinum American Express Card is Scotiabank’s flat-rate Scene+ Amex: two points per dollar on every eligible purchase, a $399 annual fee, and none of Gold Amex’s 6x Sobeys / 5x dining category stack. It is a catch-all for people who already live in Scene+ and will put the whole month on American Express, not a grocery specialist. This Scotiabank Platinum American Express Card review covers the no-FX and lounge perks, the unusually low purchase rate, how strict the two-year Scotiabank-card exclusion is, and when [Gold American Express](/card/scotiabank-gold-american-express-card/) or [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the better Scene+ or travel card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer, for new accounts opened November 2, 2026 to July 1, 2027, is up to 80,000 bonus Scene+ points (about $800 in travel value) over 14 months: 45,000 for $5,000 in eligible purchases in the first 6 months, 25,000 more for $10,000 in the first 12 months, and 10,000 for a purchase in the 14th month. Scotiabank’s “up to $2,800” headline also counts estimated first-14-month earn and savings; we count the bonus points only. Scotiabank’s offers exclude current and former primary or secondary cardholders of a Scotiabank personal credit card in the past two years, people who switch from an existing Scotiabank personal card, and Scotiabank employees. Do not open Platinum Amex as a product-change and expect a bonus.',
     faqs: [
         {
-            question: 'Is the Scotiabank Platinum American Express Card worth it in 2026?',
+            question: 'Is the Scotiabank Platinum American Express Card worth it in 2027?',
             answer:
                 'It is worth it when you will put a large Amex-accepted statement on Scene+ at a flat 2x. It is not worth it as a Sobeys specialist (see Gold Amex) or a card you revolve.',
         },

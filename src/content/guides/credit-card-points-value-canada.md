@@ -8,6 +8,7 @@ publishedAt: 2026-10-09T12:00:00-04:00
 updatedAt: 2026-10-09T12:00:00-04:00
 sortOrder: 11
 hubLinks:
+  - { href: "/tools/points-value-calculator/", label: "Points value calculator" }
   - { href: "/best/rewards/", label: "Best rewards cards" }
   - { href: "/best/travel/", label: "Best travel cards" }
   - { href: "/best/cash-back/", label: "Best cash back cards" }
@@ -18,7 +19,7 @@ relatedCardSlugs:
   - td-aeroplan-visa-infinite-card
 ---
 
-**A credit card point has no single value. It is worth whatever you can buy with it, divided by the number of points you spend.** Some Canadian programs fix that number for you (100 Scene+ points take $1 off travel, for example). Others, like Aeroplan, let the value float with the price of the flight. Once you know which kind of currency you hold, you can compare a "5 points per dollar" card with a "2% cash back" card honestly.
+**A credit card point has no single value. It is worth whatever you can buy with it, divided by the number of points you spend.** Some Canadian programs fix that number for you (100 Scene+ points take $1 off travel, for example). Others, like Aeroplan, let the value float with the price of the flight. Once you know which kind of currency you hold, you can compare a "5 points per dollar" card with a "2% cash back" card honestly — or plug your balance straight into our [credit card points value calculator](/tools/points-value-calculator/).
 
 This guide explains how value is calculated, then walks through the major Canadian programs one at a time. Every ratio below links to the program's own page. Programs change their rules, so treat the links as the source of truth.
 

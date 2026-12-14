@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-avion-visa-infinite-privilege',
-    seoTitle: 'RBC Avion Visa Infinite Privilege Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC Avion Visa Infinite Privilege Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC Avion Visa Infinite Privilege Review',
     primaryKeyword: 'rbc avion visa infinite privilege review',
     metaDescription:
-        'RBC Avion Visa Infinite Privilege review for 2026: $399 fee, 1.25x Avion on all spend, up to 100,000 welcome points to Nov 25, 6 lounge visits, and who should skip it.',
+        'RBC Avion Visa Infinite Privilege review for 2027: $399 fee, 1.25x Avion on all spend, up to 100,000 welcome points to Nov 25, 6 lounge visits, and who should skip it.',
     intro:
         'The RBC Avion Visa Infinite Privilege is RBC’s premium flexible-points card: a $399 annual fee, 1.25 Avion points on all qualifying purchases instead of a travel-only bump, double redemption value on business and first-class tickets, six airport lounge visits a year and a full travel insurance package. It is aimed at households with $200,000 in income that already spend enough for a flat 1.25x rate to matter and will actually book premium-cabin travel. This RBC Avion Visa Infinite Privilege review weighs the fee against the three-part welcome offer, explains who should stay on [Avion Visa Infinite](/card/rbc-avion-visa-infinite/), and when [The Platinum Card](/card/the-platinum-card/) is the better premium membership.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For new applications received from August 13 to November 25, 2026, the offer is up to 100,000 Avion points in three pieces: 35,000 points on approval, 20,000 bonus points once $5,000 in qualifying net purchases or pre-authorized bill payments post in the first six months, and 45,000 anniversary points 12–16 weeks after your first account anniversary. RBC puts the points at up to $2,000 in travel value (and up to $2,375 counting the six lounge passes the card includes every year). Additional cardholders, and existing RBC personal-card customers switching to Infinite Privilege during the offer, are not eligible, and closing or changing the card before the points post can cost you the rest. Do not force $5,000 of spend if the rest of the card is not a fit.',
     faqs: [
         {
-            question: 'Is the RBC Avion Visa Infinite Privilege worth it in 2026?',
+            question: 'Is the RBC Avion Visa Infinite Privilege worth it in 2027?',
             answer:
                 'It is worth it when your spend is high enough that 1.25x on everything, premium-cabin Avion redemptions, six lounge visits and the insurance package clear a $399 fee. It is not worth it as a first travel card, a grocery specialist, or a product-change bonus hunt.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-u-s-dollar-mastercard',
-    seoTitle: 'BMO U.S. Dollar Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO U.S. Dollar Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO U.S. Dollar Mastercard Review',
     primaryKeyword: 'bmo u.s. dollar mastercard review',
     metaDescription:
-        'BMO U.S. Dollar Mastercard review for 2026: US$49 fee rebated after US$3,000 spend, USD billing, no rewards, and who should skip it.',
+        'BMO U.S. Dollar Mastercard review for 2027: US$49 fee rebated after US$3,000 spend, USD billing, no rewards, and who should skip it.',
     intro:
         'The BMO U.S. Dollar Mastercard is a billing-currency card, not a cash-back card. Statements are in U.S. dollars, so purchases in USD avoid a conversion. The annual fee is US$49, rebated the following year when purchases in a year total US$3,000 or more, and an additional cardholder is free. Purchases are 21.99%. Cash advances are 23.99%, or 21.99% in Quebec. There is no rewards program and no welcome offer. This BMO U.S. Dollar Mastercard review is for people who already hold U.S. dollars and pay U.S. merchants from that account. If you pay in Canadian dollars, [BMO CashBack Mastercard](/card/bmo-cashback-mastercard/) is the grocery card. If you wanted a no-FX travel membership for euros and sterling, [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the other tool.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'BMO does not list a welcome offer on the BMO U.S. Dollar Mastercard. There is no signup bonus. The US$49 annual fee can be rebated the following year if purchases total US$3,000 or more in a year, and that rebate is a fee feature, not a welcome bonus. Do not copy a CashBack 5% grocery window onto this card.',
     faqs: [
         {
-            question: 'Is the BMO U.S. Dollar Mastercard worth it in 2026?',
+            question: 'Is the BMO U.S. Dollar Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you already hold U.S. dollars, spend enough with U.S. merchants to beat the US$49 fee or to trigger the US$3,000 rebate, and you pay in full. It is not worth it as a cash-back card, a welcome-bonus card, or a Canadian everyday Mastercard.',
         },

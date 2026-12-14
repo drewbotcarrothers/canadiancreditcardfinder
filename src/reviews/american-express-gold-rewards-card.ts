@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'american-express-gold-rewards-card',
-    seoTitle: 'American Express Gold Rewards Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'American Express Gold Rewards Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'American Express Gold Rewards Card Review',
     primaryKeyword: 'american express gold rewards card review',
     metaDescription:
-        'American Express Gold Rewards Card review for 2026: annual fee, 2x travel and groceries, travel credit, lounge perks, and whether Gold Rewards is worth it in Canada.',
+        'American Express Gold Rewards Card review for 2027: annual fee, 2x travel and groceries, travel credit, lounge perks, and whether Gold Rewards is worth it in Canada.',
     intro:
         'The American Express Gold Rewards Card is the mid-tier Membership Rewards card in Canada: 2x on travel, gas, grocery, and drugstore, plus an annual travel credit, a Priority Pass membership, and a few complimentary Plaza Premium lounge visits in Canada — without Platinum’s full lounge collection or four-figure fee. It suits households that spread spend across those categories and want points that can move into flights later. This American Express Gold Rewards Card review compares the annual fee with the current welcome-bonus estimate and the travel perks, explains the 2x categories in plain language, and flags when [Cobalt](/card/american-express-cobalt-card/) or [The Platinum Card](/card/the-platinum-card/) is the better Amex.',
     whoItsFor: [

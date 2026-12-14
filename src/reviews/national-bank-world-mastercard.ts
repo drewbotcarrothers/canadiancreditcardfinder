@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'national-bank-world-mastercard',
-    seoTitle: 'National Bank World Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'National Bank World Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank World Mastercard Review',
     primaryKeyword: 'national bank world mastercard review',
     metaDescription:
-        'National Bank World Mastercard review for 2026: $115 fee, 1.25 to 2 points per $1 by yearly spend, 60-day travel insurance, lower income bar than World Elite.',
+        'National Bank World Mastercard review for 2027: $115 fee, 1.25 to 2 points per $1 by yearly spend, 60-day travel insurance, lower income bar than World Elite.',
     intro:
         'The National Bank World Mastercard is the step-down from National Bank’s [World Elite](/card/national-bank-world-elite-mastercard/): a $115 annual fee ($35 for an additional card), À la carte Rewards points that depend on how much you spend in a year (1.25 points per $1 on your first $20,000, 2 points per $1 from $20,001 to $30,000, then 1.25 points), travel medical insurance for trips of up to 60 days, and a lower income bar ($50,000 personal or $80,000 household). It does not include World Elite’s 5x grocery and dining rate, $150 travel expense refund or National Bank Lounge access. This National Bank World Mastercard review explains who the flat earn rate suits and when World Elite, Platinum or Passport is the card you actually wanted.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'No welcome bonus is currently offered. The only promotion on National Bank’s World page ended May 31, 2022. If a new offer appears on National Bank’s page, use that page. Travel insurance is an ongoing benefit, not a signup bonus, and it only counts if you travel.',
     faqs: [
         {
-            question: 'Is the National Bank World Mastercard worth it in 2026?',
+            question: 'Is the National Bank World Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you want National Bank travel points and 60-day travel insurance without World Elite income, and your spending is spread out rather than grocery-heavy. It is not worth it as a 5x grocery substitute, a signup-bonus hunt, or a cash-back card.',
         },

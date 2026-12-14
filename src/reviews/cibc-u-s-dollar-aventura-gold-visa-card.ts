@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'cibc-u-s-dollar-aventura-gold-visa-card',
     seoTitle:
-        'CIBC U.S. Dollar Aventura Gold Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'CIBC U.S. Dollar Aventura Gold Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC U.S. Dollar Aventura Gold Visa Card Review',
     primaryKeyword: 'cibc u.s. dollar aventura gold visa card review',
     metaDescription:
-        'CIBC U.S. Dollar Aventura Gold Visa Card review for 2026: USD Aventura earn, $35 USD fee vs CAD Gold, activity welcome, and who should skip it.',
+        'CIBC U.S. Dollar Aventura Gold Visa Card review for 2027: USD Aventura earn, $35 USD fee vs CAD Gold, activity welcome, and who should skip it.',
     intro:
         'The CIBC U.S. Dollar Aventura Gold Visa Card is CIBC’s USD travel Visa: Aventura points on a U.S. dollar statement, a $35-class USD annual fee, extra cards currently at $0 for up to three, and a $15,000-class household income bar that matches CAD [Aventura Gold](/card/cibc-aventura-gold-visa-card/) — not Infinite. The earn mix in the card’s features is weaker than CAD Gold: 1 point per dollar on eligible CIBC by Expedia travel and 1 point per $2 on everything else, with no grocery 1.5x line printed on this USD card. This CIBC U.S. Dollar Aventura Gold Visa Card review is about billing currency plus a thin Aventura table, not a Gold clone with the fee converted to USD.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current detailed offer pays up to 2,500 Aventura points for completing listed activities within 60 days of approval, with each listed activity currently worth 500 points: share an email address, sign up for eStatements, add an authorized user, hold an eligible CIBC chequing account, and add the card to Apple Pay, Samsung Pay, or Google Pay — plus a one-time first-year annual fee rebate for the primary cardholder. That is an onboarding checklist, not a spend hurdle. Eligibility currently says CIBC may approve you and still withhold the points offer if you opened, transferred, or cancelled another Aventura card in the last 12 months. Do not product-change from CAD Gold expecting this wrap. Do not expect a 20,000-point dump copied from CAD Infinite.',
     faqs: [
         {
-            question: 'Is the CIBC U.S. Dollar Aventura Gold Visa Card worth it in 2026?',
+            question: 'Is the CIBC U.S. Dollar Aventura Gold Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you already use Aventura, hold USD at CIBC, and will accept a thin 1x / 0.5x-style table to keep U.S. spend in the same points pool. It is not worth it as a CAD Gold substitute or as a no-rewards USD Visa if you do not value Aventura.',
         },

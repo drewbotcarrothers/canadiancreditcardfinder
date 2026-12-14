@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'tangerine-money-back-world-mastercard',
     seoTitle:
-        'Tangerine Money-Back World Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Tangerine Money-Back World Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Tangerine Money-Back World Mastercard Review',
     primaryKeyword: 'tangerine money-back world mastercard review',
     metaDescription:
-        'Tangerine Money-Back World Mastercard review for 2026: $0 annual fee, World extras, income bar vs regular Money-Back, and who should skip it.',
+        'Tangerine Money-Back World Mastercard review for 2027: $0 annual fee, World extras, income bar vs regular Money-Back, and who should skip it.',
     intro:
         'The Tangerine Money-Back World Mastercard is the income-gated sibling of Tangerine’s pick-your-categories cash-back card: still no annual fee, World Mastercard lifestyle extras, and the same Money-Back idea as the regular card — not a 5% grocery World Elite. It is the product Tangerine sells when you meet one of its screens ($50,000 gross personal income, $80,000 household, or $250,000 in Tangerine savings or investment funds) and want World perks on a digital-bank Mastercard: Mastercard Travel Pass lounge access (pay per visit), a yearly 1GB FlexiRoam data plan, $1,000 mobile device insurance and rental car coverage. New accounts currently get $120 for $1,500 of spending in the first 3 months (apply by November 30, 2026). This Tangerine Money-Back World Mastercard review explains how it differs from the regular [Money-Back Credit Card](/card/tangerine-money-back-credit-card/) and when [BMO CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/) is still the grocery hammer.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'New accounts get a $120 Money-Back Rewards bonus when they apply by November 30, 2026, activate within 45 days of approval, and post at least $1,500 in net purchases within 90 days of activation. The bonus is credited about 1–2 statement cycles later if the account is in good standing; one offer per client. Tangerine’s legal text also lists a 1.95% balance transfer rate for 6 statement periods on transfers made within 30 days of opening (1% fee, waived in Quebec), then 22.95%.',
     faqs: [
         {
-            question: 'Is the Tangerine Money-Back World Mastercard worth it in 2026?',
+            question: 'Is the Tangerine Money-Back World Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you already want Tangerine’s category cash back, can pass the income bar, and care about World Mastercard extras. It is not worth it as a 5% grocery substitute, a travel-points card, or a card you revolve.',
         },

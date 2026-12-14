@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'td-aeroplan-visa-platinum-credit-card',
     seoTitle:
-        'TD Aeroplan Visa Platinum Credit Card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'TD Aeroplan Visa Platinum Credit Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD Aeroplan Visa Platinum Credit Card Review',
     primaryKeyword: 'td aeroplan visa platinum credit card review',
     metaDescription:
-        'TD Aeroplan Visa Platinum Credit Card review for 2026: $89 fee, 1x grocery and Air Canada earn, vs Infinite, welcome bonus, and who should skip it.',
+        'TD Aeroplan Visa Platinum Credit Card review for 2027: $89 fee, 1x grocery and Air Canada earn, vs Infinite, welcome bonus, and who should skip it.',
     intro:
         'The TD Aeroplan Visa Platinum Credit Card is TD’s lowest paid personal Air Canada cobrand: Visa Platinum acceptance, 1 Aeroplan point per dollar on eligible gas, EV charging, grocery, and Air Canada purchases (with an annual bonus-category cap in the detailed features), and a weaker 1 point per $1.50 on everything else, at a fee below the Infinite card. It is the cobrand you open when you fly Air Canada and cannot (or do not want to) meet [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) income. This TD Aeroplan Visa Platinum Credit Card review covers that 0.67x-class catch-all, the two-step welcome, and when you should skip Platinum entirely for Infinite or an American Express cobrand.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current welcome offer has two gates: 10,000 Aeroplan points on the first purchase, then 10,000 more if you spend $1,500 within 90 days of opening, for up to 20,000 points. The primary card’s first-year annual fee is rebated if you activate and make the first purchase within 3 months, and TD values the package at up to $500. Eligibility currently requires approval while the offer is in effect and no TD Aeroplan Visa account of several types — Platinum, Infinite, Infinite Privilege, or Business — opened in the last 12 months. That exclusion is shared with the Infinite cards, so a Platinum approval is not a harmless test drive. Read the live TD offer, not just this summary. Do not force extra spend to clear the $1,500 hurdle if that is not already in the budget.',
     faqs: [
         {
-            question: 'Is the TD Aeroplan Visa Platinum Credit Card worth it in 2026?',
+            question: 'Is the TD Aeroplan Visa Platinum Credit Card worth it in 2027?',
             answer:
                 'It is worth it for Air Canada households that want a Visa cobrand, cannot meet Infinite income, and will use 1x grocery/gas/Air Canada. It is not worth it if you already qualify for Infinite, you fly WestJet, or you will carry a balance.',
         },

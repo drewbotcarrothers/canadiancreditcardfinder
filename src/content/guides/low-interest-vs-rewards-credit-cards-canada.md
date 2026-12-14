@@ -1,6 +1,6 @@
 ---
 title: "Low Interest vs Rewards Credit Cards: Which Should You Get?"
-metaTitle: "Low Interest vs Rewards Credit Cards in Canada (2026)"
+metaTitle: "Low Interest vs Rewards Credit Cards in Canada (2027)"
 listHub: { href: "/best/low-interest/", label: "best low interest cards" }
 description: "Low interest vs rewards credit cards in Canada: the break-even when you carry a balance, purchase vs transfer teasers, prime-plus rates, and a payoff plan."
 excerpt: "If you will carry a balance, a low-rate card beats 4% cash back. If you pay in full, skip low-interest products and take rewards or $0 cash back."

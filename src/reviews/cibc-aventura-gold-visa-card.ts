@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-aventura-gold-visa-card',
-    seoTitle: 'CIBC Aventura Gold Visa Card Review (2026): Worth It?',
+    seoTitle: 'CIBC Aventura Gold Visa Card Review (2027): Worth It?',
     h1: 'CIBC Aventura Gold Visa Card Review',
     primaryKeyword: 'cibc aventura gold visa card review',
     metaDescription:
-        'CIBC Aventura Gold Visa Card review for 2026: $139 fee, 2x Expedia travel, vs no-fee Aventura and Infinite, welcome bonus, and who should skip it.',
+        'CIBC Aventura Gold Visa Card review for 2027: $139 fee, 2x Expedia travel, vs no-fee Aventura and Infinite, welcome bonus, and who should skip it.',
     intro:
         'The CIBC Aventura Gold Visa Card is the accessible paid Aventura product: 2x on eligible travel through the CIBC Rewards Centre (CIBC by Expedia), 1.5x at gas, EV charging, grocery, and drugstores, and 1x everywhere else, at a mid-fee Gold price with a first-year rebate. It is not the $0 [Aventura Visa](/card/cibc-aventura-visa-card/), and it is not Infinite just because the earn mix currently rhymes. This CIBC Aventura Gold Visa Card review covers that Infinite look-alike stack at a $15,000 household income bar, the staged welcome wrap, and when [Aventura Visa Infinite](/card/cibc-aventura-visa-infinite-card/) is the card you actually wanted.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current detailed offer has several gates: 15,000 Aventura points on the first purchase, 20,000 more points after $3,000 in net purchases over the first four statements (up to 35,000 points), a one-time annual-fee rebate for the primary cardholder and up to three authorized users added at application, complimentary Visa Airport Companion visits, a NEXUS application-fee rebate, and a free Skip+ membership. CIBC’s page doesn’t show an end date for the current offer, so check the offer terms before you apply. You need both point stages to match the “up to” point total; the extras are on top. Eligibility currently says CIBC may approve you and still withhold the offer if you opened, transferred, or cancelled another Aventura card in the last 12 months. Do not product-change from the $0 Visa expecting this wrap.',
     faqs: [
         {
-            question: 'Is the CIBC Aventura Gold Visa Card worth it in 2026?',
+            question: 'Is the CIBC Aventura Gold Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you want Infinite-shaped Aventura earn without Infinite income, will use CIBC by Expedia, and can hit the staged welcome as a new Aventura client. It is not worth it as an Aeroplan substitute or as a grocery cash-back card.',
         },

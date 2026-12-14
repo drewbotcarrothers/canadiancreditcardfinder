@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'desjardins-odyssey-gold-visa',
-    seoTitle: 'Desjardins Odyssey Gold Visa Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Desjardins Odyssey Gold Visa Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Odyssey Gold Visa Review',
     primaryKeyword: 'desjardins odyssey gold visa review',
     metaDescription:
-        'Desjardins Odyssey Gold Visa review for 2026: $110 fee, 2% BONUSDOLLARS on dining, bills, travel, entertainment and transit, caps, 60-day travel insurance, and who should skip it.',
+        'Desjardins Odyssey Gold Visa review for 2027: $110 fee, 2% BONUSDOLLARS on dining, bills, travel, entertainment and transit, caps, 60-day travel insurance, and who should skip it.',
     intro:
         'The Desjardins Odyssey Gold Visa is the entry rung of Desjardins’ Odyssey travel ladder: a $110 annual fee, 2% in BONUSDOLLARS on restaurants, pre-authorized payments, travel, entertainment and alternative transportation, and 0.65% on groceries and everything else. What the fee mainly buys over the $0 [Desjardins Bonus Visa](/card/desjardins-bonus-visa/) is comprehensive travel insurance (up to 60 days per trip for travellers 59 and under) and auto rental coverage. It is not the [Odyssey World Elite Mastercard](/card/desjardins-odyssey-world-elite-mastercard/) and it is not [Odyssey Visa Infinite Privilege](/card/desjardins-odyssey-visa-infinite-privilege/). This Desjardins Odyssey Gold Visa review covers the category caps, the insurance, the $30 additional-card fee and when a cheaper or richer Desjardins card is the better pick.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'Desjardins does not currently advertise a welcome bonus on the Odyssey Gold Visa product page. Judge the card on ongoing earn and the travel insurance against the $110 fee. If Desjardins adds an offer on the application page, read its terms there.',
     faqs: [
         {
-            question: 'Is the Desjardins Odyssey Gold Visa worth it in 2026?',
+            question: 'Is the Desjardins Odyssey Gold Visa worth it in 2027?',
             answer:
                 'It is worth it if you travel a few times a year, want comprehensive travel insurance on the card, and spend steadily on restaurants, bills and travel. It is not worth it for grocery-heavy households (0.65% on groceries) or if you never travel — the $0 Bonus Visa earns 2% in most of the same categories.',
         },

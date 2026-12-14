@@ -1,6 +1,6 @@
 ---
-title: "Amex Cobalt vs Gold Rewards in Canada (2026)"
-description: "Cobalt vs Gold Rewards in Canada for 2026: 5x eats & drinks (incl. grocery) vs 2x travel, gas, and drugstore, monthly vs annual fees, and Gold’s lounge and travel perks."
+title: "Amex Cobalt vs Gold Rewards in Canada (2027)"
+description: "Cobalt vs Gold Rewards in Canada for 2027: 5x eats & drinks (incl. grocery) vs 2x travel, gas, and drugstore, monthly vs annual fees, and Gold’s lounge and travel perks."
 excerpt: "Cobalt wins restaurants, delivery, and stand-alone grocers up to its monthly cap. Gold Rewards wins travel, drugstores, and travel perks. Pick by category, not by the metal colour."
 primaryKeyword: "cobalt vs gold rewards canada"
 publishedAt: 2026-09-20

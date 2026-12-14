@@ -315,6 +315,279 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
             },
         ],
     },
+    'american-express': {
+        lineup: [
+            'American Express Canada’s lineup centres on three tracks: **Membership Rewards** cards (**Cobalt**, **Gold Rewards**, **The Platinum Card** and the no-fee **Green** card) that can redeem for statement credits or transfer to airline and hotel partners; **Aeroplan** and **Marriott Bonvoy** cobrands for Air Canada and Marriott regulars; and **SimplyCash** cards for straightforward annual cash back. Most Amex cards in Canada do not list a strict minimum personal income requirement, which separates them from Visa Infinite and World Elite cards.',
+        ],
+        picks: [
+            {
+                need: 'Dining and stand-alone groceries',
+                cards: [
+                    { slug: 'american-express-cobalt-card', note: '5x Membership Rewards on eats & drinks up to $2,500/month combined, billed monthly' },
+                ],
+            },
+            {
+                need: 'Flexible travel and lounge perks',
+                cards: [
+                    { slug: 'american-express-gold-rewards-card', note: '2x on travel, gas, groceries and drugstores, plus a $100 annual travel credit and 4 Plaza Premium visits' },
+                    { slug: 'the-platinum-card', note: 'unlimited lounge access, dining and travel credits, and hotel status for frequent flyers' },
+                ],
+            },
+            {
+                need: 'Simple flat-rate cash back',
+                cards: [
+                    { slug: 'simplycash-preferred-card-from-american-express', note: '4% on stand-alone gas and groceries up to $30,000/yr, 2% on everything else' },
+                    { slug: 'simplycash-card-from-american-express', note: 'no annual fee, 2% on stand-alone gas and groceries up to $15,000/yr, 1.25% elsewhere' },
+                ],
+            },
+            {
+                need: 'Air Canada and Marriott loyalists',
+                cards: [
+                    { slug: 'american-express-aeroplan-card', note: '2x direct with Air Canada, 1.5x dining, free first checked bag' },
+                    { slug: 'american-express-aeroplan-reserve-card', note: '3x Air Canada, Maple Leaf Lounge access, companion pass after $25,000 spend' },
+                    { slug: 'marriott-bonvoy-american-express-card', note: '5x at Marriott properties, 2x everywhere else, annual Free Night Award after year one' },
+                ],
+            },
+            {
+                need: 'No-fee Membership Rewards keeper',
+                cards: [{ slug: 'american-express-green-card', note: 'no annual fee, 1x Membership Rewards on everyday spending' }],
+            },
+        ],
+        faqs: [
+            cardsEarning(/membership rewards/i, 'Which American Express cards in Canada earn Membership Rewards?', 'Membership Rewards points are earned on the'),
+            () => ({
+                question: 'Where is American Express not accepted in Canada?',
+                answer: 'Most major chains, gas stations, restaurants, airlines and online retailers in Canada take Amex, including Sobeys, Safeway, FreshCo and Metro. The biggest everyday exceptions are Costco warehouses (Mastercard only), Loblaws, No Frills, Real Canadian Superstore and some smaller independent merchants — see our [Amex acceptance guide](/guides/amex-acceptance-canada/) and plan to carry a Visa or Mastercard backup.',
+            }),
+            () => ({
+                question: 'Do American Express cards in Canada have a minimum income requirement?',
+                answer: 'American Express Canada generally does not publish a fixed minimum personal or household income for its personal cards, unlike Visa Infinite ($60,000 personal) or World Elite Mastercard ($80,000 personal) cards. Approval still depends on your Canadian credit file and overall profile.',
+            }),
+        ],
+    },
+    'rogers-bank': {
+        lineup: [
+            'Rogers Bank issues the **Rogers Red Mastercard** family, built around flat-rate cash back that works everywhere Mastercard is accepted — including Costco Canada. The standout detail is the relationship bonus: cardholders with an eligible Rogers, Fido, Shaw or Comwave service earn a higher flat rate (2% on eligible CAD purchases on the Red, World, World Elite and World Legend cards) and can stretch redemptions further when applying cash back toward Rogers-brand bills.',
+        ],
+        picks: [
+            {
+                need: 'Everyday flat-rate cash back (World Elite tier)',
+                cards: [
+                    { slug: 'rogers-red-world-elite-mastercard', note: 'no annual fee, 2% with an eligible Rogers/Fido/Shaw service (1.5% without), 3% on U.S. dollar purchases' },
+                ],
+            },
+            {
+                need: 'No-fee Mastercard without World Elite income',
+                cards: [
+                    { slug: 'rogers-red-mastercard', note: 'no annual fee, 2% with an eligible Rogers/Fido/Shaw service (1% CAD / 2% USD without)' },
+                    { slug: 'rogers-red-world-mastercard', note: 'no annual fee, World tier perks with the same 2% Rogers-customer earn rate' },
+                ],
+            },
+            {
+                need: 'Premium travel perks and high flat earn',
+                cards: [
+                    { slug: 'rogers-red-world-legend-mastercard', note: '2% globally with Rogers/Fido/Shaw (1.5% without) and premium World Legend travel perks' },
+                ],
+            },
+        ],
+        faqs: [
+            () => ({
+                question: 'Do I need to be a Rogers, Fido or Shaw customer to get a Rogers credit card?',
+                answer: 'No. Any eligible Canadian resident can apply for a Rogers Bank Mastercard. However, having an eligible Rogers, Fido, Shaw or Comwave service unlocks the higher 2% everyday cash-back rate and the 1.5x redemption bonus when redeeming toward Rogers-brand bills.',
+            }),
+            () => ({
+                question: 'Are Rogers Bank credit cards accepted at Costco Canada?',
+                answer: 'Yes. All Rogers Bank cards run on the Mastercard network, so they work in-store at Costco warehouses across Canada as well as on Costco.ca — making the [Rogers Red World Elite Mastercard](/card/rogers-red-world-elite-mastercard/) one of the strongest everyday Costco cards in Canada.',
+            }),
+        ],
+    },
+    'national-bank': {
+        lineup: [
+            'National Bank of Canada offers **À la carte Rewards** cards led by its **World Elite Mastercard** (popular for 5x groceries and dining plus annual travel-fee refunds and strong 60-day travel medical insurance), alongside **cash-back** Mastercards (**ECHO**, **mycredit**, **Allure**) and low-rate cards (**Syncro**, **MC1**). Every National Bank personal card is a Mastercard, so the entire lineup works at Costco Canada.',
+        ],
+        picks: [
+            {
+                need: 'Groceries, dining and travel perks',
+                cards: [
+                    { slug: 'national-bank-world-elite-mastercard', note: '5x À la carte points on groceries and dining up to $2,500/month total spend, plus annual travel-fee refunds' },
+                    { slug: 'national-bank-platinum-mastercard', note: 'lower annual fee, 2x on groceries and dining up to $1,000/month' },
+                ],
+            },
+            {
+                need: 'Simple cash back on groceries, gas and online shopping',
+                cards: [
+                    { slug: 'national-bank-echo-cashback-mastercard', note: '1.5% on groceries, gas and online purchases up to $25,000/yr, 1% elsewhere' },
+                    { slug: 'national-bank-mycredit-mastercard', note: 'no annual fee, 1% on restaurants and recurring bills, mobile device insurance' },
+                ],
+            },
+            {
+                need: 'Carrying a balance at a lower rate',
+                cards: [
+                    { slug: 'national-bank-syncro-mastercard', note: 'variable low purchase rate tied to prime' },
+                    { slug: 'national-bank-mc1-mastercard', note: 'no annual fee, basic everyday Mastercard' },
+                ],
+            },
+        ],
+        faqs: [
+            cardsEarning(/à la carte/i, 'Which National Bank cards earn À la carte Rewards?', 'À la carte Rewards points are earned on the'),
+            () => ({
+                question: 'Can Canadians outside Quebec apply for National Bank credit cards?',
+                answer: 'Yes. While National Bank’s branch footprint is largest in Quebec, eligible Canadian residents across the country can apply online for its personal Mastercards. Check each card’s current eligibility terms before applying.',
+            }),
+        ],
+    },
+    desjardins: {
+        lineup: [
+            'Desjardins — Canada’s largest cooperative financial group — offers two main rewards lines: **Odyssey** cards earning **BONUSDOLLARS** (1 BONUSDOLLAR = $1 CAD) with comprehensive travel insurance (up to 60 days on World Elite and Privilege tiers), and **Cash Back** Visa and Mastercard options for everyday spending. A low-rate **Flexi Visa** rounds out the lineup. Some cards offer lower fees or extra perks for Desjardins members.',
+        ],
+        picks: [
+            {
+                need: 'Travel rewards and long-trip insurance',
+                cards: [
+                    { slug: 'desjardins-odyssey-world-elite-mastercard', note: '3% BONUSDOLLARS on groceries and restaurants, 2% travel, up to 60-day travel medical and Odyssey Lounge access' },
+                    { slug: 'desjardins-odyssey-gold-visa', note: '2% BONUSDOLLARS on restaurants, pre-authorized bills and travel' },
+                    { slug: 'desjardins-odyssey-visa-infinite-privilege', note: '4% on dining, entertainment and transit, 3% groceries and travel, lower purchase rate' },
+                ],
+            },
+            {
+                need: 'Cash back on groceries and dining',
+                cards: [
+                    { slug: 'desjardins-cash-back-world-elite-mastercard', note: '4% groceries (first $10,000/yr), 3% restaurants (first $6,000/yr), 1% elsewhere' },
+                    { slug: 'desjardins-cash-back-mastercard', note: 'no annual fee, 2% on restaurants, bills, entertainment and transit (capped)' },
+                    { slug: 'desjardins-cash-back-visa', note: 'no annual fee Visa version with 2% category caps and mobile device insurance' },
+                ],
+            },
+            {
+                need: 'Low interest rate',
+                cards: [{ slug: 'desjardins-flexi-visa', note: 'no annual fee with a lower ongoing purchase interest rate' }],
+            },
+        ],
+        faqs: [
+            cardsEarning(/bonusdollars/i, 'Which Desjardins cards earn BONUSDOLLARS?', 'BONUSDOLLARS (worth $1 each) are earned on the'),
+            () => ({
+                question: 'Do I have to live in Quebec to get a Desjardins credit card?',
+                answer: 'Desjardins primarily serves Quebec and Ontario residents, though eligibility rules vary by product. Confirm residency and membership requirements on Desjardins’ application page before applying.',
+            }),
+        ],
+    },
+    mbna: {
+        lineup: [
+            'MBNA (a division of TD Bank) focuses on three distinct niches in Canada: **MBNA Rewards** Mastercards with standout 5x earn on groceries, dining and household bills; **True Line** Mastercards that are among Canada’s most popular low-interest and 0% balance-transfer cards; and **Smart Cash** plus the **Amazon.ca Rewards Mastercard** for cash back and Prime shoppers. Every MBNA card is a Mastercard.',
+        ],
+        picks: [
+            {
+                need: 'High rewards on groceries, dining and bills',
+                cards: [
+                    { slug: 'mbna-rewards-world-elite-mastercard', note: '5x MBNA Rewards on groceries, dining, digital media, memberships and household utilities up to $50,000/yr per category' },
+                    { slug: 'mbna-rewards-platinum-plus-mastercard', note: 'no annual fee, 2x in the same categories up to $10,000/yr each' },
+                ],
+            },
+            {
+                need: 'Balance transfers and low ongoing interest',
+                cards: [
+                    { slug: 'mbna-true-line-mastercard', note: 'no annual fee, low purchase rate and frequent 0% balance-transfer intro offers' },
+                    { slug: 'mbna-true-line-gold-mastercard', note: 'low ongoing purchase rate for balances carried longer term' },
+                ],
+            },
+            {
+                need: 'Amazon.ca and simple cash back',
+                cards: [
+                    { slug: 'amazon-ca-rewards-mastercard', note: 'no annual fee, 2.5% back at Amazon.ca and Whole Foods (and foreign currency) with Prime' },
+                    { slug: 'mbna-smart-cash-platinum-plus-mastercard', note: 'no annual fee, 2% on gas and groceries up to $500/month combined' },
+                ],
+            },
+        ],
+        faqs: [
+            cardsEarning(/mbna rewards/i, 'Which MBNA cards earn MBNA Rewards points?', 'MBNA Rewards points are earned on the'),
+            () => ({
+                question: 'Are MBNA credit cards available in Quebec?',
+                answer: 'Most MBNA personal Mastercards are available across Canada, though promotional balance-transfer offers and terms can differ for Quebec residents (and some cobrands like the Amazon.ca Rewards Mastercard have historically excluded Quebec). Always check provincial availability on MBNA’s application page.',
+            }),
+        ],
+    },
+    tangerine: {
+        lineup: [
+            'Tangerine keeps its lineup simple: two **$0 annual fee Mastercards** that let you choose **two 2% cash-back categories** from a list of everyday spending buckets (such as groceries, restaurants, gas, recurring bills, drugstores, furniture or public transit) — and unlock a **third 2% category** when you deposit your monthly cash back into a Tangerine Savings account. All other purchases earn 0.5%.',
+        ],
+        picks: [
+            {
+                need: 'Pick-your-own 2% cash back with no income requirement',
+                cards: [
+                    { slug: 'tangerine-money-back-credit-card', note: 'no annual fee, 2% in 2 chosen categories (3 with Tangerine Savings), 0.5% elsewhere' },
+                ],
+            },
+            {
+                need: 'Same 2% categories plus rental car and mobile insurance',
+                cards: [
+                    { slug: 'tangerine-money-back-world-mastercard', note: 'no annual fee, adds rental car collision, mobile device insurance and Mastercard Travel Pass membership ($60k+ income)' },
+                ],
+            },
+        ],
+        faqs: [
+            () => ({
+                question: 'What is the difference between the Tangerine Money-Back and Tangerine World Mastercard?',
+                answer: 'Both have a $0 annual fee and the exact same 2% chosen-category cash-back structure (0.5% on other purchases). The [Tangerine Money-Back World Mastercard](/card/tangerine-money-back-world-mastercard/) requires higher personal or household income ($60,000 personal / $100,000 household) and adds rental car insurance, mobile device insurance and paid Mastercard Travel Pass airport lounge access.',
+            }),
+            () => ({
+                question: 'How do I get the third 2% category on a Tangerine card?',
+                answer: 'Open a free Tangerine Savings account and set your monthly credit card cash back to deposit automatically into that savings account instead of as a statement credit. That unlocks a third 2% category at no extra fee.',
+            }),
+        ],
+    },
+    'simplii-financial': {
+        lineup: [
+            'Simplii Financial (CIBC’s no-fee digital banking arm) offers one credit card: the **$0 annual fee Simplii Financial Cash Back Visa**. It stands out among no-fee Canadian cards for its **4% cash back on restaurants, bars and coffee shops** (up to $5,000/yr), paired with 1.5% on gas, groceries, drugstores and pre-authorized payments (up to $15,000/yr combined) and 0.5% everywhere else.',
+        ],
+        picks: [
+            {
+                need: 'No-fee dining and everyday cash back',
+                cards: [
+                    { slug: 'simplii-financial-cash-back-visa', note: 'no annual fee, 4% on restaurants, bars and coffee shops (up to $5,000/yr), 1.5% on groceries, gas, drugstores and bills' },
+                ],
+            },
+        ],
+        faqs: [
+            () => ({
+                question: 'Do I need a Simplii bank account to get the Simplii Financial Cash Back Visa?',
+                answer: 'Yes. You must hold an eligible Simplii Financial banking product (such as a No Fee Chequing Account) to apply for the [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/), and Simplii Financial is not currently available to Quebec residents.',
+            }),
+        ],
+    },
+    'pc-financial': {
+        lineup: [
+            'President’s Choice Financial issues three **$0 annual fee Mastercards** that earn **PC Optimum points** (10,000 points = $10 in free groceries or pharmacy items at Loblaw-banner stores and Shoppers Drug Mart). Higher tiers (**World** and **World Elite**) require higher income but raise your earn rate at PC grocery stores and Shoppers Drug Mart without adding an annual fee — and all three work at Costco Canada at the base 1% (10 points/$1) rate.',
+        ],
+        picks: [
+            {
+                need: 'Loblaws, No Frills, Real Canadian Superstore and Shoppers regulars ($80k+ income)',
+                cards: [
+                    { slug: 'pc-world-elite-mastercard', note: 'no annual fee, 30 pts/$1 (3%) at PC grocery stores, 45 pts/$1 (4.5%) at Shoppers Drug Mart, 10 pts/$1 elsewhere' },
+                ],
+            },
+            {
+                need: 'Mid-tier PC Optimum earn ($50k–$60k+ income)',
+                cards: [
+                    { slug: 'pc-world-mastercard', note: 'no annual fee, 20 pts/$1 (2%) at PC grocery stores, 35 pts/$1 (3.5%) at Shoppers Drug Mart' },
+                ],
+            },
+            {
+                need: 'Starter PC Optimum card with no high income hurdle',
+                cards: [
+                    { slug: 'pc-mastercard', note: 'no annual fee, 25 pts/$1 (2.5%) at Shoppers Drug Mart, 10 pts/$1 (1%) everywhere else' },
+                ],
+            },
+        ],
+        faqs: [
+            () => ({
+                question: 'How much are PC Optimum points worth?',
+                answer: 'PC Optimum points have a fixed redemption value of **0.1 cents per point** (10,000 points = $10 CAD) at Loblaws, No Frills, Real Canadian Superstore, Independent, Shoppers Drug Mart and Esso. That means 30 points per $1 equals 3% back and 45 points per $1 equals 4.5% back. See our [PC Optimum guide](/guides/pc-optimum-explained/) and [points value calculator](/tools/points-value-calculator/).',
+            }),
+            () => ({
+                question: 'Does the PC Financial Mastercard have an annual fee or minimum spend?',
+                answer: 'All three PC Financial Mastercards list a $0 annual fee. The World and World Elite tiers carry higher income requirements (and periodic annual spend thresholds to retain World Elite status — confirm current terms on pcfinancial.ca).',
+            }),
+        ],
+    },
 };
 
 export function getIssuerGuide(slug: IssuerHubSlug): IssuerGuide | null {

@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'cibc-aventura-visa-card-for-students',
     seoTitle:
-        'CIBC Aventura Visa Card for Students Review (2026) — Fees, Rewards & Is It Worth It?',
+        'CIBC Aventura Visa Card for Students Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Aventura Visa Card for Students Review',
     primaryKeyword: 'cibc aventura visa card for students review',
     metaDescription:
-        'CIBC Aventura Visa Card for Students review for 2026: $0 fee, 1x grocery and portal, vs adult Aventura Visa, student limits, and after graduation.',
+        'CIBC Aventura Visa Card for Students review for 2027: $0 fee, 1x grocery and portal, vs adult Aventura Visa, student limits, and after graduation.',
     intro:
         'The CIBC Aventura Visa Card for Students is the campus on-ramp to CIBC’s flexible travel currency: $0 annual fee, extra cards currently at $0 for up to three, 1 Aventura point per dollar at eligible gas, EV charging, grocery, and drugstores plus Rewards Centre travel, and 1 point per $2 everywhere else — the same shape as adult [$0 Aventura Visa](/card/cibc-aventura-visa-card/). Eligibility currently prints no minimum income, a Canadian-student limit up to $5,000, and an international-student limit up to $2,000. This review is about collecting bank points you can book on more than Air Canada, a welcome that currently wants activities plus $1,000-class four-month spend, and why Gold’s richer table is a post-graduation conversation, not a student SKU.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current detailed offer pays up to 12,500 Aventura points: a smaller chunk for completing listed activities within 60 days of approval, then 10,000 more if at least $1,000 in net purchases posts in the first four months. You need both to match the “up to” total. Eligibility currently says CIBC may approve you and still withhold the offer if you opened, transferred, or cancelled another Aventura card in the last 12 months. Hit the $1,000 with grocery and a portal booking you were making anyway. Do not product-change from adult Aventura expecting this wrap.',
     faqs: [
         {
-            question: 'Is the CIBC Aventura Visa Card for Students worth it in 2026?',
+            question: 'Is the CIBC Aventura Visa Card for Students worth it in 2027?',
             answer:
                 'It is worth it as a $0 Aventura starter on a student file if you will use the Rewards Centre and do not need Aeroplan or grocery cash. It is not worth it as a Gold substitute or as a card you revolve.',
         },

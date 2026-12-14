@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'mbna-rewards-world-elite-mastercard',
-    seoTitle: 'MBNA Rewards World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'MBNA Rewards World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'MBNA Rewards World Elite Mastercard Review',
     primaryKeyword: 'mbna rewards world elite mastercard review',
     metaDescription:
-        'MBNA Rewards World Elite Mastercard review for 2026: 5x everyday categories, $120 fee, vs Amazon.ca Rewards and Platinum Plus, and who should skip it.',
+        'MBNA Rewards World Elite Mastercard review for 2027: 5x everyday categories, $120 fee, vs Amazon.ca Rewards and Platinum Plus, and who should skip it.',
     intro:
         'The MBNA Rewards World Elite Mastercard is MBNA’s paid flexible-points card: 5 points per dollar on dining, groceries, digital media, memberships, and household utilities, 1 point per dollar elsewhere, an annual birthday bonus, and World Elite income at a $120 fee with additional cards at $50 each. It is not the $0 [Amazon.ca Rewards Mastercard](/card/amazon-ca-rewards-mastercard/), and it is not [MBNA Rewards Platinum Plus](/card/mbna-rewards-platinum-plus-mastercard/). This MBNA Rewards World Elite Mastercard review covers that everyday 5x stack versus Amazon’s cobrand rate, the two-part welcome bonus, and when Tangerine is the simpler $0 alternative.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer is up to 30,000 bonus MBNA Rewards points: 20,000 points after $2,000 in eligible purchases in the first 90 days, and 10,000 points for enrolling in paperless e-statements within the first 90 days. MBNA estimates those at roughly $165 and $80 in cash back value. The offer is not available to Quebec residents and can change without notice. Judge the card on the 5x stack, the birthday bonus, and the fee versus Platinum Plus.',
     faqs: [
         {
-            question: 'Is the MBNA Rewards World Elite Mastercard worth it in 2026?',
+            question: 'Is the MBNA Rewards World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when dining, grocery, streaming, and utilities are large enough that 5x minus the fee beats a $0 MBNA or Tangerine card, and you meet World Elite income. It is not worth it as an Amazon cobrand or as a card you revolve.',
         },

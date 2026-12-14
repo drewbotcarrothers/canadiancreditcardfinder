@@ -118,6 +118,16 @@ export const HOME_GUIDE_GROUPS: { heading: string; links: { href: string; label:
         ],
     },
     {
+        heading: 'Tools, data & offers',
+        links: [
+            { href: '/finder/?mode=calculator', label: 'Spend Calculator', note: 'exact net $/yr & 2-card combos' },
+            { href: '/tools/points-value-calculator/', label: 'Points value calculator', note: 'convert points to CAD' },
+            { href: '/no-foreign-transaction-fee-credit-cards/', label: 'No FX fee credit cards', note: 'full 0% FX Canadian list' },
+            { href: '/credit-card-offers/', label: 'Card offers this month', note: 'current welcome bonuses ranked' },
+            { href: '/data/credit-card-index/', label: 'Canadian Credit Card Index', note: 'median fees, APRs & CSV data' },
+        ],
+    },
+    {
         heading: 'Ready-made card stacks',
         links: [
             { href: '/stacks/set-and-forget-cash-back/', label: 'Set-and-forget cash back', note: 'one or two cards, no tracking' },

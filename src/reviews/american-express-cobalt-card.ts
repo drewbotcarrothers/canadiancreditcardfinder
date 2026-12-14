@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'american-express-cobalt-card',
-    seoTitle: 'American Express Cobalt Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'American Express Cobalt Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'American Express Cobalt Card Review',
     primaryKeyword: 'american express cobalt card review',
     metaDescription:
-        'American Express Cobalt Card review for 2026: monthly fee, 5x on dining and groceries, welcome bonus, and whether Cobalt is worth it in Canada.',
+        'American Express Cobalt Card review for 2027: monthly fee, 5x on dining and groceries, welcome bonus, and whether Cobalt is worth it in Canada.',
     intro:
         'The American Express Cobalt Card is a Membership Rewards card built for Canadians who spend heavily on restaurants, cafés, bars, food delivery, and groceries — not for lounge hunters. It bills a monthly fee instead of a single annual charge, and it pays a standout 5x earn rate on eligible eats and drinks in Canada, including stand-alone grocery stores, up to a monthly spending cap. This American Express Cobalt Card review walks through who actually comes out ahead after that fee, how the welcome bonus is unlocked month by month, and when [the Gold Rewards Card](/card/american-express-gold-rewards-card/) or a cash-back card is a cleaner fit.',
     whoItsFor: [
@@ -45,7 +45,7 @@ const review: CardEditorialReview = {
         'Amex is currently showing an elevated Cobalt welcome of up to 20,000 Membership Rewards points: 1,250 points for each monthly billing period in which you spend $750 (up to 15,000 in the first year), plus 5,000 bonus points after $2,500 in net purchases in the first three months. That monthly structure still rewards consistent spend and punishes a quiet month. Amex does not publish an end date for the elevated offer, and eligibility can change. Current or former Cobalt cardmembers are ineligible. Read the live Amex terms before you apply.',
     faqs: [
         {
-            question: 'Is the American Express Cobalt Card worth it in 2026?',
+            question: 'Is the American Express Cobalt Card worth it in 2027?',
             answer:
                 'It is worth it when dining, cafés, and food delivery are a meaningful share of your monthly spend and you will use Membership Rewards. It is not worth it as a lounge card, a superstore or warehouse-club card, or a card you plan to carry a balance on. Run a quick check: if 5x on your actual restaurant, delivery, and stand-alone grocery spend (up to the monthly cap), after the yearly fee, still beats a no-fee cash-back card, Cobalt belongs in the wallet. Otherwise skip it.',
         },

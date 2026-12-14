@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'desjardins-cash-back-visa',
-    seoTitle: 'Desjardins Cash Back Visa Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Desjardins Cash Back Visa Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Cash Back Visa Review',
     primaryKeyword: 'desjardins cash back visa review',
     metaDescription:
-        'Desjardins Cash Back Visa review for 2026: $0 fee, 2% cash back on dining, bills, entertainment and transit, 0.5% elsewhere, vs the Costco Mastercard, and who should skip it.',
+        'Desjardins Cash Back Visa review for 2027: $0 fee, 2% cash back on dining, bills, entertainment and transit, 0.5% elsewhere, vs the Costco Mastercard, and who should skip it.',
     intro:
         'The Desjardins Cash Back Visa is the no-fee Visa twin of Desjardins’ cash-back Mastercard: 2% back on restaurants, pre-authorized payments, entertainment and alternative transportation, 0.5% on everything else, and $0 for primary and additional cards. The rates match the [Desjardins Cash Back Mastercard](/card/desjardins-cash-back-mastercard/); the network and a Visa-only instalment option are the differences. This Desjardins Cash Back Visa review covers the $3,600 yearly caps, the free 3-day travel insurance, and when the Mastercard or Simplii is the better $0 card.',
     whoItsFor: [
@@ -47,7 +47,7 @@ const review: CardEditorialReview = {
     },
     faqs: [
         {
-            question: 'Is the Desjardins Cash Back Visa worth it in 2026?',
+            question: 'Is the Desjardins Cash Back Visa worth it in 2027?',
             answer:
                 'It is worth it if you want Desjardins cash back on a $0 Visa, spend in its 2% categories (restaurants, pre-authorized bills, entertainment, transit), do not need Costco on this card, and pay in full. Grocery-heavy budgets earn only 0.5% here.',
         },

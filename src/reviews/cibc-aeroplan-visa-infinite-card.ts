@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-aeroplan-visa-infinite-card',
-    seoTitle: 'CIBC Aeroplan Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Aeroplan Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Aeroplan Visa Infinite Card Review',
     primaryKeyword: 'cibc aeroplan visa infinite card review',
     metaDescription:
-        'CIBC Aeroplan Visa Infinite Card review for 2026: annual fee, 1.5x grocery and Air Canada earn, welcome bonus, and how it compares with TD.',
+        'CIBC Aeroplan Visa Infinite Card review for 2027: annual fee, 1.5x grocery and Air Canada earn, welcome bonus, and how it compares with TD.',
     intro:
         'The CIBC Aeroplan Visa Infinite Card is CIBC’s mainstream Air Canada cobrand: Visa Infinite acceptance, 1.5x Aeroplan on groceries, gas, EV charging, and tickets bought directly from Air Canada, and an annual fee in the same neighbourhood as TD’s equivalent card. It is built for people who already bank at CIBC or who want a Visa they can use at merchants that still skip American Express. This CIBC Aeroplan Visa Infinite Card review walks through the three-part welcome, how it lines up with the [TD Aeroplan Visa Infinite Card](/card/td-aeroplan-visa-infinite-card/), and when [CIBC Aeroplan Visa Infinite Privilege](/card/cibc-aeroplan-visa-infinite-privilege-card/) is the jump worth making.',
     whoItsFor: [

@@ -1,5 +1,5 @@
 ---
-title: "Business Credit Cards in Canada (2026): How They Work and What to Compare"
+title: "Business Credit Cards in Canada (2027): How They Work and What to Compare"
 description: "How small business credit cards work in Canada, who can apply, and what to compare, with fees, earn rates and requirements from the issuers for BMO Blue Rewards, RBC Avion, CIBC Aeroplan, TD and Amex business cards."
 excerpt: "Sole proprietors can get a business credit card in Canada too. Here's how business cards work, what the main issuers charge and earn, and how to pair one with your personal card."
 primaryKeyword: "business credit card canada"

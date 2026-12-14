@@ -1,6 +1,6 @@
 ---
 title: "Are Premium Credit Cards Worth the Annual Fee in Canada?"
-description: "Is an annual-fee credit card worth it in Canada in 2026? How to value lounges, credits, and Infinite Privilege fees without inventing bonus math."
+description: "Is an annual-fee credit card worth it in Canada in 2027? How to value lounges, credits, and Infinite Privilege fees without inventing bonus math."
 excerpt: "A premium card is worth it only if you will use the membership — lounges, credits, insurance, or earn you cannot get at $0. Year-two math is the real test."
 primaryKeyword: "is annual fee credit card worth it canada"
 publishedAt: 2026-09-20

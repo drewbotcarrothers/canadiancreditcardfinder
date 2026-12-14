@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'national-bank-syncro-mastercard',
-    seoTitle: 'National Bank Syncro Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'National Bank Syncro Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank Syncro Mastercard Review',
     primaryKeyword: 'national bank syncro mastercard review',
     metaDescription:
-        'National Bank Syncro Mastercard review for 2026: 8.90% purchase rate, $35 fee, vs Flexi and True Line Gold, no rewards, who should skip it.',
+        'National Bank Syncro Mastercard review for 2027: 8.90% purchase rate, $35 fee, vs Flexi and True Line Gold, no rewards, who should skip it.',
     intro:
         'The National Bank Syncro Mastercard is National Bank’s actual low-rate card: a variable purchase rate of prime + 4% (currently 8.90%, and never below 8.90%), prime + 8% on balance transfers and cash advances (currently 12.90%), a $35-class annual fee, and no rewards program. National Bank calls it its lowest-rate card. That is the honest product — unlike [MC1](/card/national-bank-mc1-mastercard/), which currently sits in the Low Interest category with a 20.99%-class purchase rate. This National Bank Syncro Mastercard review is the rate-versus-fee comparison with [Desjardins Flexi Visa](/card/desjardins-flexi-visa/) (10.90% at $0) and [MBNA True Line Gold](/card/mbna-true-line-gold-mastercard/) (10.99% at $39), and tells you when ECHO or mycredit is the better National Bank card because you pay in full.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'No welcome bonus is currently offered; National Bank’s last Syncro promotion (a first-year fee refund plus $70 cash back) ended March 3, 2026. If National Bank is running a 0% window on the Syncro application page, use that page. Do not copy True Line’s 12-month transfer teaser onto this card.',
     faqs: [
         {
-            question: 'Is the National Bank Syncro Mastercard worth it in 2026?',
+            question: 'Is the National Bank Syncro Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you will carry a balance, 8.90% after $35 beats the card you have now, and you pay it down. It is not worth it as a cash-back card or as a card you pay in full.',
         },

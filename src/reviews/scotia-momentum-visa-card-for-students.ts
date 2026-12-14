@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotia-momentum-visa-card-for-students',
     seoTitle:
-        'Scotia Momentum Visa Card (for students) Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotia Momentum Visa Card (for students) Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotia Momentum Visa Card (for students) Review',
     primaryKeyword: 'scotia momentum visa card (for students) review',
     metaDescription:
-        'Scotia Momentum Visa Card for students review for 2026: $49 fee, 2% cash back up to $25,000, 20.99% purchases, 0.99% balance-transfer offer.',
+        'Scotia Momentum Visa Card for students review for 2027: $49 fee, 2% cash back up to $25,000, 20.99% purchases, 0.99% balance-transfer offer.',
     intro:
         'The Scotia Momentum Visa Card (for students) is Scotiabank’s paid campus cash-back Visa: 2% on groceries, food delivery and subscriptions, drugstores, gas, EV charging, daily transit, recurring bills, and streaming, up to $25,000 a year in those categories, then 1% after that and on everything else — the same everyday list as adult [Momentum Visa](/card/scotia-momentum-visa-card/). The annual fee is $49. The purchase rate is 20.99%. The current special offer is 0.99% on balance transfers for 9 months, not a 5% cash welcome. This review is about paying $49 on a student file for that 2% mix, and why student No-Fee at $0 can still win if grocery is light.',
     whoItsFor: [
@@ -45,7 +45,7 @@ const review: CardEditorialReview = {
         'There is no cash welcome bonus. For new Scotia Momentum Visa Card (for students) accounts opened between July 2, 2026 and January 3, 2027, the special offer is a 0.99% introductory interest rate on balance transfers and other cash advances for 9 months from account opening. The fee is 2% on each amount transferred or advanced during the promotional period, with a $5 minimum. After 9 months the rate moves to the preferred cash advance rate, currently 22.99%. Missing the minimum payment two consecutive times cancels the promotional rate. Scotiabank may change, cancel, or extend the offer at any time without notice. Individuals who are currently, or were previously, primary or secondary cardholders of a Scotiabank personal credit card in the past 2 years, including people who switched from another Scotiabank personal credit card, are not eligible. Do not product-change from student Scene+ and expect 0.99%. Do not transfer a balance you cannot repay before the nine months end.',
     faqs: [
         {
-            question: 'Is the Scotia Momentum Visa Card for students worth it in 2026?',
+            question: 'Is the Scotia Momentum Visa Card for students worth it in 2027?',
             answer:
                 'It is worth it when the 2% everyday list matches a campus month, you will stay inside the $25,000 annual cap, and $49 still beats student No-Fee at $0 and Tangerine at $0. It is not worth it as a Scene+ substitute or as a card you revolve at 20.99%.',
         },

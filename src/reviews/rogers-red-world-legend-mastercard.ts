@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rogers-red-world-legend-mastercard',
-    seoTitle: 'Rogers Red World Legend Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Rogers Red World Legend Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Rogers Red World Legend Mastercard Review',
     primaryKeyword: 'rogers red world legend mastercard review',
     metaDescription:
-        'Rogers Red World Legend Mastercard review for 2026: $495 fee, 2% global cash back, no FX fees, lounge passes, and vs World Elite.',
+        'Rogers Red World Legend Mastercard review for 2027: $495 fee, 2% global cash back, no FX fees, lounge passes, and vs World Elite.',
     intro:
         'The Rogers Red World Legend Mastercard is the paid top of Rogers Bank’s Red ladder: a $495 annual fee ($95 for an authorized user), 2% global cash back with an eligible Rogers-family service (1.5% without), with no annual cap stated for Legend, no foreign-exchange fees, six Plaza Premium passes, 10 Roam Like Home days, and a $200 Rogers Entertainment Credit. It is aimed at high-income Rogers customers who travel and will actually use those extras, not at people who liked World Elite because it was free. This Rogers Red World Legend Mastercard review covers that uncapped earn versus the spend caps on cheaper Red cards, the lack of a welcome offer, and when [World Elite](/card/rogers-red-world-elite-mastercard/) or [Scotiabank Passport Visa Infinite Privilege](/card/scotiabank-passport-visa-infinite-privilege-card/) is the better premium trip card. From November 18, 2026, eligible Rogers purchases (such as a postpaid Rogers, Fido or Shaw mobile bill) earn 5% cash back and the 1.5x redemption bonus ends, and on January 12, 2027 the 10 Roam Like Home days are replaced by a $200 annual roaming credit.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'There is no welcome offer on this card. Do not apply to Legend for a signup gift. Judge year one on the $495 fee versus 2% (or 1.5%) global cash back, 0% FX, six Plaza Premium passes, the $200 entertainment credit, and the 10 Roam Like Home days you will actually use. Those roaming days are scheduled to become a $200 annual roaming credit on January 12, 2027, and the 1.5x Rogers redemption bonus ends November 18, 2026. If Rogers Bank later adds a statement credit or bonus cash back, it will be on their page. Offers change. Confirm on Rogers Bank’s page.',
     faqs: [
         {
-            question: 'Is the Rogers Red World Legend Mastercard worth it in 2026?',
+            question: 'Is the Rogers Red World Legend Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you already pay a Rogers-brand bill, travel enough to use 0% FX and six Plaza Premium passes, and will spend the $200 entertainment credit. It is not worth it as a free World Elite substitute or as a card you revolve at 21.99%–25.99%. From November 18, 2026, eligible Rogers purchases earn 5% and the 1.5x redemption bonus ends.',
         },

@@ -1,6 +1,6 @@
 ---
 title: "Best Student Credit Cards in Canada"
-description: "Best student credit cards in Canada for 2026: $0 Scene+, cash back, and Amex campus cards, eligibility rules, and what happens after graduation."
+description: "Best student credit cards in Canada for 2027: $0 Scene+, cash back, and Amex campus cards, eligibility rules, and what happens after graduation."
 excerpt: "Get a $0 student card on a network campus tills take, pay in full, and pick Scene+, cash back, or Amex by where you already shop — not by the welcome points."
 primaryKeyword: "best student credit card canada"
 publishedAt: 2026-09-20

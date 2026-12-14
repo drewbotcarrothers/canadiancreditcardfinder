@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-avion-visa-platinum',
-    seoTitle: 'RBC Avion Visa Platinum Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC Avion Visa Platinum Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC Avion Visa Platinum Review',
     primaryKeyword: 'rbc avion visa platinum review',
     metaDescription:
-        'RBC Avion Visa Platinum review for 2026: $120 fee, 1 Avion point per $1, up to 70,000 welcome points to Nov 25, no income minimum, and whether Platinum is worth it.',
+        'RBC Avion Visa Platinum review for 2027: $120 fee, 1 Avion point per $1, up to 70,000 welcome points to Nov 25, no income minimum, and whether Platinum is worth it.',
     intro:
         'The RBC Avion Visa Platinum is the accessible Avion card: the same RBC travel currency as [Avion Visa Infinite](/card/rbc-avion-visa-infinite/), the same $120 annual fee, and no minimum income listed. It earns a flat 1 Avion point per dollar, travel included, and comes with travel accident, trip cancellation and rental car insurance but no travel medical. This RBC Avion Visa Platinum review covers the three-step welcome offer, why Avion Infinite is the better card at the same fee if you clear its income bar, and when [RBC ION+](/card/rbc-ion-plus-visa/) is the cheaper everyday Avion earner.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For new applications received from August 13 to November 25, 2026, the offer is up to 70,000 Avion points in three pieces: 35,000 points on approval, 20,000 bonus points once $5,000 in qualifying net purchases or pre-authorized bill payments post in the first six months, and 15,000 anniversary points 12–16 weeks after your first account anniversary. RBC puts that at up to $1,500 in travel value. Additional cardholders, and existing RBC personal-card customers switching to this card during the offer, are not eligible, and closing or changing the card before the points post can cost you the rest. Do not invent spend to clear the $5,000 hurdle if that is not already in the budget.',
     faqs: [
         {
-            question: 'Is the RBC Avion Visa Platinum worth it in 2026?',
+            question: 'Is the RBC Avion Visa Platinum worth it in 2027?',
             answer:
                 'It is worth it when you want Avion on a Visa without Infinite income, will use the welcome offer, and will actually redeem points for flights. It is not worth it as a grocery earner, an Air Canada co-brand substitute, or a card you plan to revolve.',
         },

@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotia-momentum-no-fee-visa-card-for-students',
     seoTitle:
-        'Scotia Momentum No-Fee Visa Card (for students) Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotia Momentum No-Fee Visa Card (for students) Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotia Momentum No-Fee Visa Card (for students) Review',
     primaryKeyword: 'scotia momentum no-fee visa card (for students) review',
     metaDescription:
-        'Scotia Momentum No-Fee Visa Card for students review for 2026: $0 fee, 1% capped cash back, Shell and Avis savings, and who should pick another card.',
+        'Scotia Momentum No-Fee Visa Card for students review for 2027: $0 fee, 1% capped cash back, Shell and Avis savings, and who should pick another card.',
     intro:
         'The Scotia Momentum No-Fee Visa Card (for students) is Scotiabank’s $0 student cash-back Visa: no annual fee, $0 supplementary cards, 1% cash back on grocery, gas, EV charging, transit, rideshare, food delivery, drugstores, and recurring bills on up to $15,000 a year, then 0.5% after that cap and on everything else. The purchase rate is 20.99%. No minimum income is listed; Scotiabank suggests students with a steady income above $12,000 a year may qualify for other cards. This review covers the 1% cap and when the paid [Momentum Visa for students](/card/scotia-momentum-visa-card-for-students/) earns more.',
     whoItsFor: [

@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotiabank-passport-visa-infinite-privilege-card',
     seoTitle:
-        'Scotiabank Passport Visa Infinite Privilege Card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotiabank Passport Visa Infinite Privilege Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Passport Visa Infinite Privilege Card Review',
     primaryKeyword: 'scotiabank passport visa infinite privilege card review',
     metaDescription:
-        'Scotiabank Passport Visa Infinite Privilege Card review for 2026: $599-class fee, lounge visits, Scene+ Travel credit, no FX fees, and who should skip it.',
+        'Scotiabank Passport Visa Infinite Privilege Card review for 2027: $599-class fee, lounge visits, Scene+ Travel credit, no FX fees, and who should skip it.',
     intro:
         'The Scotiabank Passport Visa Infinite Privilege Card is the expensive Passport: a high annual fee, no foreign-transaction fees, a Scene+ Travel credit, and a larger lounge allotment than regular Passport Infinite — ten complimentary visits per cardholder in the current features, not six on the household. It is aimed at high-income travellers who already live in Scene+ and will use those visits and the credit, not at grocery cash-back shoppers. This Scotiabank Passport Visa Infinite Privilege Card review explains when [regular Passport Infinite](/card/scotiabank-passport-visa-infinite-card/) is the card you actually need, what the ongoing perks are worth, and how Privilege compares with [The Platinum Card](/card/the-platinum-card/).',
     whoItsFor: [

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-first-class-travel-visa-infinite-card',
-    seoTitle: 'TD First Class Travel Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'TD First Class Travel Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD First Class Travel Visa Infinite Card Review',
     primaryKeyword: 'td first class travel visa infinite card review',
     metaDescription:
-        'TD First Class Travel Visa Infinite Card review for 2026: TD Rewards vs Aeroplan, Expedia For TD earn, grocery and dining rates, and whether FCT is worth it.',
+        'TD First Class Travel Visa Infinite Card review for 2027: TD Rewards vs Aeroplan, Expedia For TD earn, grocery and dining rates, and whether FCT is worth it.',
     intro:
         'The TD First Class Travel Visa Infinite Card is TD’s flexible travel Infinite, not an Air Canada cobrand: TD Rewards points, a high earn rate when you book through Expedia For TD, 6x on groceries, dining, and public transit, and 4x on recurring bills and streaming. If you wanted Aeroplan, TD already issues that card under a different name. This TD First Class Travel Visa Infinite Card review unpacks the large spend-hurdle welcome, the first-year fee rebate, when [TD Platinum Travel](/card/td-platinum-travel-visa-card/) is enough, and how FCT compares with [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer is 20,000 TD Rewards points on your first purchase, plus 140,000 points when you spend $7,500 in the first 180 days. That is up to 160,000 points, which TD values at up to $800 travel value at Expedia For TD, and the first-year annual fee is rebated. TD’s $1,400 headline packages fee rebates and other perks on top of the points. You need both the first purchase and the $7,500 spend to earn the points. Eligibility excludes customers who activated and/or closed a TD First Class Travel Visa Infinite account in the last 12 months. Hit the 180-day number with a planned trip and grocery you would buy anyway; do not manufacture $7,500 of spend that was not already in the budget.',
     faqs: [
         {
-            question: 'Is the TD First Class Travel Visa Infinite Card worth it in 2026?',
+            question: 'Is the TD First Class Travel Visa Infinite Card worth it in 2027?',
             answer:
                 'It is worth it when you will book through Expedia For TD, grocery and dining spend will use 6x, and you can hit the welcome spend as a new FCT client. It is not worth it as an Aeroplan substitute or as a card you plan to revolve.',
         },

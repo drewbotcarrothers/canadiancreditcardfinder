@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'triangle-mastercard',
-    seoTitle: 'Triangle Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Triangle Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Triangle Mastercard Review',
     primaryKeyword: 'triangle mastercard review',
     metaDescription:
-        'Triangle Mastercard review for 2026: $0 annual fee, 4% Canadian Tire Money, grocery cap, vs Triangle World Elite, and who should skip it.',
+        'Triangle Mastercard review for 2027: $0 annual fee, 4% Canadian Tire Money, grocery cap, vs Triangle World Elite, and who should skip it.',
     intro:
         'The Triangle Mastercard is Canadian Tire Bank’s no-fee, no-World-Elite-income store card: 4% Canadian Tire Money at Canadian Tire family stores, fuel cents-off at participating Gas+ and Petro-Canada, 1.5% groceries on the first slice of annual spend in the card’s features, and 0.5% everywhere else. It is the card you keep if you already live at Canadian Tire, SportChek, or Mark’s and cannot (or do not want to) pass the [Triangle World Elite](/card/triangle-world-elite-mastercard/) income test. This Triangle Mastercard review explains that grocery cap, why CT Money is not cash back, and why there is no Canadian Tire issuer hub on this site to lean on.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'This card currently lists no welcome bonus, detailed offer, dollar value, or eligibility text. Treat that as “none on file.” If Canadian Tire Bank is running CT Money on the live application, use that page. The application decision is residency plus credit, not a signup gift.',
     faqs: [
         {
-            question: 'Is the Triangle Mastercard worth it in 2026?',
+            question: 'Is the Triangle Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you shop Canadian Tire family stores and want 4% CT Money without a World Elite income test. It is not worth it as a travel-points card or as a 0.5% catch-all for people who never visit a Tire store.',
         },

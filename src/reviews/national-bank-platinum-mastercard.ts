@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'national-bank-platinum-mastercard',
-    seoTitle: 'National Bank Platinum Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'National Bank Platinum Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank Platinum Mastercard Review',
     primaryKeyword: 'national bank platinum mastercard review',
     metaDescription:
-        'National Bank Platinum Mastercard review for 2026: $70 fee, 2x grocery and dining À la carte, vs World and World Elite, no income floor, who should skip it.',
+        'National Bank Platinum Mastercard review for 2027: $70 fee, 2x grocery and dining À la carte, vs World and World Elite, no income floor, who should skip it.',
     intro:
         'The National Bank Platinum Mastercard is National Bank’s accessible paid À la carte card: 2 points per dollar on groceries and restaurants (until the account reaches $1,000 of purchases in the month, then 1.5x), 1.5x on gas/EV, recurring bills, and À la carte Travel, 1 point per $1.50 on everything else, a $70-class annual fee, extra cards at $35-class, mobile-device insurance, and travel insurance for trips of 10 days or less. Eligibility currently prints no minimum income — a real difference from [World](/card/national-bank-world-mastercard/) and [World Elite](/card/national-bank-world-elite-mastercard/). There is currently no welcome bonus on file (the prior 35,000-point + $70 first-year fee refund offer ended November 4, 2026). Confirm National Bank’s live page before you apply.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'Welcome bonus fields are blank after National Bank’s prior Platinum offer (up to 35,000 À la carte points plus a $70 first-year fee refund) ended November 4, 2026. Treat that as none confirmed on file until a new offer appears on nbc.ca. If National Bank’s live Platinum page shows a new points dump or fee rebate, use that page — do not quote the lapsed wrap.',
     faqs: [
         {
-            question: 'Is the National Bank Platinum Mastercard worth it in 2026?',
+            question: 'Is the National Bank Platinum Mastercard worth it in 2027?',
             answer:
                 'It is worth it when 2x grocery and dining plus 1.5x bills/travel clear $70, you do not need World Elite extras, and you pay in full. It is not worth it as a cash-back card or as a card you revolve.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-low-rate-visa-card',
-    seoTitle: 'TD Low Rate Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'TD Low Rate Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD Low Rate Visa Card Review',
     primaryKeyword: 'td low rate visa card review',
     metaDescription:
-        'TD Low Rate Visa Card review for 2026: 12.90% purchase rate, $25 fee, 0% on purchases for 6 months vs BMO Preferred Rate and CIBC Select, and who should skip it.',
+        'TD Low Rate Visa Card review for 2027: 12.90% purchase rate, $25 fee, 0% on purchases for 6 months vs BMO Preferred Rate and CIBC Select, and who should skip it.',
     intro:
         'The TD Low Rate Visa Card is TD’s cheapest ongoing purchase-rate Visa: a 12.90%-class purchase rate that currently matches the cash-advance rate, a $25-class annual fee with extra cards at $0, and a welcome line that puts 0% on purchases for the first six months from account opening — not on a balance transfer. Rewards are N/A aside from a Starbucks Stars note in features. This TD Low Rate Visa Card review treats the product as a rate tool, compares that purchase teaser with [BMO Preferred Rate](/card/bmo-preferred-rate-mastercard/) and [CIBC Select](/card/cibc-select-visa-card/) transfer teasers, and tells you when [TD Cash Back Visa](/card/td-cash-back-visa-card/) is the better TD card because you pay in full.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current welcome line is a 0% promotional interest rate on purchases for the first six months. TD’s terms say the 0% covers purchases in the first 6 statement periods from account opening, and the offer also rebates the $25 annual fee for the first year if you activate and make a first purchase within 3 months. It does not apply to cash advances or balance transfers, and it is not available if you product-transferred to this card or opened or closed a TD Low Rate Visa in the last 12 months. Missing two minimum payments in 12 statement periods can move you to the 24.99% / 27.99% standard rates. The welcome-value estimate is N/A, which is honest: 0% is not a dollar wrap. Do not treat this as a balance-transfer offer copied from BMO or CIBC. Do not start a six-month shopping spree you cannot repay when the promotional rate ends.',
     faqs: [
         {
-            question: 'Is the TD Low Rate Visa Card worth it in 2026?',
+            question: 'Is the TD Low Rate Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you will carry purchase balances, the 0% window and 12.90%-class ongoing rate beat the card you have now after the $25 fee, and you have a payoff date. It is not worth it as a cash-back Visa or as a card you pay in full.',
         },

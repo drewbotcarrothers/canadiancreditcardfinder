@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'cibc-aeroplan-visa-infinite-privilege-card',
     seoTitle:
-        'CIBC Aeroplan Visa Infinite Privilege Card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'CIBC Aeroplan Visa Infinite Privilege Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Aeroplan Visa Infinite Privilege Card Review',
     primaryKeyword: 'cibc aeroplan visa infinite privilege card review',
     metaDescription:
-        'CIBC Aeroplan Visa Infinite Privilege Card review for 2026: premium fee, 2x Air Canada and Hyatt, 1.5x grocery and dining, welcome bonus, and vs TD and Amex.',
+        'CIBC Aeroplan Visa Infinite Privilege Card review for 2027: premium fee, 2x Air Canada and Hyatt, 1.5x grocery and dining, welcome bonus, and vs TD and Amex.',
     intro:
         'The CIBC Aeroplan Visa Infinite Privilege Card is CIBC’s top personal Air Canada cobrand: 2x Aeroplan on tickets bought directly from Air Canada and at participating Hyatt hotels, 1.5x on groceries, gas, EV charging, travel, and dining, and 1.25x on everything else, at a premium-tier annual fee and income bar. It is meant for high-income households that already fly Air Canada and already bank at CIBC, not for people who liked the regular Infinite’s grocery bump. This CIBC Aeroplan Visa Infinite Privilege Card review walks through the three-part welcome, how it lines up with [CIBC Aeroplan Visa Infinite](/card/cibc-aeroplan-visa-infinite-card/) and [TD Aeroplan Visa Infinite Privilege](/card/td-aeroplan-visa-infinite-privilege-credit-card/), and when [American Express Aeroplan Reserve](/card/american-express-aeroplan-reserve-card/) is the other premium door.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'For newly approved accounts beginning July 16, 2026, the offer is up to 100,000 Aeroplan points (up to $2,000 in travel value): 10,000 points when you spend $1,000 or more in the first 2 monthly statement periods, 40,000 when you spend $5,000 or more in the first 4, and 50,000 as an anniversary bonus when at least $25,000 in net eligible purchases posts in the first 12. CIBC’s up-to-$3,200 figure adds a free first checked bag ($140), Maple Leaf Lounge access ($590), Visa Airport Companion visits (up to $385), and the NEXUS application-fee rebate ($160). No end date is published, and the offer may be withdrawn or changed. Transfers and product changes from other CIBC cards are excluded, additional cardholders are not eligible, and Aeroplan’s own terms can block you if you already received a welcome, additional, or anniversary bonus on a new Aeroplan card in this same category from CIBC or any other issuer. Hit the spend with planned travel and grocery, not manufactured transactions.',
     faqs: [
         {
-            question: 'Is the CIBC Aeroplan Visa Infinite Privilege Card worth it in 2026?',
+            question: 'Is the CIBC Aeroplan Visa Infinite Privilege Card worth it in 2027?',
             answer:
                 'It is worth it for high-income Air Canada households that will use 2x tickets, 1.5x grocery and dining, and can hit the staged welcome. It is not worth it if regular Infinite’s mix is enough, you fly WestJet, or you will carry a balance.',
         },

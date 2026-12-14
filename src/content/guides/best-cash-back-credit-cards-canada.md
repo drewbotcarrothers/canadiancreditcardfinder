@@ -1,6 +1,6 @@
 ---
 title: "How to Choose a Cash Back Credit Card: Category vs Flat Rate"
-metaTitle: "How to Choose a Cash Back Credit Card in Canada (2026)"
+metaTitle: "How to Choose a Cash Back Credit Card in Canada (2027)"
 listHub: { href: "/best/cash-back/", label: "best cash back cards" }
 description: "How to choose a cash back credit card in Canada: category vs flat rates, caps and merchant codes, the year-two fee test, and when points beat cash."
 excerpt: "Pay in full, then pick category cash back if two bills dominate, or a flat rate if spend is scattered. Points only win if you will redeem them like cash."

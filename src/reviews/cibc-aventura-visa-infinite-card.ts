@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-aventura-visa-infinite-card',
-    seoTitle: 'CIBC Aventura Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Aventura Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Aventura Visa Infinite Card Review',
     primaryKeyword: 'cibc aventura visa infinite card review',
     metaDescription:
-        'CIBC Aventura Visa Infinite Card review for 2026: Aventura vs Aeroplan, 2x Expedia travel, grocery earn, first-year fee rebate, and whether it is worth it.',
+        'CIBC Aventura Visa Infinite Card review for 2027: Aventura vs Aeroplan, 2x Expedia travel, grocery earn, first-year fee rebate, and whether it is worth it.',
     intro:
         'The CIBC Aventura Visa Infinite Card is CIBC’s flexible travel-points Infinite, not an Air Canada cobrand: Aventura points toward flights and hotels through the CIBC Rewards Centre (CIBC by Expedia), 2x on that portal travel, 1.5x at eligible gas, EV charging, grocery, and drug stores, and 1x everywhere else. If you wanted Aeroplan, you applied for the wrong CIBC Infinite. This CIBC Aventura Visa Infinite Card review walks through the staged welcome and first-year fee rebate, when [Aventura Infinite Privilege](/card/cibc-aventura-visa-infinite-privilege-card/) is the jump, and how it compares with [CIBC Aeroplan Visa Infinite](/card/cibc-aeroplan-visa-infinite-card/) and [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current detailed offer has several gates: Aventura points on the first purchase, a larger dump after a first spend hurdle over the first four statements, another dump if a higher net-purchase figure also posts in those four statements, a one-time annual-fee rebate for the primary cardholder and up to three authorized users, complimentary Visa Airport Companion visits, and a NEXUS application-fee rebate. You need the point stages to match the “up to” point total; the dollar wrap adds the extras. Eligibility currently says CIBC may approve you and still withhold the offer if you opened, transferred, or cancelled another Aventura card in the last 12 months. Hit the spend with a trip you were booking through a portal anyway, not with manufactured transactions.',
     faqs: [
         {
-            question: 'Is the CIBC Aventura Visa Infinite Card worth it in 2026?',
+            question: 'Is the CIBC Aventura Visa Infinite Card worth it in 2027?',
             answer:
                 'It is worth it when you want flexible travel points on a Visa, will use CIBC by Expedia, and can hit the staged welcome as a new Aventura client. It is not worth it as an Aeroplan substitute or as a grocery cash-back card.',
         },

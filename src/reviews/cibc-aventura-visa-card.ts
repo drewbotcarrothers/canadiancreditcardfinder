@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-aventura-visa-card',
-    seoTitle: 'CIBC Aventura Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Aventura Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Aventura Visa Card Review',
     primaryKeyword: 'cibc aventura visa card review',
     metaDescription:
-        'CIBC Aventura Visa Card review for 2026: $0 fee, Aventura points vs Gold and Infinite, welcome bonus, and whether the no-fee card is worth it.',
+        'CIBC Aventura Visa Card review for 2027: $0 fee, Aventura points vs Gold and Infinite, welcome bonus, and whether the no-fee card is worth it.',
     intro:
         'The CIBC Aventura Visa Card is the no-fee on-ramp to CIBC’s flexible travel currency: Aventura points toward flights and hotels through the CIBC Rewards Centre, a $15,000-class household income bar, and extra cards currently listed at $0. It is not [Aventura Gold](/card/cibc-aventura-gold-visa-card/) and it is not Infinite. This CIBC Aventura Visa Card review covers the 1x grocery / 0.5x catch-all mix in the card’s features, the two-step welcome, and when paying for Gold’s 2x portal travel is the actual upgrade.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer is two steps: a smaller Aventura dump for completing listed activities within 60 days of approval, then a larger dump if a listed net-purchase figure posts in the first four months. You need both to match the “up to” point total and the estimated dollar wrap. Eligibility currently says CIBC may approve you and still withhold the offer if you opened, transferred, or cancelled another Aventura card in the last 12 months — including a product-change from Gold. Hit the spend with grocery and a portal booking you were making anyway, not with manufactured transactions.',
     faqs: [
         {
-            question: 'Is the CIBC Aventura Visa Card worth it in 2026?',
+            question: 'Is the CIBC Aventura Visa Card worth it in 2027?',
             answer:
                 'It is worth it as a $0 Aventura starter if you will use the Rewards Centre and do not want Gold’s fee. It is not worth it as an Aeroplan substitute, a grocery cash-back card, or a product-change bonus for someone who already holds Aventura.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotia-momentum-no-fee-visa-card',
-    seoTitle: 'Scotia Momentum No-Fee Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotia Momentum No-Fee Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotia Momentum No-Fee Visa Card Review',
     primaryKeyword: 'scotia momentum no-fee visa card review',
     metaDescription:
-        'Scotia Momentum No-Fee Visa Card review for 2026: $0 annual fee, 1% capped cash back, vs Momentum Visa and Infinite, and who should skip it.',
+        'Scotia Momentum No-Fee Visa Card review for 2027: $0 annual fee, 1% capped cash back, vs Momentum Visa and Infinite, and who should skip it.',
     intro:
         'The Scotia Momentum No-Fee Visa Card is Scotiabank’s $0 entry cash-back Visa: 1% on grocery, gas, EV charging, transit, rideshare, food delivery, drugstores, and recurring bills on up to $15,000 a year, then 0.5% after that cap and on everything else. The annual fee is $0, and supplementary cards are $0. This Scotia Momentum No-Fee Visa Card review covers the 1% list, the $15,000 cap, and when the [Momentum Visa](/card/scotia-momentum-visa-card/) or [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) is worth paying for.',
     whoItsFor: [
@@ -47,7 +47,7 @@ const review: CardEditorialReview = {
                 'Yes. The annual fee is $0, and supplementary cards are $0 too. The card with a fee in this family is the [Momentum Visa](/card/scotia-momentum-visa-card/), at $49 a year.',
         },
         {
-            question: 'Is the Scotia Momentum No-Fee Visa Card worth it in 2026?',
+            question: 'Is the Scotia Momentum No-Fee Visa Card worth it in 2027?',
             answer:
                 'It is worth it if you want a $0 Scotiabank card with no minimum income listed and simple 1% cash back on everyday categories. If your spending is higher, the Momentum Visa’s 2% mix and Tangerine’s $0 categories usually earn more.',
         },

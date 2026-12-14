@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotiabank-u-s-dollar-visa-card',
-    seoTitle: 'Scotiabank U.S. Dollar Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotiabank U.S. Dollar Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank U.S. Dollar Visa Card Review',
     primaryKeyword: 'scotiabank u.s. dollar visa card review',
     metaDescription:
-        'Scotiabank U.S. Dollar Visa Card review for 2026: US$35 fee, no Scene+ earn, Avis/Budget perk vs Passport and BMO USD, and who should skip it.',
+        'Scotiabank U.S. Dollar Visa Card review for 2027: US$35 fee, no Scene+ earn, Avis/Budget perk vs Passport and BMO USD, and who should skip it.',
     intro:
         'The Scotiabank U.S. Dollar Visa Card is Scotiabank’s cheapest USD Visa: a US$35-class annual fee, extra cards at $0, no Scene+ and no cash back, and up to 25% off base rates at participating Avis and Budget locations in Canada and the U.S. when you pay with this card. There is no welcome offer, and purchases in currencies other than U.S. dollars still carry a conversion fee. This Scotiabank U.S. Dollar Visa Card review keeps Scene+ off the table on purpose — [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the CAD no-FX travel membership — and compares the US$35 fee with [BMO U.S. Dollar Mastercard](/card/bmo-u-s-dollar-mastercard/) and [TD U.S. Dollar Visa](/card/td-u-s-dollar-visa-card/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'There is no welcome offer on this card, and there are no points, cash back, or rewards on purchases. The value is the fee structure: US$35 a year, $0 supplementary cards, and no conversion fee on U.S. dollar purchases. If Scotiabank adds a first-year waiver or bonus, it will be on its product page.',
     faqs: [
         {
-            question: 'Is the Scotiabank U.S. Dollar Visa Card worth it in 2026?',
+            question: 'Is the Scotiabank U.S. Dollar Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you already bank USD at Scotiabank, have regular U.S. dollar spend, and will not miss Scene+ on that spend after US$35. It is not worth it as a grocery card or as a Passport substitute.',
         },

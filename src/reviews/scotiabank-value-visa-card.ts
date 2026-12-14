@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotiabank-value-visa-card',
-    seoTitle: 'Scotiabank Value Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotiabank Value Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Value Visa Card Review',
     primaryKeyword: 'scotiabank value visa card review',
     metaDescription:
-        'Scotiabank Value Visa Card review for 2026: 13.99% rate, $29 fee, 0% balance-transfer intro vs TD Low Rate and BMO Preferred Rate, who should skip it.',
+        'Scotiabank Value Visa Card review for 2027: 13.99% rate, $29 fee, 0% balance-transfer intro vs TD Low Rate and BMO Preferred Rate, who should skip it.',
     intro:
         'The Scotiabank Value Visa Card is Scotiabank’s low-rate Visa, not a Momentum cash-back card: a 13.99%-class purchase rate that currently matches the cash-advance rate, a $29-class annual fee waived in year one with the current offer, and a 0% promotional rate on balance transfers for nine months with a 1% transfer fee (for accounts opened by January 3, 2027). Rewards are N/A. This Scotiabank Value Visa Card review treats the product as a rate tool, compares that transfer teaser with [BMO Preferred Rate](/card/bmo-preferred-rate-mastercard/) and [TD Low Rate Visa](/card/td-low-rate-visa-card/), and tells you when [Scotia Momentum Visa](/card/scotia-momentum-visa-card/) is the better Scotia card because you pay in full.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer, for accounts opened July 2, 2026 to January 3, 2027, is a 0% promotional interest rate on balance transfers (and other cash advances) for the first nine months, with a 1% fee on each transfer (minimum $5), plus no annual fee in year one. After nine months, any remaining transferred balance moves to 13.99%. If you miss the minimum payment twice in a row, you lose the promotional rate and the standard rates (currently 24.99% on purchases and 27.99% on cash advances) apply. Current or former primary or secondary Scotiabank personal cardholders in the past two years, including people who switched cards, are not eligible. Do not transfer more than you can repay before the teaser ends.',
     faqs: [
         {
-            question: 'Is the Scotiabank Value Visa Card worth it in 2026?',
+            question: 'Is the Scotiabank Value Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you will complete a transfer, the 0% window and 13.99% ongoing rate beat the card you have now after the 1% fee, and you have a payoff date. It is not worth it as a cash-back Visa or as a card you pay in full.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'marriott-bonvoy-american-express-card',
-    seoTitle: 'Marriott Bonvoy American Express Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Marriott Bonvoy American Express Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Marriott Bonvoy American Express Card Review',
     primaryKeyword: 'marriott bonvoy american express card review',
     metaDescription:
-        'Marriott Bonvoy American Express Card review for 2026: 5x hotel earn, 2x elsewhere, up to 70,000-point welcome, and an annual free-night award.',
+        'Marriott Bonvoy American Express Card review for 2027: 5x hotel earn, 2x elsewhere, up to 70,000-point welcome, and an annual free-night award.',
     intro:
         'The Marriott Bonvoy American Express Card is Canada’s hotel cobrand from American Express: Bonvoy points instead of Membership Rewards, 5 points per $1 on eligible stays charged directly with participating Marriott Bonvoy properties, and 2 points per $1 on everything else. The annual fee sits in the same neighbourhood as Gold Rewards, with extra cards currently listed at no fee. This Marriott Bonvoy American Express Card review covers the two-step welcome (up to 70,000 points, including a 13th-month bonus), the annual Free Night Award after the first year, and when [Gold Rewards](/card/american-express-gold-rewards-card/) or an airline cobrand is less of a lock-in.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer is up to 70,000 Marriott Bonvoy points, in two gates. Earn 60,000 points when you have at least $3,000 in net purchases posted in your first 3 months of Cardmembership. Earn another 10,000 points when you have at least $500 in net purchases charged in your 13th month. You must keep the card into the second year for that second slice, and the second-year annual fee applies. You need both gates to match the “up to” total. Amex does not publish a dollar value for the points, and this review does not invent one. The offers are only available to new Marriott Bonvoy American Express cardmembers. Current or former cardmembers may be approved and are not eligible. Do not force hotel spend to clear $3,000 if those nights were not already in the calendar, and do not cancel in month 12 if you were counting on the month-13 points.',
     faqs: [
         {
-            question: 'Is the Marriott Bonvoy American Express Card worth it in 2026?',
+            question: 'Is the Marriott Bonvoy American Express Card worth it in 2027?',
             answer:
                 'It is worth it when you already stay at Marriott-family hotels, will use the 2x catch-all, can hit $3,000 in the first 3 months, and will keep the card for the month-13 points and the free night after year one. It is not worth it as a Membership Rewards card, an Air Canada cobrand, or a card you revolve.',
         },

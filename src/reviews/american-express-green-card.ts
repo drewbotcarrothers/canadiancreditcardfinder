@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'american-express-green-card',
-    seoTitle: 'American Express Green Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'American Express Green Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'American Express Green Card Review',
     primaryKeyword: 'american express green card review',
     metaDescription:
-        'American Express Green Card review for 2026: $0 annual fee, 1x Membership Rewards, 10,000-point welcome worth $100, and vs Gold and Cobalt.',
+        'American Express Green Card review for 2027: $0 annual fee, 1x Membership Rewards, 10,000-point welcome worth $100, and vs Gold and Cobalt.',
     intro:
         'The American Express Green Card is Amex Canada’s no-fee Membership Rewards starter: one point per dollar on everyday purchases, an extra point on eligible Amex Travel Online hotel and car bookings, and a wallet slot that does not cost you in January. It is not Gold’s grocery multiplier and it is not Cobalt’s dining engine. This American Express Green Card review explains who should open Green just to collect Membership Rewards, when 10,000 points after $1,000 in three months is worth chasing, and when you should skip Green and pay for [Gold Rewards](/card/american-express-gold-rewards-card/) or [Cobalt](/card/american-express-cobalt-card/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current welcome offer is 10,000 Membership Rewards points when you have at least $1,000 in net purchases posted to your account in your first 3 months of Cardmembership, as a new American Express Green Cardmember. Amex values that bonus at $100, which matches 10,000 points at the Use Points for Purchases rate of 1,000 points = $10 in statement credit. It is only available to new American Express Green Cardmembers. Former Choice Card from American Express cardmembers and current or former Green Card cardmembers may be approved but are not eligible for the Welcome Bonus. Do not stretch spend you were not already going to make just to clear $1,000 on a 1x card.',
     faqs: [
         {
-            question: 'Is the American Express Green Card worth it in 2026?',
+            question: 'Is the American Express Green Card worth it in 2027?',
             answer:
                 'It is worth it as a $0 Membership Rewards starter if you already want that currency and will not pay for Gold or Cobalt. The welcome is 10,000 points after $1,000 in three months, valued at $100. It is not worth it as a grocery card, a dining card, or your only card at merchants that skip American Express.',
         },

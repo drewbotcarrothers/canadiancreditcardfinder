@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotia-momentum-mastercard-credit-card',
     seoTitle:
-        'Scotia Momentum Mastercard credit card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotia Momentum Mastercard credit card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotia Momentum Mastercard credit card Review',
     primaryKeyword: 'scotia momentum mastercard credit card review',
     metaDescription:
-        'Scotia Momentum Mastercard credit card review for 2026: $0 annual fee, 1% grocery/gas/drugstore and recurring-bill cash back, vs Visa, No-Fee, and Infinite.',
+        'Scotia Momentum Mastercard credit card review for 2027: $0 annual fee, 1% grocery/gas/drugstore and recurring-bill cash back, vs Visa, No-Fee, and Infinite.',
     intro:
         'The Scotia Momentum Mastercard credit card is Scotiabank’s $0 Costco-capable cash-back Mastercard: 1% on eligible gas station, grocery store, and drugstore purchases (Mastercard MCCs 5411, 5541, 5542, and 5912) and on eligible recurring bill payments, 0.5% on all other eligible purchases, and $0 for additional cards. It is not [Momentum Visa](/card/scotia-momentum-visa-card/)’s 2% everyday mix at $49 a year, not [Momentum No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/) (also $0 for the primary card and each additional card), and not [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/)’s 4% grocery-and-recurring pair. This Scotia Momentum Mastercard review covers that 1% list, the November cash-back deposit, and why a $0 fee does not make a thin earn rate the right card if Costco is not the reason you are here.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current special offer is a 7.99% introductory interest rate on purchases for the first 6 months, for new accounts opened November 2, 2026 to November 1, 2027; after 6 months, any promotional balance moves to the preferred purchase rate (currently 20.99%). There is no cash welcome bonus. The offer excludes anyone who held a Scotiabank personal credit card in the past 2 years (including people who switch from an existing Scotiabank card) and Scotiabank employees. Purchases are 20.99%, and cash advances are 22.99%. Offers change. Confirm on Scotiabank’s page.',
     faqs: [
         {
-            question: 'Is the Scotia Momentum Mastercard credit card worth it in 2026?',
+            question: 'Is the Scotia Momentum Mastercard credit card worth it in 2027?',
             answer:
                 'It is worth it mainly when you need Momentum cash back on a Mastercard Costco will take, and you accept 1% on gas, grocery, drugstore, and recurring bills and 0.5% elsewhere at a $0 annual fee. It is not worth it as a 2% Visa substitute, a Scene+ card, or a card you revolve at 20.99%.',
         },

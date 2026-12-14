@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-aeroplan-visa-infinite-card',
-    seoTitle: 'TD Aeroplan Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'TD Aeroplan Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD Aeroplan Visa Infinite Card Review',
     primaryKeyword: 'td aeroplan visa infinite card review',
     metaDescription:
-        'TD Aeroplan Visa Infinite Card review for 2026: $139 annual fee, 1.5x grocery, gas, Air Canada, and Hyatt earn, welcome bonus, and Infinite Privilege.',
+        'TD Aeroplan Visa Infinite Card review for 2027: $139 annual fee, 1.5x grocery, gas, Air Canada, and Hyatt earn, welcome bonus, and Infinite Privilege.',
     intro:
         'The TD Aeroplan Visa Infinite Card is TD’s mainstream Air Canada cobrand: Visa Infinite acceptance, 1.5 Aeroplan points per $1 on groceries, gas, EV charging, direct Air Canada purchases, and participating Hyatt hotels and resorts, and a $139 annual fee ($75 for each additional cardholder). Rates and fees are effective September 1, 2026. It is built for people who already bank at TD or who want a Visa they can use at merchants that still skip American Express. This TD Aeroplan Visa Infinite Card review explains the bonus-rate caps, the three-part welcome, and when you should step up to [TD Aeroplan Visa Infinite Privilege](/card/td-aeroplan-visa-infinite-privilege-credit-card/) or sideways to the [American Express Aeroplan Card](/card/american-express-aeroplan-card/).',
     whoItsFor: [

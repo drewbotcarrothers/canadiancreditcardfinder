@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'brim-mastercard',
-    seoTitle: 'Brim Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Brim Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Brim Mastercard Review',
     primaryKeyword: 'brim mastercard review',
     metaDescription:
-        'Brim Mastercard review for 2026: $0 annual fee, 1 Brim point per $2, a 1.5% foreign transaction fee, free global Wi-Fi, and who should skip it.',
+        'Brim Mastercard review for 2027: $0 annual fee, 1 Brim point per $2, a 1.5% foreign transaction fee, free global Wi-Fi, and who should skip it.',
     intro:
         'The Brim Mastercard is Brim Financial’s $0 card: 1 Brim point per $2 spent, a 1.5% foreign transaction fee, and free global Wi-Fi. The [Brim World Elite Mastercard](/card/brim-world-elite-mastercard/) costs $89, earns 1 Brim point per $1, and charges the same 1.5% foreign transaction fee. Brim is not a bank with an issuer hub on this site. This Brim Mastercard review covers that earn rate and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/) is the stronger $0 card.',
     whoItsFor: [
@@ -42,7 +42,7 @@ const review: CardEditorialReview = {
         'Brim does not list a welcome bonus on the Brim Mastercard. The decision is the $0 fee, 1 Brim point per $2, the 1.5% foreign transaction fee, and free global Wi-Fi.',
     faqs: [
         {
-            question: 'Is the Brim Mastercard worth it in 2026?',
+            question: 'Is the Brim Mastercard worth it in 2027?',
             answer:
                 'It can be worth it when you want a $0 Mastercard, free global Wi-Fi, and 1 Brim point per $2. On grocery or category spend, Tangerine’s 2% categories can return more. Foreign transactions are charged 1.5%.',
         },

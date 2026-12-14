@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'mbna-true-line-mastercard',
-    seoTitle: 'MBNA True Line Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'MBNA True Line Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'MBNA True Line Mastercard Review',
     primaryKeyword: 'mbna true line mastercard review',
     metaDescription:
-        'MBNA True Line Mastercard review for 2026: 12.99% rate, $0 fee, 0% balance-transfer promo vs True Line Gold and BMO Preferred Rate, who should skip it.',
+        'MBNA True Line Mastercard review for 2027: 12.99% rate, $0 fee, 0% balance-transfer promo vs True Line Gold and BMO Preferred Rate, who should skip it.',
     intro:
         'The MBNA True Line Mastercard is MBNA’s no-fee rate card: a 12.99%-class purchase rate, $0 annual fee, up to nine authorized users at no extra fee, no rewards, and a welcome offer of 0% on balance transfers for 12 months if you complete them within 90 days of opening (3% transfer fee, minimum $3.50). It is not [True Line Gold](/card/mbna-true-line-gold-mastercard/)’s 10.99%-class purchase rate at a $39-class fee, and it is not Smart Cash. This MBNA True Line Mastercard review is the $0 transfer-shaped door into MBNA’s rate pair, and tells you when Gold’s two-point ongoing gap is worth $39 if you will revolve past the teaser.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The welcome offer is a 0% promotional annual interest rate on balance transfers made within 90 days of account opening, for 12 statement periods from each transfer. Each transfer requested with the application carries a 3% fee (minimum $3.50). The remaining balance moves to the 17.99% balance-transfer rate when the promo ends, or from the second statement period after a late minimum payment. Do not treat 0% as a reason to move a balance you cannot repay. Do not expect a cash bonus.',
     faqs: [
         {
-            question: 'Is the MBNA True Line Mastercard worth it in 2026?',
+            question: 'Is the MBNA True Line Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you will complete a qualifying transfer, the 0% window and 12.99%-class ongoing rate beat the card you have now after fees, and you have a payoff date. It is not worth it as a cash-back card or as a card you pay in full.',
         },

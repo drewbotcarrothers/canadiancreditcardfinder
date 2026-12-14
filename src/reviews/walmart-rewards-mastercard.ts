@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'walmart-rewards-mastercard',
-    seoTitle: 'Walmart Rewards Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Walmart Rewards Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Walmart Rewards Mastercard Review',
     primaryKeyword: 'walmart rewards mastercard review',
     metaDescription:
-        'Walmart Rewards Mastercard review for 2026: $0 annual fee, 3% at Walmart, 1% elsewhere, Fairstone issuer, and who should skip it.',
+        'Walmart Rewards Mastercard review for 2027: $0 annual fee, 3% at Walmart, 1% elsewhere, Fairstone issuer, and who should skip it.',
     intro:
         'The Walmart Rewards Mastercard is Fairstone Bank of Canada’s no-fee store card: 3% in Walmart Reward Dollars at eligible Walmart Canada and Walmart.ca spend, 1% everywhere else, and rewards that are meant to come off a Walmart bill, not a bank statement. It is a cobrand for people who already shop that banner, not a 5% grocery World Elite and not an Amazon.ca card. This Walmart Rewards Mastercard review covers the small $25 Reward Dollars welcome bonus, the free Walmart+ months, why there is no Fairstone issuer hub on this site, and when [Amazon.ca Rewards](/card/amazon-ca-rewards-mastercard/) or [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the better everyday Mastercard.',
     whoItsFor: [
@@ -45,7 +45,7 @@ const review: CardEditorialReview = {
         'New cardholders get a $25 Walmart Reward Dollars welcome bonus after making a single purchase of at least $75 (including taxes) at a Walmart store in Canada or on Walmart.ca within 30 days of approval. It is one bonus per new account, it cannot be combined with other offers, and Fairstone does not publish an end date, so it can change. Judge the card on the $0 fee, 3% at Walmart, and whether you will redeem in that banner.',
     faqs: [
         {
-            question: 'Is the Walmart Rewards Mastercard worth it in 2026?',
+            question: 'Is the Walmart Rewards Mastercard worth it in 2027?',
             answer:
                 'It is worth it when Walmart is already a weekly shop and you want 3% Reward Dollars at $0. It is not worth it as a travel-points card, a 2% catch-all, or a card you revolve.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-dividend-visa-infinite-card',
-    seoTitle: 'CIBC Dividend Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Dividend Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Dividend Visa Infinite Card Review',
     primaryKeyword: 'cibc dividend visa infinite card review',
     metaDescription:
-        'CIBC Dividend Visa Infinite Card review for 2026: 4% grocery and gas, $50,000 and $20,000 caps, welcome up to $250 cash back, $50 additional cards.',
+        'CIBC Dividend Visa Infinite Card review for 2027: 4% grocery and gas, $50,000 and $20,000 caps, welcome up to $250 cash back, $50 additional cards.',
     intro:
         'The CIBC Dividend Visa Infinite Card is CIBC’s grocery-and-gas cash-back Infinite: 4% at supermarkets and fuel (including EV charging), 2% on transit, dining, recurring payments, and CIBC-by-Expedia travel, and 1% everywhere else. The 4% and 2% rates, except 2% on CIBC by Expedia, apply only until you hit $50,000 in annual card purchases or $20,000 in the bonus categories, whichever comes first. The current welcome pays up to $350 in cash back, plus a first-year annual-fee rebate (CIBC markets the package as up to $600 in value). This CIBC Dividend Visa Infinite Card review covers those caps, when [Dividend Platinum](/card/cibc-dividend-platinum-visa-card/) is enough, and how it stacks up against the [TD Cash Back Visa Infinite Card](/card/td-cash-back-visa-infinite-card/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For new cards approved beginning July 16, 2026, the offer pays up to $350 in cash back. CIBC markets it as up to $600 in value because it adds the first-year fee rebate and a Skip+ membership. That is a 10% cash-back welcome of up to $300 over the first 4 statements on net purchases up to $3,000, a $50 cash-back bonus for setting up one pre-authorized payment within those same 4 statements, and a first-year annual-fee rebate valued at $120. You need both the spend and the PAP to get the full $350. Eligibility currently says CIBC may approve you and still withhold the offer if you opened, transferred, or cancelled another Dividend card in the last 12 months. That includes moving from Dividend Platinum. Hit the $3,000 cap with grocery and gas you would buy anyway; do not add a fake pre-authorized payment you will forget to cancel.',
     faqs: [
         {
-            question: 'Is the CIBC Dividend Visa Infinite Card worth it in 2026?',
+            question: 'Is the CIBC Dividend Visa Infinite Card worth it in 2027?',
             answer:
                 'It is worth it when grocery and gas spend is high enough that 4%, inside the $20,000 bonus-category cap and the $50,000 annual purchase cap, still beats a no-fee 2% card after the ongoing fee, and when you qualify on income. It is not worth it as an Aeroplan substitute or as a card for someone who picks up groceries once a week on a small bill.',
         },

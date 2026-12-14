@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-cash-back-visa-infinite-card',
-    seoTitle: 'TD Cash Back Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'TD Cash Back Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD Cash Back Visa Infinite Card Review',
     primaryKeyword: 'td cash back visa infinite card review',
     metaDescription:
-        'TD Cash Back Visa Infinite Card review for 2026: 3% cash back up to $15,000 a category, welcome up to $350 cash back, and whether the fee is worth it.',
+        'TD Cash Back Visa Infinite Card review for 2027: 3% cash back up to $15,000 a category, welcome up to $350 cash back, and whether the fee is worth it.',
     intro:
         'The TD Cash Back Visa Infinite Card is TD’s paid everyday cash-back card: 3% Cash Back Dollars on grocery, gas and EV charging, public transit, and on recurring bills together with streaming, digital gaming, and media, on the first $15,000 a year in each of those categories, then 1%. It is for people who already bank at TD, meet Visa Infinite income rules, and would rather see statement credits than Aeroplan. This TD Cash Back Visa Infinite Card review explains how the “up to $600” welcome is built, when the no-fee [TD Cash Back Visa](/card/td-cash-back-visa-card/) is enough, and how it compares with [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'TD’s current offer is marketed as up to $600 in value, including 10% in Cash Back Dollars in the first 3 months on bonus-eligible purchases — grocery, gas and electric-vehicle charging, public transit, recurring bill payments, and streaming, digital gaming, and media — up to a total spend of $3,500 ($350), a first-year annual-fee rebate for the primary cardholder ($139) and the first additional cardholder ($50), and free Deluxe TD Auto Club membership ($89). The cash back itself is up to $350; we count only that, not the fee rebate or the auto club membership. Activate the card and make a first purchase within 3 months of account opening to get the fee rebate. Spend over $3,500 in those three months reverts to the regular rate. Eligibility currently excludes customers who activated and/or closed a TD Cash Back Visa Infinite account in the last 12 months. Hit the 10% window with grocery and bills you would pay anyway.',
     faqs: [
         {
-            question: 'Is the TD Cash Back Visa Infinite Card worth it in 2026?',
+            question: 'Is the TD Cash Back Visa Infinite Card worth it in 2027?',
             answer:
                 'It is worth it when the 3% stack covers a large share of monthly spend inside $15,000 a year per bonus category, and you meet the income bar. It is not worth it if you would earn more with a $0 card, or if you wanted Aeroplan and applied for the wrong TD Infinite product.',
         },

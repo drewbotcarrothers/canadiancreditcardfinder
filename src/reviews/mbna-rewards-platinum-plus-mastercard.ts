@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'mbna-rewards-platinum-plus-mastercard',
     seoTitle:
-        'MBNA Rewards Platinum Plus Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'MBNA Rewards Platinum Plus Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'MBNA Rewards Platinum Plus Mastercard Review',
     primaryKeyword: 'mbna rewards platinum plus mastercard review',
     metaDescription:
-        'MBNA Rewards Platinum Plus Mastercard review for 2026: $0 fee, 2 points per $1 on dining, grocery, digital media, memberships and utilities, welcome bonus, vs World Elite, and who should skip it.',
+        'MBNA Rewards Platinum Plus Mastercard review for 2027: $0 fee, 2 points per $1 on dining, grocery, digital media, memberships and utilities, welcome bonus, vs World Elite, and who should skip it.',
     intro:
         'The MBNA Rewards Platinum Plus Mastercard is MBNA’s no-fee flexible-points card: 2 points per $1 on eligible restaurant, grocery, digital media, membership and household utility purchases (up to $10,000 a year in each category), 1 point per $1 elsewhere, a yearly birthday bonus, and no World Elite income test. It is not the paid [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) with 5x on that same list, and it is not the $0 [Amazon.ca Rewards Mastercard](/card/amazon-ca-rewards-mastercard/). This MBNA Rewards Platinum Plus Mastercard review covers that everyday stack, the 90-day welcome boost, and when Tangerine is the simpler $0 alternative.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'You can earn up to 10,000 bonus points: 5,000 points (about $25 in cash back value) after $500 in eligible purchases within 90 days of account opening, and 5,000 points (about $25) when you enroll in paperless e-statements within the same 90 days. For those first 90 days you also earn 4 points per $1 (2 extra) on eligible restaurant, grocery, digital media, membership and household utility purchases, within the $10,000 annual cap per category. Bonus points take 8–10 weeks to post. The offer is limited to one of each bonus per new account, is not available to residents of Quebec, and can be changed or cancelled at any time.',
     faqs: [
         {
-            question: 'Is the MBNA Rewards Platinum Plus Mastercard worth it in 2026?',
+            question: 'Is the MBNA Rewards Platinum Plus Mastercard worth it in 2027?',
             answer:
                 'It is worth it when dining, grocery, streaming, memberships and utilities are a big share of your spend, you want MBNA Rewards at $0, and you pay in full. It is not worth it as an Amazon cobrand, a World Elite substitute, or a card you revolve.',
         },

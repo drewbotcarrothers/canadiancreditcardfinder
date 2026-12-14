@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'triangle-world-elite-mastercard',
-    seoTitle: 'Triangle World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Triangle World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Triangle World Elite Mastercard Review',
     primaryKeyword: 'triangle world elite mastercard review',
     metaDescription:
-        'Triangle World Elite Mastercard review for 2026: $0 annual fee, 4% Canadian Tire Money, 3% grocery on the first $12,000 (excludes Costco and Walmart), fuel cents, and World Elite income.',
+        'Triangle World Elite Mastercard review for 2027: $0 annual fee, 4% Canadian Tire Money, 3% grocery on the first $12,000 (excludes Costco and Walmart), fuel cents, and World Elite income.',
     intro:
         'The Triangle World Elite Mastercard is Canadian Tire Bank’s $0 World Elite card. It earns 4% Canadian Tire Money at Canadian Tire family stores, 7¢/L CT Money on premium fuel and 5¢/L on other fuel at Gas+ and Petro-Canada, 3% on groceries for the first $12,000 a year (Costco and Walmart are excluded), and 1% everywhere else. Insurance is 90-day purchase security, extended warranty, and rental car collision damage waiver. You need $80,000 personal or $150,000 household income. It is for people who already shop Canadian Tire, SportChek, Mark’s, or Gas+ — and who can clear that income test. This Triangle World Elite Mastercard review compares it with the regular [Triangle Mastercard](/card/triangle-mastercard/).',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'Canadian Tire does not list a welcome bonus on the Triangle World Elite Mastercard. Approval is the income test — $80,000 personal or $150,000 household — plus credit.',
     faqs: [
         {
-            question: 'Is the Triangle World Elite Mastercard worth it in 2026?',
+            question: 'Is the Triangle World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you shop Canadian Tire family stores, will use the 3% grocery rate on the first $12,000 (Costco and Walmart excluded), buy fuel at Gas+ or Petro-Canada, and have $80,000 personal or $150,000 household income. It is a weak card for people who never visit a Tire store.',
         },

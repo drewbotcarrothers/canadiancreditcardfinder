@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotiabank-value-visa-card-for-students',
     seoTitle:
-        'Scotiabank Value Visa Card (for students) Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotiabank Value Visa Card (for students) Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Value Visa Card (for students) Review',
     primaryKeyword: 'scotiabank value visa card (for students) review',
     metaDescription:
-        'Scotiabank Value Visa Card for students review for 2026: 13.99% student rate card vs adult Value Visa and student Momentum, credit building, after graduation.',
+        'Scotiabank Value Visa Card for students review for 2027: 13.99% student rate card vs adult Value Visa and student Momentum, credit building, after graduation.',
     intro:
         'The Scotiabank Value Visa Card (for students) is a campus rate card, not student Momentum: the same 13.99%-class purchase and cash-advance rates as adult [Value Visa](/card/scotiabank-value-visa-card/), a $29-class annual fee currently waived in year one, and a 0% promotional rate on balance transfers for nine months with a 1% transfer fee (accounts opened July 2, 2026 to January 3, 2027). Rewards are N/A. Scotiabank lists no minimum income: domestic students apply online, international students book an appointment, and the page says the card may not suit you if your steady income is above $12,000 a year. This review is about whether a student should open a low-rate Visa at all — carrying a balance to “build credit” is still expensive — versus [Momentum No-Fee for students](/card/scotia-momentum-no-fee-visa-card-for-students/) if they pay in full.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current offer matches adult Value Visa’s: 0% on balance transfers and other cash advances for nine months from account opening, with a 1% fee on each transfer (minimum $5), then 13.99%, plus no annual fee in year one, for accounts opened July 2, 2026 to January 3, 2027. Anyone who held or switched to a Scotiabank personal credit card in the past 2 years is excluded, so a product change from student Momentum will not get the 0%. Do not transfer a student line you cannot repay.',
     faqs: [
         {
-            question: 'Is the Scotiabank Value Visa Card for students worth it in 2026?',
+            question: 'Is the Scotiabank Value Visa Card for students worth it in 2027?',
             answer:
                 'It is worth it when you will carry or transfer a balance, the teaser and 13.99%-class rate beat a rewards card’s interest after fees, and you have a payoff date. It is not worth it as a campus grocery card or as a card you pay in full.',
         },

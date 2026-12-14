@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotiabank-gold-american-express-card',
-    seoTitle: 'Scotiabank Gold American Express Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotiabank Gold American Express Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Gold American Express Card Review',
     primaryKeyword: 'scotiabank gold american express card review',
     metaDescription:
-        'Scotiabank Gold American Express Card review for 2026: 6x Sobeys Scene+, no FX fees, annual-fee waiver, welcome bonus, and who should skip it.',
+        'Scotiabank Gold American Express Card review for 2027: 6x Sobeys Scene+, no FX fees, annual-fee waiver, welcome bonus, and who should skip it.',
     intro:
         'The Scotiabank Gold American Express Card is a Scene+ earner dressed as a mid-fee Amex: 6x at Sobeys-family grocers, 5x at other eligible grocery stores and on dining, delivery, and entertainment, 3x on gas, daily transit, and select streaming services, and no foreign-transaction fees. The annual fee is often the headline people remember — and the detail line says it can be waived with an eligible Scotiabank account. This Scotiabank Gold American Express Card review covers who actually shops those grocery banners, how strict Scotiabank’s two-year welcome-bonus exclusion is, and when [Cobalt](/card/american-express-cobalt-card/) or [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the better Scene+ or dining card.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current offer, for new accounts opened November 2, 2026 to January 3, 2027, is up to 65,000 bonus Scene+ points (about $650): 40,000 for $2,000 in eligible purchases in the first 3 months and 25,000 more for $7,500 in the first 12 months. Scotiabank’s “up to $1,100” figure also counts estimated first-year earn and savings; we count the bonus points only. Scotiabank’s offers exclude current and former primary or secondary cardholders of a Scotiabank personal credit card in the past two years, people who switch from an existing Scotiabank personal card, and Scotiabank employees. Do not open Gold Amex as a product-change and expect a bonus.',
     faqs: [
         {
-            question: 'Is the Scotiabank Gold American Express Card worth it in 2026?',
+            question: 'Is the Scotiabank Gold American Express Card worth it in 2027?',
             answer:
                 'It is worth it when you shop eligible Sobeys-family stores, will use 5x dining, and either get the fee waived or spend enough for 6x to clear the fee. It is not worth it if your grocer is outside that family, you cannot get Amex accepted,.',
         },

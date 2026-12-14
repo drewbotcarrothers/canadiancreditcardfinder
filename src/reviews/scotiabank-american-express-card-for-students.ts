@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotiabank-american-express-card-for-students',
     seoTitle:
-        'Scotiabank American Express Card (for students) Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotiabank American Express Card (for students) Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank American Express Card (for students) Review',
     primaryKeyword: 'scotiabank american express card (for students) review',
     metaDescription:
-        'Scotiabank American Express Card for students review for 2026: $0 fee, 3x Sobeys Scene+, vs adult Scotia Amex, earn caps, after graduation.',
+        'Scotiabank American Express Card for students review for 2027: $0 fee, 3x Sobeys Scene+, vs adult Scotia Amex, earn caps, after graduation.',
     intro:
         'The Scotiabank American Express Card (for students) is the campus Scene+ Amex: $0 annual fee, extra cards currently at $0, 3x at Sobeys-family grocers, 2x on dining, other grocery, entertainment, gas, daily transit, and select streaming, and 1x everywhere else — the same stack as adult [Scotiabank American Express Card](/card/scotiabank-american-express-card/). Eligibility currently says you must be a student enrolled in a Canadian post-secondary institution. The current welcome is up to 5,000 Scene+ points (about $50) for accounts opened November 2, 2026 to July 1, 2027. This review explains why a student Amex still needs a Visa backup at merchants that skip American Express.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer, for new accounts opened November 2, 2026 to July 1, 2027, is up to 5,000 bonus Scene+ points (about $50 in travel value): 2,500 for $250 in purchases in the first three months and 2,500 more at $1,000 in the same window. Scotiabank’s offers exclude current and former primary or secondary cardholders of a Scotiabank personal credit card in the past two years, people who switch from an existing Scotiabank personal card, and Scotiabank employees. A student Scene+ Visa last year can rule you out of the next one.',
     faqs: [
         {
-            question: 'Is the Scotiabank American Express Card for students worth it in 2026?',
+            question: 'Is the Scotiabank American Express Card for students worth it in 2027?',
             answer:
                 'It is worth it as a $0 Scene+ grocery Amex if you already shop eligible Sobeys-family stores, those tills take Amex, and you will redeem the points. It is not worth it if you needed Visa, your grocer is outside that family,.',
         },

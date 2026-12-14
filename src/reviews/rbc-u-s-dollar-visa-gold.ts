@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-u-s-dollar-visa-gold',
-    seoTitle: 'RBC U.S. Dollar Visa Gold Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC U.S. Dollar Visa Gold Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC U.S. Dollar Visa Gold Review',
     primaryKeyword: 'rbc u.s. dollar visa gold review',
     metaDescription:
-        'RBC U.S. Dollar Visa Gold review for 2026: 1 Avion per USD, $65 USD fee, vs TD and BMO USD cards, and who should skip it.',
+        'RBC U.S. Dollar Visa Gold review for 2027: 1 Avion per USD, $65 USD fee, vs TD and BMO USD cards, and who should skip it.',
     intro:
         'The RBC U.S. Dollar Visa Gold is the only USD card in this batch that currently prints a rewards line: 1 Avion point per U.S. dollar on qualifying purchases, a $65-class USD annual fee, extra cards at a $30-class USD add-on, and no minimum income listed. There is currently no listed welcome offer. This RBC U.S. Dollar Visa Gold review is the Avion-versus-FX-math comparison with [TD U.S. Dollar Visa](/card/td-u-s-dollar-visa-card/) and [BMO U.S. Dollar Mastercard](/card/bmo-u-s-dollar-mastercard/), and tells you when [RBC ION Visa](/card/rbc-ion-visa/) is the CAD Avion card you should have opened instead.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current welcome line says there is currently no listed welcome offer for this specific card. No detailed terms, value estimate, or eligibility terms are listed. Treat that as “none on file.” If RBC is running an Avion dump on the live USD Gold page, use that page. Do not copy an ION or Avion Platinum wrap onto this card.',
     faqs: [
         {
-            question: 'Is the RBC U.S. Dollar Visa Gold worth it in 2026?',
+            question: 'Is the RBC U.S. Dollar Visa Gold worth it in 2027?',
             answer:
                 'It is worth it when you already collect Avion, hold an RBC USD account, and will put enough U.S. spend on this Gold to justify the $65-class USD fee. It is not worth it as a CAD grocery card or as a no-fee USD Visa substitute.',
         },

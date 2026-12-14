@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rogers-red-world-elite-mastercard',
-    seoTitle: 'Rogers Red World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Rogers Red World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Rogers Red World Elite Mastercard Review',
     primaryKeyword: 'rogers red world elite mastercard review',
     metaDescription:
-        'Rogers Red World Elite Mastercard review for 2026: no annual fee, cash back on Rogers bills and USD spend, World Elite perks, and who should skip it.',
+        'Rogers Red World Elite Mastercard review for 2027: no annual fee, cash back on Rogers bills and USD spend, World Elite perks, and who should skip it.',
     intro:
         'The Rogers Red World Elite Mastercard is a rare no-annual-fee World Elite card: 3% cash back on U.S. dollar purchases and 2% on everything else if you have an eligible Rogers, Fido, Shaw, or Comwave service (1.5% without one), on the first $61,000 a year. From November 18, 2026, eligible Rogers purchases earn 5% and the 1.5x redemption bonus ends. It is aimed at Canadians who want World Elite insurance and earn without a $120+ fee and can show $80,000 personal or $150,000 household income. This Rogers Red World Elite Mastercard review explains when the cheaper [Rogers Red Mastercard](/card/rogers-red-mastercard/) is enough, and how it compares with grocery cash-back cards such as the [BMO CashBack World Elite Mastercard](/card/bmo-cashback-world-elite-mastercard/).',
     whoItsFor: [

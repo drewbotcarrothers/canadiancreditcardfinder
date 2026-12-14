@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-rewards-visa-card',
-    seoTitle: 'TD Rewards Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'TD Rewards Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD Rewards Visa Card Review',
     primaryKeyword: 'td rewards visa card review',
     metaDescription:
-        'TD Rewards Visa Card review for 2026: $0 fee, 4x Expedia For TD, vs Platinum Travel and First Class Travel, welcome bonus, and who should skip it.',
+        'TD Rewards Visa Card review for 2027: $0 fee, 4x Expedia For TD, vs Platinum Travel and First Class Travel, welcome bonus, and who should skip it.',
     intro:
         'The TD Rewards Visa Card is TD’s no-fee flexible-travel Visa: TD Rewards points, 4x when you book through Expedia For TD, 3x on groceries, dining, and public transit, 2x on recurring bills and streaming, and 1x on everything else. It is the floor of the same shape as [TD Platinum Travel](/card/td-platinum-travel-visa-card/) and [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/), not an Air Canada cobrand. This TD Rewards Visa Card review unpacks the modest 90-day welcome, when Platinum Travel’s higher multipliers are worth a fee, and why skipping Expedia For TD makes this a 1x catch-all with extra steps.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer pays a listed amount of TD Rewards points when you spend a listed amount within 90 days of opening, with a modest estimated dollar wrap. You need that spend hurdle to match the headline. Eligibility currently excludes customers who activated and/or closed a TD Rewards Visa account in the last 12 months. Hit the 90-day number with grocery and a booking you would make anyway; do not force extra spend if that is not already in the budget. This is a gentler hurdle than First Class Travel’s current 180-day gate in that review — still read TD’s live terms.',
     faqs: [
         {
-            question: 'Is the TD Rewards Visa Card worth it in 2026?',
+            question: 'Is the TD Rewards Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you will book through Expedia For TD, grocery and dining spend will use 3x, and you want TD Rewards at $0. It is not worth it as an Aeroplan substitute, as a Platinum Travel stand-in if you will pay that fee, or as a card you plan to revolve.',
         },

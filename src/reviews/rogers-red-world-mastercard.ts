@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rogers-red-world-mastercard',
-    seoTitle: 'Rogers Red World Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Rogers Red World Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Rogers Red World Mastercard Review',
     primaryKeyword: 'rogers red world mastercard review',
     metaDescription:
-        'Rogers Red World Mastercard review for 2026: $0 fee, $26,000 earn cap, vs Red, World Elite, and World Legend, and who should skip it.',
+        'Rogers Red World Mastercard review for 2027: $0 fee, $26,000 earn cap, vs Red, World Elite, and World Legend, and who should skip it.',
     intro:
         'The Rogers Red World Mastercard is the middle plastic in Rogers Bank’s Red family: no annual fee, the same bill-credit personality as the entry [Rogers Red Mastercard](/card/rogers-red-mastercard/), and a higher accelerated-earn cap in the detailed features than that entry card. It is not [World Elite](/card/rogers-red-world-elite-mastercard/) just because the word World is in the name, and it is not paid [World Legend](/card/rogers-red-world-legend-mastercard/). This Rogers Red World Mastercard review covers that $26,000-class cap versus the tighter entry ceiling, the purchase-protection language this card actually prints, the $50,000 personal or $80,000 household income it asks for, and why World Elite is still the free upgrade if you can pass the higher income bar.',
     whoItsFor: [
@@ -47,7 +47,7 @@ const review: CardEditorialReview = {
     },
     faqs: [
         {
-            question: 'Is the Rogers Red World Mastercard worth it in 2026?',
+            question: 'Is the Rogers Red World Mastercard worth it in 2027?',
             answer:
                 'It is worth it if you pay a Rogers-brand bill, want a $0 Mastercard, will outgrow the entry Red cap, and cannot or do not want to apply for World Elite. It is a weaker choice if you qualify for World Elite, have no Rogers bill, or were hoping for a welcome bonus that is not currently listed.',
         },

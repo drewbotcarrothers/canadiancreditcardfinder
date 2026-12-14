@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'national-bank-mycredit-mastercard',
-    seoTitle: 'National Bank mycredit Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'National Bank mycredit Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank mycredit Mastercard Review',
     primaryKeyword: 'national bank mycredit mastercard review',
     metaDescription:
-        'National Bank mycredit Mastercard review for 2026: $0 fee, 1% restaurants and PAPs, 0.5% else, Costco, vs ECHO and MC1, who should skip it.',
+        'National Bank mycredit Mastercard review for 2027: $0 fee, 1% restaurants and PAPs, 0.5% else, Costco, vs ECHO and MC1, who should skip it.',
     intro:
         'The National Bank mycredit Mastercard is National Bank’s no-fee starter cash-back card: 1% on restaurants and recurring pre-authorized payments, 0.5% on other eligible purchases, cash back applied to the account with each monthly statement when conditions are met, mobile-device insurance, and Costco acceptance in the current features. It is not ECHO’s up-to-1.5% grocery/gas/online mix, and it is not MC1’s no-rewards plastic. This National Bank mycredit Mastercard review is about a thin dining-and-bills stack at $0 — useful if those two buckets are the month, easy to skip if grocery is the statement — and why Tangerine’s chosen 2% categories still usually win if you can get approved.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'This card currently lists no welcome bonus, detailed offer, dollar value, or eligibility text. Treat that as “none on file.” If National Bank is running a cash offer on the mycredit application page, use that page. Mobile-device insurance is an ongoing benefit, not a signup bonus.',
     faqs: [
         {
-            question: 'Is the National Bank mycredit Mastercard worth it in 2026?',
+            question: 'Is the National Bank mycredit Mastercard worth it in 2027?',
             answer:
                 'It is worth it when restaurants and PAPs are a real share of the month, you want $0 National Bank cash back, and you pay in full. It is not worth it as a grocery card, a low-rate card, or a 2% Tangerine substitute.',
         },

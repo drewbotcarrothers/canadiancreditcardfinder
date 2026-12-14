@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'national-bank-world-elite-mastercard',
-    seoTitle: 'National Bank World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'National Bank World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'National Bank World Elite Mastercard Review',
     primaryKeyword: 'national bank world elite mastercard review',
     metaDescription:
-        'National Bank World Elite Mastercard review for 2026: 5x groceries and dining, $150 travel expense refund, YUL lounge, and who should skip it.',
+        'National Bank World Elite Mastercard review for 2027: 5x groceries and dining, $150 travel expense refund, YUL lounge, and who should skip it.',
     intro:
         'The National Bank World Elite Mastercard is a travel-and-grocery hybrid from a bank that still feels local in Quebec: 5 points per dollar on eligible groceries and restaurants (until the account reaches $2,500 of purchases in the month, then 2x), 2x on gas, EV charging, recurring bills, and À la carte Travel, up to $150 a year back on travel fees (matching the $150 annual fee), and unlimited National Bank Lounge access at Montréal-Trudeau on international flights. It is one of the few Canadian cards that still lists a full insurance package and Costco acceptance on the same card. This National Bank World Elite Mastercard review explains when the travel credit actually cancels the fee, who should take the cheaper [World Mastercard](/card/national-bank-world-mastercard/) instead, and when a cash-back World Elite such as [BMO](/card/bmo-cashback-world-elite-mastercard/) is simpler.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'National Bank advertises up to 35,000 points for new World Elite primary cardholders who apply between November 5, 2026 and March 31, 2027: 5,000 after $5,000 in the first 90 days, 10,000 after $20,000 in 12 months, 10,000 for enrolling in credit card payment insurance, and 10,000 for opening a first eligible chequing account. National Bank values 10,000 points at $83 in travel discounts, or about $290 for the full offer. Eligibility excludes anyone who held a National Bank Mastercard for individuals in the past 24 months. The travel refund and lounge access are ongoing benefits, not a signup bonus, and they only count if you fly. Offers change; confirm on National Bank’s page.',
     faqs: [
         {
-            question: 'Is the National Bank World Elite Mastercard worth it in 2026?',
+            question: 'Is the National Bank World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you will use the travel credit, you shop groceries and restaurants at a 5x-worthy pace, and international flights from YUL are actually in your itinerary. It is not worth it as a forgotten extra card or as a cash-back substitute you never redeem.',
         },

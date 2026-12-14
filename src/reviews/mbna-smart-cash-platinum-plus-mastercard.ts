@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'mbna-smart-cash-platinum-plus-mastercard',
     seoTitle:
-        'MBNA Smart Cash Platinum Plus Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'MBNA Smart Cash Platinum Plus Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'MBNA Smart Cash Platinum Plus Mastercard Review',
     primaryKeyword: 'mbna smart cash platinum plus mastercard review',
     metaDescription:
-        'MBNA Smart Cash Platinum Plus Mastercard review for 2026: $0 fee, 2% gas and groceries on $500 a month, 0.5% else, 5% welcome offer, vs World.',
+        'MBNA Smart Cash Platinum Plus Mastercard review for 2027: $0 fee, 2% gas and groceries on $500 a month, 0.5% else, 5% welcome offer, vs World.',
     intro:
         'The MBNA Smart Cash Platinum Plus Mastercard is MBNA’s no-fee cash-back card: 2% on eligible gas and groceries on the first $500 of combined gas and grocery spend each month, 0.5% on other eligible purchases, up to nine authorized users at no extra fee, and no income test. It is not the paid [Smart Cash World](/card/mbna-smart-cash-world-mastercard/)’s 1% catch-all and rental CDW, and it is not the $0 [Amazon.ca Rewards Mastercard](/card/amazon-ca-rewards-mastercard/). This MBNA Smart Cash Platinum Plus Mastercard review covers that supermarket-and-pump pair versus a weak 0.5% everything-else line, the 5% six-month welcome offer, and when Tangerine is the better $0 everyday card.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'For the first six months after the account opens, eligible gas and grocery purchases earn 5% until combined gas and grocery spend reaches $500 that month, then the base 0.5%. MBNA puts that at up to $150 in cash back. It is limited to one bonus offer per new account, bonus MBNA Dollars can take 8 to 10 weeks to post, and MBNA can change or end the offer at any time. Do not copy a Rewards “up to” points line onto this cash-back card. Judge the card on 2% gas and groceries at $0 versus World’s 1% catch-all after $39, and versus Tangerine’s picker at the same $0.',
     faqs: [
         {
-            question: 'Is the MBNA Smart Cash Platinum Plus Mastercard worth it in 2026?',
+            question: 'Is the MBNA Smart Cash Platinum Plus Mastercard worth it in 2027?',
             answer:
                 'It is worth it when grocery and gas fit the capped 2% pair, you want MBNA cash back at $0, and you pay in full. It is not worth it as a 1% catch-all World substitute, a Tangerine picker, an Amazon cobrand, or a card you revolve.',
         },

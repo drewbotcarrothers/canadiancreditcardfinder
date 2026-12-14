@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'westjet-rbc-world-elite-mastercard',
-    seoTitle: 'WestJet RBC World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'WestJet RBC World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'WestJet RBC World Elite Mastercard Review',
     primaryKeyword: 'westjet rbc world elite mastercard review',
     metaDescription:
-        'WestJet RBC World Elite Mastercard review for 2026: annual fee, 2x WestJet and grocery earn, welcome bonus, and whether World Elite is worth it.',
+        'WestJet RBC World Elite Mastercard review for 2027: annual fee, 2x WestJet and grocery earn, welcome bonus, and whether World Elite is worth it.',
     intro:
         'The WestJet RBC World Elite Mastercard is the premium WestJet cobrand: World Elite income rules, a $139 annual fee, and WestJet points on flights, vacations, groceries, and getting around town, plus free first checked bags and an annual companion voucher. It is for people who already fly WestJet, not for travellers who want Avion flexibility or Air Canada metal. This WestJet RBC World Elite Mastercard review unpacks the 2x versus 1.5x earn mix, the three-stage welcome offer, and when the cheaper [WestJet RBC Mastercard](/card/westjet-rbc-mastercard/) or [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) is the saner card.',
     whoItsFor: [

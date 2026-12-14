@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'american-express-aeroplan-reserve-card',
-    seoTitle: 'American Express Aeroplan Reserve Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'American Express Aeroplan Reserve Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'American Express Aeroplan Reserve Card Review',
     primaryKeyword: 'american express aeroplan reserve card review',
     metaDescription:
-        'American Express Aeroplan Reserve Card review for 2026: $599 fee ($799 from Jan 12, 2027), 3x Air Canada, 2x dining and Hyatt, welcome valued at up to $2,200.',
+        'American Express Aeroplan Reserve Card review for 2027: $599 fee ($799 from Jan 12, 2027), 3x Air Canada, 2x dining and Hyatt, welcome valued at up to $2,200.',
     intro:
         'The American Express Aeroplan Reserve Card is Amex’s premium Air Canada cobrand: a $599 annual fee (rising to $799 for annual fees charged on or after January 12, 2027), 3x Aeroplan points on eligible Air Canada and Air Canada Vacations purchases, 2x on eligible dining and food delivery in Canada, and 2x at participating Hyatt hotels and resorts. It is aimed at frequent Air Canada flyers who want cobrand earn and are willing to pay for a Reserve-tier product. This American Express Aeroplan Reserve Card review looks at that fee versus a welcome bonus Amex values at up to $2,200, how the earn rates stack against the cheaper [American Express Aeroplan Card](/card/american-express-aeroplan-card/), and when [TD Aeroplan Visa Infinite Privilege](/card/td-aeroplan-visa-infinite-privilege-credit-card/) is the better premium path.',
     whoItsFor: [

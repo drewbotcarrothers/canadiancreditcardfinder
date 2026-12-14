@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'scotia-momentum-visa-card',
-    seoTitle: 'Scotia Momentum Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Scotia Momentum Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotia Momentum Visa Card Review',
     primaryKeyword: 'scotia momentum visa card review',
     metaDescription:
-        'Scotia Momentum Visa Card review for 2026: 2% everyday cash back up to $25,000, $49 annual fee, vs Infinite and No-Fee, and who should skip it.',
+        'Scotia Momentum Visa Card review for 2027: 2% everyday cash back up to $25,000, $49 annual fee, vs Infinite and No-Fee, and who should skip it.',
     intro:
         'The Scotia Momentum Visa Card is Scotiabank’s mid-rung grocery-and-bills cash-back Visa: 2% on groceries, food delivery and subscriptions, drugstores, gas, EV charging, daily transit, recurring bills, and streaming, up to $25,000 a year in those 2% categories, then 1% after that and on everything else. The annual fee is $49, and each supplementary card is $15. It is not [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/)’s 4% grocery-and-recurring pair, and it is not [Momentum No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/), which is $0 for the primary card and for each additional card. This Scotia Momentum Visa Card review covers that 2% everyday mix and its $25,000 cap, the $49 fee, and a balance-transfer special offer rather than a cash welcome.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The special offer is a 0.99% introductory interest rate on balance transfers for the first 9 months, with a 2% fee per transfer (minimum $5), then 22.99%. It applies to new accounts opened July 2, 2026 to January 3, 2027. It excludes anyone who held a Scotiabank personal credit card in the past 2 years. Missing two consecutive minimum payments cancels the promo rate. This is not a cash welcome. Read the live terms before you product-change from Passport or Gold American Express and expect a bonus. Do not transfer a balance you cannot repay before the nine months end, and do not miss two minimum payments in a row. Offers change. Confirm on Scotiabank’s page.',
     faqs: [
         {
-            question: 'Is the Scotia Momentum Visa Card worth it in 2026?',
+            question: 'Is the Scotia Momentum Visa Card worth it in 2027?',
             answer:
                 'It is worth it when the 2% everyday list matches how you spend, you will stay inside the $25,000 annual cap on those categories, and $49 a year still beats Infinite’s 4% pair and a $0 card. It is not worth it as a Scene+ substitute or as a card you revolve.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'tangerine-money-back-credit-card',
-    seoTitle: 'Tangerine Money-Back Credit Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Tangerine Money-Back Credit Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Tangerine Money-Back Credit Card Review',
     primaryKeyword: 'tangerine money-back credit card review',
     metaDescription:
-        'Tangerine Money-Back Credit Card review for 2026: $0 annual fee, 2% chosen categories, third category via savings, and who should skip it.',
+        'Tangerine Money-Back Credit Card review for 2027: $0 annual fee, 2% chosen categories, third category via savings, and who should skip it.',
     intro:
         'The Tangerine Money-Back Credit Card is the no-fee, pick-your-categories cash-back card a lot of Canadians already know: two 2% buckets you choose, a possible third if you park cash back in a Tangerine savings account, and 0.5% on everything else. It is a digital-bank Mastercard, not a grocery-only World Elite product and not a points program. This Tangerine Money-Back Credit Card review explains how the third category actually unlocks, the current 10% cash-back welcome (up to $100, apply by November 30, 2026), and when [Simplii’s cash-back Visa](/card/simplii-financial-cash-back-visa/) or a fee-charging grocery card will earn more.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current limited-time offer pays 10% cash back (up to $100) on top of regular rewards for new accounts that apply by November 30, 2026, activate within 45 days of approval, and post up to $1,000 in Net Purchases within 60 days of activation. Bonus credits within 1–2 statement cycles after that window if the account stays open and in good standing; limit one offer per eligible client. Tangerine also advertises a 1.95% promotional balance-transfer rate for six statement periods on transfers made in the first 30 days (then 22.95%). Confirm the live terms on tangerine.ca before you count on either promo.',
     faqs: [
         {
-            question: 'Is the Tangerine Money-Back Credit Card worth it in 2026?',
+            question: 'Is the Tangerine Money-Back Credit Card worth it in 2027?',
             answer:
                 'It is worth it when two (or three) 2% categories match how you spend and you want a no-fee Mastercard. It is not worth it as a travel-points card, a 5% grocery substitute, or a card you revolve.',
         },

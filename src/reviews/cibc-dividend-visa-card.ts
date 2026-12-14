@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-dividend-visa-card',
-    seoTitle: 'CIBC Dividend Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Dividend Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Dividend Visa Card Review',
     primaryKeyword: 'cibc dividend visa card review',
     metaDescription:
-        'CIBC Dividend Visa Card review for 2026: $0 fee, 2% grocery cash back, vs Platinum and Infinite, empty welcome, and who should skip it.',
+        'CIBC Dividend Visa Card review for 2027: $0 fee, 2% grocery cash back, vs Platinum and Infinite, empty welcome, and who should skip it.',
     intro:
         'The CIBC Dividend Visa Card is CIBC’s no-fee grocery cash-back Visa: 2% at eligible supermarkets, 1% on gas, EV charging, transit, dining, recurring payments, and CIBC-by-Expedia travel, and 0.5% everywhere else, with extra cards currently at $0. It is the floor of the Dividend ladder, not [Dividend Platinum](/card/cibc-dividend-platinum-visa-card/)’s 3% grocery rate and not [Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/)’s 4%. This CIBC Dividend Visa Card review covers that 2% versus 0.5% split, why no welcome bonus is currently listed, and when Tangerine is the better $0 everyday card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'No welcome bonus is currently listed — no headline, detailed offer, dollar value, or eligibility terms. Treat that as “none on file,” not as a hidden 10% window copied from Platinum or Infinite. If CIBC is running a limited-time cash offer on the no-fee Dividend Visa, it will be on their application page — use that, not this paragraph. Recent Dividend clients should still read live terms before assuming a product-change from a cancelled Platinum pays anything.',
     faqs: [
         {
-            question: 'Is the CIBC Dividend Visa Card worth it in 2026?',
+            question: 'Is the CIBC Dividend Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you want CIBC grocery cash back at $0 and the 2% / 1% / 0.5% stack matches how you spend. It is not worth it as a 3% Platinum substitute, a 4% Infinite substitute, or a card you revolve.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-eclipse-rise-visa-card',
-    seoTitle: 'BMO Eclipse Rise Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO Eclipse Rise Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO Eclipse Rise Visa Card Review',
     primaryKeyword: 'bmo eclipse rise visa card review',
     metaDescription:
-        'BMO Eclipse Rise Visa Card review for 2026: $0 fee, points per $2 on bills grocery dining and takeout, vs Infinite and Privilege, and who should skip it.',
+        'BMO Eclipse Rise Visa Card review for 2027: $0 fee, points per $2 on bills grocery dining and takeout, vs Infinite and Privilege, and who should skip it.',
     intro:
         'The BMO Eclipse Rise Visa Card is BMO’s no-fee Eclipse: BMO Rewards rather than CashBack dollars, 5 points per $2 on recurring bills, groceries, dining, and takeout in the current features, and 1 point per $2 everywhere else. It is the card you open when you want Eclipse points without [Eclipse Visa Infinite](/card/bmo-eclipse-visa-infinite-card/)’s fee or [Eclipse Infinite Privilege](/card/bmo-eclipse-visa-infinite-privilege-card/)’s income bar. This BMO Eclipse Rise Visa Card review covers that per-$2 math — it is not 5x per dollar — the welcome mix of bonus points plus an intro balance-transfer rate, and when a $0 CashBack Mastercard is simpler.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For applications received between December 4, 2023 and October 31, 2027, you earn 20,000 BMO Rewards points when you spend at least $1,500 in net purchases within the first 3 months. BMO says those points are credited within 60 business days of the qualifying spend, and the bonus is cancelled if the account is closed within 90 days. On top of that, you can earn up to 5,000 bonus points every year: 2,500 for paying the statement balance in full and on time for 12 consecutive billing periods, and 2,500 for redeeming at least 12,000 points a year with Pay with Points. There is also a 0.99% promotional rate on balance transfers posted in the first 9 statement periods, with a 2% fee per transfer, then the standard cash-advance rate. BMO’s headline adds the signup points and the annual bonus into “up to 25,000 bonus points.” This card does not price that headline in dollars. The offer is limited to new BMO eclipse rise Visa Card accounts. It is not available to current or former eclipse rise cardholders who reinstate a closed account or open a new account, or to existing BMO credit card cardholders who transfer into this product. Do not force extra spend to chase bonus points if grocery and dining were not already in the budget. Do not use the intro transfer rate as permission to revolve new purchases at the regular rate.',
     faqs: [
         {
-            question: 'Is the BMO Eclipse Rise Visa Card worth it in 2026?',
+            question: 'Is the BMO Eclipse Rise Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you want BMO Rewards at $0 and the bills/grocery/dining/takeout list matches the month. It is not worth it as an Infinite 5x-per-dollar substitute, a cash-back substitute, or a card you revolve.',
         },

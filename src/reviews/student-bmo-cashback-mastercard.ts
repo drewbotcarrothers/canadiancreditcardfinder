@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'student-bmo-cashback-mastercard',
-    seoTitle: 'Student BMO CashBack Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Student BMO CashBack Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Student BMO CashBack Mastercard Review',
     primaryKeyword: 'student bmo cashback mastercard review',
     metaDescription:
-        'Student BMO CashBack Mastercard review for 2026: $0 fee, 3% groceries up to $500 a statement, 5% cash back in the first 3 months, and 21.99% purchases.',
+        'Student BMO CashBack Mastercard review for 2027: $0 fee, 3% groceries up to $500 a statement, 5% cash back in the first 3 months, and 21.99% purchases.',
     intro:
         'The Student BMO CashBack Mastercard is BMO’s campus grocery card: 3% on groceries and 1% on recurring bills, each on up to $500 spent per statement period, and 0.5% on everything else, at a $0 annual fee. The welcome offer is 5% cash back in your first 3 months. Purchases are 21.99%. Cash advances are 23.99%, or 21.99% in Quebec. Eligibility is what separates it from adult [BMO CashBack Mastercard](/card/bmo-cashback-mastercard/) — a student between 18 and 24 at a recognized post-secondary school, with income from employment, a scholarship, a grant, a student loan, or a family allowance. This review is about building a bureau file on supermarket spend you already make, and what usually happens when you age out of that 18–24 window.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The welcome offer is 5% cash back in your first 3 months. Put grocery and phone bills you would pay anyway inside that window. Do not open a second BMO card expecting the same 5% after you already hold this one. The ongoing rates after the welcome are 3% groceries and 1% recurring bills, each on up to $500 per statement period, and 0.5% on other purchases.',
     faqs: [
         {
-            question: 'Is the Student BMO CashBack Mastercard worth it in 2026?',
+            question: 'Is the Student BMO CashBack Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you are in the 18–24 student window, will put groceries and recurring bills on a Mastercard you pay in full, and want a bureau file. The fee is $0, groceries are 3% up to $500 per statement period, and the welcome is 5% cash back in the first 3 months. It is not a 5% World Elite substitute, and it is a poor card to revolve at 21.99%.',
         },

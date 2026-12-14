@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'pc-world-mastercard',
-    seoTitle: 'PC World Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'PC World Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'PC World Mastercard Review',
     primaryKeyword: 'pc world mastercard review',
     metaDescription:
-        'PC World Mastercard review for 2026: $0 annual fee, 2% back in PC Optimum points at PC grocery stores, 3.5% at Shoppers, $50,000 income bar, 50,000-point offer.',
+        'PC World Mastercard review for 2027: $0 annual fee, 2% back in PC Optimum points at PC grocery stores, 3.5% at Shoppers, $50,000 income bar, 50,000-point offer.',
     intro:
         'The PC World Mastercard is the middle rung of PC Financial’s no-fee Optimum ladder: no annual fee, a $50,000 personal or $80,000 household income bar, and PC Optimum points that land in the same wallet you already scan at Loblaw-family stores. It earns 2% back in points at PC grocery stores and Joe Fresh, 3.5% at Shoppers Drug Mart and Pharmaprix, at least 30 points per litre at Esso and Mobil, and 1% everywhere else. This PC World Mastercard review explains when that grocery step over the entry [PC Mastercard](/card/pc-mastercard/) matters, when [PC World Elite](/card/pc-world-elite-mastercard/) is the free upgrade you actually want, and when [BMO CashBack](/card/bmo-cashback-mastercard/) is the simpler grocery product.',
     whoItsFor: [
@@ -47,7 +47,7 @@ const review: CardEditorialReview = {
     },
     faqs: [
         {
-            question: 'Is the PC World Mastercard worth it in 2026?',
+            question: 'Is the PC World Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you shop PC Optimum stores, meet the $50,000 personal or $80,000 household income bar but not World Elite’s, and want a $0 card that pays 2% in points on groceries there. It is a weaker choice if you qualify for World Elite or your grocer is outside the Loblaw family.',
         },

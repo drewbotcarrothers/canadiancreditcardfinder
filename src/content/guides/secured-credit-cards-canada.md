@@ -1,5 +1,5 @@
 ---
-title: "Secured Credit Cards in Canada (2026): How They Work and Which to Consider"
+title: "Secured Credit Cards in Canada (2027): How They Work and Which to Consider"
 description: "How secured credit cards and credit-building products work in Canada, with fees, deposits and rates from the issuers for the Home Trust Secured Visa, Capital One Guaranteed Mastercard, Neo secured cards and KOHO Credit Building."
 excerpt: "A secured card lets you build Canadian credit with a deposit instead of a credit history. Here's how they work, what Home Trust, Capital One, Neo and KOHO charge, and how to move up to a regular card."
 primaryKeyword: "secured credit card canada"

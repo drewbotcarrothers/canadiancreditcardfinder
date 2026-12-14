@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'desjardins-odyssey-world-elite-mastercard',
     seoTitle:
-        'Desjardins Odyssey World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Desjardins Odyssey World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Odyssey World Elite Mastercard Review',
     primaryKeyword: 'desjardins odyssey world elite mastercard review',
     metaDescription:
-        'Desjardins Odyssey World Elite Mastercard review for 2026: $130 fee, 3% BONUSDOLLARS on groceries and dining, caps, lounge passes, 60-day travel insurance, and who should skip it.',
+        'Desjardins Odyssey World Elite Mastercard review for 2027: $130 fee, 3% BONUSDOLLARS on groceries and dining, caps, lounge passes, 60-day travel insurance, and who should skip it.',
     intro:
         'The Desjardins Odyssey World Elite Mastercard is the middle Odyssey travel rung: a $130 annual fee, 3% in BONUSDOLLARS on groceries (first $10,000 a year) and restaurants (first $6,000 a year), 2% on travel, entertainment and alternative transportation, and 1% on everything else. It adds up to 8 free passes a year to the Desjardins Odyssey Lounges at Montréal-Trudeau, Mastercard Travel Pass by DragonPass, and comprehensive travel insurance, and as a Mastercard it works at Costco Canada. It sits above [Odyssey Gold](/card/desjardins-odyssey-gold-visa/) and below [Odyssey Visa Infinite Privilege](/card/desjardins-odyssey-visa-infinite-privilege/). This Desjardins Odyssey World Elite Mastercard review covers the caps, the income test, the $40 additional-card fee and when the cash-back World Elite is the better pick.',
     whoItsFor: [
@@ -46,7 +46,7 @@ const review: CardEditorialReview = {
         'Desjardins does not currently advertise a welcome bonus on the Odyssey World Elite Mastercard product page. Judge the card on ongoing earn, the travel insurance and lounge passes against the $130 fee. If Desjardins adds an offer on the application page, read its terms there.',
     faqs: [
         {
-            question: 'Is the Desjardins Odyssey World Elite Mastercard worth it in 2026?',
+            question: 'Is the Desjardins Odyssey World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it if you meet the income or assets test, spend several hundred dollars a month on groceries and restaurants, travel a few times a year and pay in full. It is not worth it if you would rather have cash back (Cash Back World Elite pays 4% on groceries) or if most of your travel spend is in foreign currencies (2.50% FX fee).',
         },

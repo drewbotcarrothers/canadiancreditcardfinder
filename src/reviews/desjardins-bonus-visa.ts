@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'desjardins-bonus-visa',
-    seoTitle: 'Desjardins Bonus Visa Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Desjardins Bonus Visa Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Bonus Visa Review',
     primaryKeyword: 'desjardins bonus visa review',
     metaDescription:
-        'Desjardins Bonus Visa review for 2026: $0 fee, 2% BONUSDOLLARS on dining, bills, entertainment and transit, 0.5% elsewhere, 3-day travel cover, and who should skip it.',
+        'Desjardins Bonus Visa review for 2027: $0 fee, 2% BONUSDOLLARS on dining, bills, entertainment and transit, 0.5% elsewhere, 3-day travel cover, and who should skip it.',
     intro:
         'The Desjardins Bonus Visa is the caisse’s no-fee BONUSDOLLARS Visa: 2% in BONUSDOLLARS on restaurants, pre-authorized payments, entertainment and alternative transportation, 0.5% on everything else, and $0 for the primary and additional cards. It earns the same category mix as [Desjardins Cash Back Visa](/card/desjardins-cash-back-visa/) — the difference is the currency, not the rates. This Desjardins Bonus Visa review covers the $3,600 yearly caps on dining and bills, what the free 3-day travel insurance does and does not cover, and when cash back or [Desjardins Flexi Visa](/card/desjardins-flexi-visa/) is the clearer Desjardins plastic.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'Desjardins does not currently advertise a welcome bonus on the Bonus Visa product page. Judge the card on the ongoing 2% categories and the no-fee insurance package. If Desjardins adds an offer on the application page, read its terms there.',
     faqs: [
         {
-            question: 'Is the Desjardins Bonus Visa worth it in 2026?',
+            question: 'Is the Desjardins Bonus Visa worth it in 2027?',
             answer:
                 'It is worth it if you already like BONUSDOLLARS, spend in its 2% categories (restaurants, pre-authorized bills, entertainment, transit), and pay in full. It is a weak fit for grocery-heavy budgets, which earn 0.5%, and for anyone who revolves a balance.',
         },

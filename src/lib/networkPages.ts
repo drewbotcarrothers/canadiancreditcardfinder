@@ -17,10 +17,10 @@ export const NETWORK_PAGES: Record<'mastercard' | 'visa', NetworkPageDefinition>
     mastercard: {
         slug: 'mastercard',
         network: 'Mastercard',
-        title: 'Best Mastercard Credit Cards in Canada (2026), Compared',
-        h1: 'Best Mastercard Credit Cards in Canada (2026)',
+        title: 'Best Mastercard Credit Cards in Canada (2027), Compared',
+        h1: 'Best Mastercard Credit Cards in Canada (2027)',
         description:
-            'The best Mastercard credit cards in Canada for 2026, picked by category: no annual fee, cash back, travel, premium, low interest, student and U.S. dollar cards, with fees and welcome offers.',
+            'The best Mastercard credit cards in Canada for 2027, picked by category: no annual fee, cash back, travel, premium, low interest, student and U.S. dollar cards, with fees and welcome offers.',
         intro:
             'Mastercard is the network to carry if you shop at Costco, and it is the network behind many store and loyalty cards in Canada, including the PC Financial, Canadian Tire Triangle, Walmart and CIBC Costco cards. The picks below are every Mastercard on this site, sorted into categories and ranked by a simple, stated rule, so you can see the strongest current option for how you spend. Open a review before you apply: the review covers earn rates, caps and insurance in detail.',
         analysis: [
@@ -69,10 +69,10 @@ export const NETWORK_PAGES: Record<'mastercard' | 'visa', NetworkPageDefinition>
     visa: {
         slug: 'visa',
         network: 'Visa',
-        title: 'Best Visa Credit Cards in Canada (2026), Compared',
-        h1: 'Best Visa Credit Cards in Canada (2026)',
+        title: 'Best Visa Credit Cards in Canada (2027), Compared',
+        h1: 'Best Visa Credit Cards in Canada (2027)',
         description:
-            'The best Visa credit cards in Canada for 2026, picked by category: no annual fee, cash back, travel, premium, low interest, student and U.S. dollar cards, with fees and welcome offers.',
+            'The best Visa credit cards in Canada for 2027, picked by category: no annual fee, cash back, travel, premium, low interest, student and U.S. dollar cards, with fees and welcome offers.',
         intro:
             'Visa is the network behind most of the big banks\' flagship travel cards in Canada, including the TD and CIBC Aeroplan cards, RBC Avion and Scotiabank Passport. The picks below are every Visa card on this site, sorted into categories and ranked by a simple, stated rule, so you can see the strongest current option for how you spend. Open a review before you apply: the review covers earn rates, caps and insurance in detail.',
         analysis: [

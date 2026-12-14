@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'td-u-s-dollar-visa-card',
-    seoTitle: 'TD U.S. Dollar Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'TD U.S. Dollar Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD U.S. Dollar Visa Card Review',
     primaryKeyword: 'td u.s. dollar visa card review',
     metaDescription:
-        'TD U.S. Dollar Visa Card review for 2026: $39 USD fee, USD billing, no conversion on USD spend vs BMO and RBC USD cards, and who should skip it.',
+        'TD U.S. Dollar Visa Card review for 2027: $39 USD fee, USD billing, no conversion on USD spend vs BMO and RBC USD cards, and who should skip it.',
     intro:
         'The TD U.S. Dollar Visa Card is TD’s plain USD Visa: a $39-class USD annual fee, extra cards at $0, no rewards program, and a features line that currently says you eliminate credit-card foreign-currency conversion rates and fees when you purchase or pay bills in U.S. dollars. No welcome bonus is listed. This TD U.S. Dollar Visa Card review is the no-frills comparison to [BMO U.S. Dollar Mastercard](/card/bmo-u-s-dollar-mastercard/) and [RBC U.S. Dollar Visa Gold](/card/rbc-u-s-dollar-visa-gold/) — TD is cheaper than RBC’s Avion Gold and a Visa rather than BMO’s Mastercard — and tells you when [TD Cash Back Visa](/card/td-cash-back-visa-card/) is the CAD card you actually needed.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'No welcome bonus is currently listed — no headline, detail, value, or eligibility terms. Treat that as “none on file.” If TD is running a first-year fee waiver on the live application, use that page. Do not copy a TD Rewards points offer onto this USD card.',
     faqs: [
         {
-            question: 'Is the TD U.S. Dollar Visa Card worth it in 2026?',
+            question: 'Is the TD U.S. Dollar Visa Card worth it in 2027?',
             answer:
                 'It is worth it when you bank at TD in USD, have regular U.S. dollar spend, and will pay the $39-class USD fee from that account. It is not worth it as a rewards Visa or as a Costco card.',
         },

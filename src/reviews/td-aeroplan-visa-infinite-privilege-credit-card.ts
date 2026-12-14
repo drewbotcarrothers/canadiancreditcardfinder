@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'td-aeroplan-visa-infinite-privilege-credit-card',
     seoTitle:
-        'TD Aeroplan Visa Infinite Privilege Credit Card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'TD Aeroplan Visa Infinite Privilege Credit Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'TD Aeroplan Visa Infinite Privilege Credit Card Review',
     primaryKeyword: 'td aeroplan visa infinite privilege credit card review',
     metaDescription:
-        'TD Aeroplan Visa Infinite Privilege review for 2026: premium fee, 2x Air Canada earn, welcome bonus, income requirements, and vs Amex Aeroplan Reserve.',
+        'TD Aeroplan Visa Infinite Privilege review for 2027: premium fee, 2x Air Canada earn, welcome bonus, income requirements, and vs Amex Aeroplan Reserve.',
     intro:
         'The TD Aeroplan Visa Infinite Privilege Credit Card is TD’s top personal Aeroplan cobrand: higher earn rates than the regular Infinite card, a premium-tier annual fee, and Visa Infinite Privilege acceptance. It is meant for high-income Air Canada travellers who already spend enough on groceries, dining, gas, and tickets to notice 1.5x and 2x. This review covers the $599 fee and the partial All-Inclusive rebate, explains the three-part welcome bonus, and compares Privilege with [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) and [American Express Aeroplan Reserve](/card/american-express-aeroplan-reserve-card/).',
     whoItsFor: [

@@ -8,6 +8,7 @@ publishedAt: 2026-10-09T12:00:00-04:00
 updatedAt: 2026-10-10T12:00:00-04:00
 sortOrder: 14
 hubLinks:
+  - { href: "/no-foreign-transaction-fee-credit-cards/", label: "No FX fee credit cards" }
   - { href: "/best/travel/", label: "Best travel cards" }
   - { href: "/best/us-dollar/", label: "Best US dollar cards" }
 relatedCardSlugs:
@@ -17,7 +18,7 @@ relatedCardSlugs:
   - brim-mastercard
 ---
 
-**A foreign transaction fee is a charge your card issuer adds when you pay in a currency other than Canadian dollars. On most Canadian credit cards it is about 2.5% of the converted amount, and it applies whether you are standing in a shop in Lisbon or buying from a U.S. website at your kitchen table.** A small number of cards waive it. Everyone else can at least avoid the traps that make it worse.
+**A foreign transaction fee is a charge your card issuer adds when you pay in a currency other than Canadian dollars. On most Canadian credit cards it is about 2.5% of the converted amount, and it applies whether you are standing in a shop in Lisbon or buying from a U.S. website at your kitchen table.** A small number of cards waive it — see our full [no foreign transaction fee credit cards list](/no-foreign-transaction-fee-credit-cards/). Everyone else can at least avoid the traps that make it worse.
 
 This guide explains how the fee is calculated, where it shows up unexpectedly, what dynamic currency conversion is and why you should usually say no, and the practical ways to keep more of your money when you spend in another currency.
 

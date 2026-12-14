@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-cashback-mastercard',
-    seoTitle: 'BMO CashBack Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO CashBack Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO CashBack Mastercard Review',
     primaryKeyword: 'bmo cashback mastercard review',
     metaDescription:
-        'BMO CashBack Mastercard review for 2026: $0 annual fee, 3% grocery cash back, up to $125 welcome, vs World Elite, and who should skip it.',
+        'BMO CashBack Mastercard review for 2027: $0 annual fee, 3% grocery cash back, up to $125 welcome, vs World Elite, and who should skip it.',
     intro:
         'The BMO CashBack Mastercard is BMO’s no-fee grocery cash-back card: 3% at eligible supermarkets and 1% on recurring bills, each on up to $500 spent per statement period, and 0.5% on everything else, including grocery and recurring spend above those caps. Extra cardholders are currently listed as free. It is the honest product when you cannot (or should not) pay for [CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/)’s 5% grocery rate. This BMO CashBack Mastercard review walks through that 3%/1%/0.5% stack, the first-three-months offer capped at $125, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or the [student CashBack](/card/student-bmo-cashback-mastercard/) version is the better $0 Mastercard.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For applications received between September 2, 2022 and October 31, 2027, the offer is up to 5% cash back in the first 3 billing cycles on up to $2,500 in qualified spend, for a maximum of $125: 5% on up to $500 in groceries (3% plus a 2% bonus, up to $25), 5% on up to $500 in recurring bill payments (1% plus a 4% bonus, up to $25), and 5% on up to $1,500 in all other purchases (0.5% plus a 4.5% bonus, up to $75). There is also a 0.99% promotional interest rate on balance transfers posted in the first 9 statement periods, with a 2% fee per transfer, then the standard cash-advance rate. The 5% offer is limited to new BMO CashBack Mastercard accounts. It is not awarded to current or former cardholders who reinstate a closed account, product-transfer, or open a new account. Limit of one bonus offer per account. Cash back earned may be cancelled if the card is cancelled within 90 days of account opening. Do not stretch grocery spend for three months if that is not your life, and do not treat the transfer rate as a reason to revolve new purchases.',
     faqs: [
         {
-            question: 'Is the BMO CashBack Mastercard worth it in 2026?',
+            question: 'Is the BMO CashBack Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you want no-fee grocery cash back and cannot use World Elite’s 5% product. It is not worth it as a 2% catch-all, a travel-points card, or a card you revolve.',
         },

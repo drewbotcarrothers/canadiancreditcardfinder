@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'scotiabank-scene-plus-visa-card-for-students',
     seoTitle:
-        'Scotiabank Scene+ Visa Card (for students) Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Scotiabank Scene+ Visa Card (for students) Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Scotiabank Scene+ Visa Card (for students) Review',
     primaryKeyword: 'scotiabank scene+ visa card (for students) review',
     metaDescription:
-        'Scotiabank Scene+ Visa Card for students review for 2026: $0 fee, 2x Sobeys Home Hardware Cineplex vs adult Scene+ Visa, and after graduation.',
+        'Scotiabank Scene+ Visa Card for students review for 2027: $0 fee, 2x Sobeys Home Hardware Cineplex vs adult Scene+ Visa, and after graduation.',
     intro:
         'The Scotiabank Scene+ Visa Card (for students) is the campus Scene+ Visa: $0 annual fee, extra cards at $0, 1x on every purchase, and 2x at eligible Sobeys-family grocers — plus 2x at eligible Home Hardware banners and 2x at Cineplex in the detailed features, which is a thicker bonus list than adult [Scene+ Visa](/card/scotiabank-scene-plus-visa-card/)’s grocery-led table in that review. Eligibility currently requires enrolment in a certificate, diploma, or degree program at a Canadian post-secondary institution, plus citizenship or permanent residence. This review is about movies, hardware runs, and Empire grocers on a Visa that campus tills will actually take, not about Gold Amex’s 6x.',
     whoItsFor: [
@@ -42,7 +42,7 @@ const review: CardEditorialReview = {
         'The current offer, for new accounts opened November 2, 2026 to April 30, 2027, is up to 10,000 bonus Scene+ points (about $100): 2,500 for $500 in purchases in the first three months and 7,500 more at $1,500 in the same window, plus a 0.99% introductory rate on balance transfers for 9 months (2% fee per transfer, then 22.99%). Scotiabank’s offers exclude current and former primary or secondary cardholders of a Scotiabank personal credit card in the past two years, people who switch from an existing Scotiabank personal card, and Scotiabank employees. Do not open this as a product-change from student Momentum and expect a bonus.',
     faqs: [
         {
-            question: 'Is the Scotiabank Scene+ Visa Card for students worth it in 2026?',
+            question: 'Is the Scotiabank Scene+ Visa Card for students worth it in 2027?',
             answer:
                 'It is worth it as a $0 Scene+ Visa if you already shop eligible Empire grocers, use Cineplex or Home Hardware, and will redeem the points. It is not worth it if your grocer is outside that family, you wanted cash back,.',
         },

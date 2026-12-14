@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'mbna-true-line-gold-mastercard',
-    seoTitle: 'MBNA True Line Gold Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'MBNA True Line Gold Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'MBNA True Line Gold Mastercard Review',
     primaryKeyword: 'mbna true line gold mastercard review',
     metaDescription:
-        'MBNA True Line Gold Mastercard review for 2026: 10.99% purchase rate, $39 fee vs $0 True Line 12.99%, no rewards, and who should skip it.',
+        'MBNA True Line Gold Mastercard review for 2027: 10.99% purchase rate, $39 fee vs $0 True Line 12.99%, no rewards, and who should skip it.',
     intro:
         'The MBNA True Line Gold Mastercard is MBNA’s lowest purchase-rate card: a 10.99%-class standard purchase rate, a $39-class annual fee, no rewards, and no welcome bonus. Features currently say that 10.99% line out loud. It is not the $0 [True Line Mastercard](/card/mbna-true-line-mastercard/)’s 12.99%-class rate plus 0% transfer window, and it is not Smart Cash. This MBNA True Line Gold Mastercard review is the ongoing-rate-versus-fee math: Gold exists for people who will still revolve after a teaser dies, not for people who wanted a 12-month 0% on-ramp at $0.',
     whoItsFor: [
@@ -45,7 +45,7 @@ const review: CardEditorialReview = {
         'MBNA does not advertise a welcome offer on True Line Gold. Balance transfers start at the regular 13.99% rate, with a 1% fee (minimum $3.50) on each transfer requested with the application. Do not copy the $0 True Line 12-month transfer teaser onto this Gold card.',
     faqs: [
         {
-            question: 'Is the MBNA True Line Gold Mastercard worth it in 2026?',
+            question: 'Is the MBNA True Line Gold Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you will carry a balance past year one and 10.99% after $39 beats $0 True Line’s 12.99% or a rewards card’s 20%-class rate. It is not worth it as a cash-back card or as a card you pay in full.',
         },

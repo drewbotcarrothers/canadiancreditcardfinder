@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'brim-world-elite-mastercard',
-    seoTitle: 'Brim World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Brim World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Brim World Elite Mastercard Review',
     primaryKeyword: 'brim world elite mastercard review',
     metaDescription:
-        'Brim World Elite Mastercard review for 2026: $89 annual fee, 1 Brim point per $1, a 1.5% foreign transaction fee, paid lounge visits, and who should skip it.',
+        'Brim World Elite Mastercard review for 2027: $89 annual fee, 1 Brim point per $1, a 1.5% foreign transaction fee, paid lounge visits, and who should skip it.',
     intro:
         'The Brim World Elite Mastercard is Brim Financial’s $89 card: 1 Brim point per $1 spent, a 1.5% foreign transaction fee, and Mastercard Travel Pass lounge access at US$32 per person per visit. Coverage includes trip cancellation and interruption, out-of-province medical up to $5 million, mobile device coverage up to $1,500, and rental car collision damage waiver. The $0 [Brim Mastercard](/card/brim-mastercard/) earns 1 Brim point per $2, includes free global Wi-Fi, and charges the same 1.5% foreign transaction fee. This Brim World Elite Mastercard review is about whether the extra point and the insurance are worth $89, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) fits the spend better.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'Brim does not list a welcome bonus on the Brim World Elite Mastercard. The decision is the $89 fee, 1 Brim point per $1, the 1.5% foreign transaction fee, and the insurance.',
     faqs: [
         {
-            question: 'Is the Brim World Elite Mastercard worth it in 2026?',
+            question: 'Is the Brim World Elite Mastercard worth it in 2027?',
             answer:
                 'It can be worth $89 when you will use the insurance and you value 1 Brim point per $1 over the no-fee card’s 1 point per $2. It does not pay for itself by waiving foreign transaction fees. Brim charges 1.5% on foreign transactions.',
         },

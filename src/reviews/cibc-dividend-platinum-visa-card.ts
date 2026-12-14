@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'cibc-dividend-platinum-visa-card',
-    seoTitle: 'CIBC Dividend Platinum Visa Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'CIBC Dividend Platinum Visa Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Dividend Platinum Visa Card Review',
     primaryKeyword: 'cibc dividend platinum visa card review',
     metaDescription:
-        'CIBC Dividend Platinum Visa Card review for 2026: 3% grocery and gas cash back, $99-class fee, vs Infinite and no-fee Dividend, and who should skip it.',
+        'CIBC Dividend Platinum Visa Card review for 2027: 3% grocery and gas cash back, $99-class fee, vs Infinite and no-fee Dividend, and who should skip it.',
     intro:
         'The CIBC Dividend Platinum Visa Card is CIBC’s mid-fee grocery cash-back Visa: 3% at eligible supermarkets, gas, and EV charging, 2% on transit, dining, recurring payments, and CIBC-by-Expedia travel, and 1% everywhere else, at a Platinum price with a first-year rebate. It is the rung you open when [Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/) income is out of reach and the $0 [Dividend Visa](/card/cibc-dividend-visa-card/)’s 2% grocery rate is not enough. This CIBC Dividend Platinum Visa Card review covers that 3% versus 4% gap, the 12-month Dividend exclusion, and when a no-fee card is still the honest product.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer has three parts: a 10% cash-back welcome on net purchases up to a listed cap over the first four statements, a smaller cash bonus for setting up one pre-authorized payment in that same window, and a first-year annual-fee rebate. You need the spend, the PAP, and the rebate to match the “up to” value. Eligibility currently says CIBC may approve you and still withhold the offer if you opened, transferred, or cancelled another Dividend card in the last 12 months, and that transfers and product-changes from other CIBC cards are excluded. That includes moving from the $0 Dividend Visa. Hit the 10% cap with grocery and gas you would buy anyway; do not add a fake pre-authorized payment you will forget to cancel.',
     faqs: [
         {
-            question: 'Is the CIBC Dividend Platinum Visa Card worth it in 2026?',
+            question: 'Is the CIBC Dividend Platinum Visa Card worth it in 2027?',
             answer:
                 'It is worth it when grocery and gas spend is high enough that 3% minus the ongoing fee still beats the $0 Dividend Visa, and when Infinite income is not available. It is not worth it as a 4% Infinite substitute or as a card for someone who picks up groceries once a week on a small bill.',
         },

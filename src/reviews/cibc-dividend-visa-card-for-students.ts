@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'cibc-dividend-visa-card-for-students',
     seoTitle:
-        'CIBC Dividend Visa Card for Students Review (2026) — Fees, Rewards & Is It Worth It?',
+        'CIBC Dividend Visa Card for Students Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'CIBC Dividend Visa Card for Students Review',
     primaryKeyword: 'cibc dividend visa card for students review',
     metaDescription:
-        'CIBC Dividend Visa Card for Students review for 2026: $0 fee, 2% groceries, $125-class welcome vs adult Dividend, limits, and after graduation.',
+        'CIBC Dividend Visa Card for Students review for 2027: $0 fee, 2% groceries, $125-class welcome vs adult Dividend, limits, and after graduation.',
     intro:
         'The CIBC Dividend Visa Card for Students is CIBC’s campus grocery cash-back Visa: the same 2% / 1% / 0.5% stack as adult [Dividend Visa](/card/cibc-dividend-visa-card/), a $0 annual fee, extra cards currently at $0 for up to three, and a welcome the adult $0 card currently does not print — up to $125 cash back via a first-purchase $25 plus 10% on the first $1,000-class (or first four statements). Eligibility currently prints no minimum income, Canadian-student limits up to $5,000, and international-student limits up to $2,000. This review is about cash you can see on a student statement, not Aventura catalogues, and why Platinum’s 3% grocery rate is a post-school fee conversation.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'The current detailed offer pays $25 cash back after the first purchase within the first four monthly statement periods, plus 10% cash back on net purchases posted in those four periods or $1,000 in total net purchases (equal to $100), whichever comes first — the $125 wrap. Eligibility currently says CIBC may approve you and still withhold the offer if you opened, transferred, or cancelled another Dividend card in the last 12 months. Hit the $1,000 with grocery and a phone bill, not with a manufactured Amazon haul. Do not product-change from Platinum expecting this student wrap.',
     faqs: [
         {
-            question: 'Is the CIBC Dividend Visa Card for Students worth it in 2026?',
+            question: 'Is the CIBC Dividend Visa Card for Students worth it in 2027?',
             answer:
                 'It is worth it when groceries, transit, and dining are the campus month, you want cash, and you pay in full. It is not worth it as an Aeroplan cobrand, a Costco card, or a 3% Platinum substitute.',
         },

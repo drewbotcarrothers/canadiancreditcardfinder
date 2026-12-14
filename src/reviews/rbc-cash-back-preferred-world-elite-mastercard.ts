@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'rbc-cash-back-preferred-world-elite-mastercard',
     seoTitle:
-        'RBC Cash Back Preferred World Elite Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+        'RBC Cash Back Preferred World Elite Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC Cash Back Preferred World Elite Mastercard Review',
     primaryKeyword: 'rbc cash back preferred world elite mastercard review',
     metaDescription:
-        'RBC Cash Back Preferred World Elite Mastercard review for 2026: $120 fee, 3% cash back on groceries, dining, gas, transit and streaming, vs no-fee RBC Cash Back, welcome offer, and who should skip it.',
+        'RBC Cash Back Preferred World Elite Mastercard review for 2027: $120 fee, 3% cash back on groceries, dining, gas, transit and streaming, vs no-fee RBC Cash Back, welcome offer, and who should skip it.',
     intro:
         'The RBC Cash Back Preferred World Elite Mastercard is RBC’s paid cash-back card: 3% on groceries, dining, food delivery, gas, EV charging, rideshare, transit, streaming and digital gaming, and 1% on everything else, with no cap on the cash back you earn. It costs $120 a year, extra cards are $50 each, and it needs $80,000 personal or $150,000 household income. It is not the $0 [RBC Cash Back Mastercard](/card/rbc-cash-back-mastercard/). This RBC Cash Back Preferred World Elite Mastercard review covers the 15% first-three-months welcome offer, when the no-fee sibling is enough, and what the World Elite insurance includes.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'New applications received from October 1, 2026 to February 2, 2027 earn an extra 15% cash back on net purchases (including pre-authorized bill payments) in the first three months, on up to $2,000 of purchases, for up to $300 on top of the regular rates. After $2,000 or three months, the standard rates apply. Additional cardholders, and existing cardholders on any RBC Royal Bank personal credit card who switch to this card during the offer period, are not eligible. That catches people who already hold the $0 Cash Back Mastercard and thought a product-change would pay. The bonus is credited 4–6 weeks after each statement date in the period.',
     faqs: [
         {
-            question: 'Is the RBC Cash Back Preferred World Elite Mastercard worth it in 2026?',
+            question: 'Is the RBC Cash Back Preferred World Elite Mastercard worth it in 2027?',
             answer:
                 'It is worth it when 3% on groceries, dining, gas, transit and streaming clears the $120 fee and you meet the $80,000 personal or $150,000 household income bar. It is not worth it on light spending, as a travel-points product, or as a card you revolve.',
         },

@@ -1,6 +1,6 @@
 ---
 title: "RBC vs TD vs Scotiabank Credit Cards: Which Bank Ecosystem Fits You?"
-metaTitle: "RBC vs TD vs Scotiabank Credit Cards (2026)"
+metaTitle: "RBC vs TD vs Scotiabank Credit Cards (2027)"
 description: "RBC vs TD vs Scotiabank credit cards: Avion vs Aeroplan vs Scene+, TD vs RBC cash back cards side by side, USD cards, and when to stay with one bank."
 excerpt: "Pick the bank whose currency you will redeem — Avion at RBC, Aeroplan at TD, Scene+ or Momentum at Scotia — then add a $0 backup network if the till needs it."
 primaryKeyword: "rbc vs td vs scotiabank credit cards"

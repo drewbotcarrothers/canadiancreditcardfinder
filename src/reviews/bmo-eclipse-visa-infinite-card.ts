@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'bmo-eclipse-visa-infinite-card',
-    seoTitle: 'BMO Eclipse Visa Infinite Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'BMO Eclipse Visa Infinite Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO Eclipse Visa Infinite Card Review',
     primaryKeyword: 'bmo eclipse visa infinite card review',
     metaDescription:
-        'BMO Eclipse Visa Infinite Card review for 2026: 5x groceries, dining, gas and transit, 1x base rate, $50 lifestyle credit, first-year fee waiver.',
+        'BMO Eclipse Visa Infinite Card review for 2027: 5x groceries, dining, gas and transit, 1x base rate, $50 lifestyle credit, first-year fee waiver.',
     intro:
         'The BMO Eclipse Visa Infinite Card is BMO’s mid-fee points Infinite: BMO Rewards rather than CashBack dollars, 5 points per dollar on groceries, dining (including takeout), gas, and transit in the current features, 1 point per dollar on everything else, a $50 annual lifestyle credit, and 10% more points if you add an authorized user. It is the card you get when you want a bank currency you can park for travel or merchandise, not the 5% grocery statement credit next door. This BMO Eclipse Visa Infinite Card review covers the first-year fee waiver and streaming credits in the welcome wrap, when [BMO CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/) is simpler, and when [Eclipse Infinite Privilege](/card/bmo-eclipse-visa-infinite-privilege-card/) is a different product entirely.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'For applications received between December 15, 2025 and October 31, 2027, BMO advertises up to $1,150 in value; we count only the points. The points piece is up to 70,000 BMO Rewards bonus points, worth up to $467 when redeemed for travel at 150 points = $1: 30,000 points when you spend $4,000 in net purchases within the first 110 days, another 20,000 when you spend $7,000 within the first 180 days, and another 20,000 when you spend $12,000 within the first 12 months. The rest of the wrap is up to $20 a month in streaming statement credits for the first 12 months (up to $240) on Disney+, Netflix, Crave, TSN, SiriusXM, Fubo, Apple TV, DAZN, or Spotify, billed as a recurring payment, in months you spend at least $500; a first-year annual fee waiver of $120 that does not apply to additional cards; and a $50 Anniversary Lifestyle Credit. BMO also counts potential first-year earn (up to $280) inside the $1,150. The offer is not available to current or former eclipse Visa Infinite cardholders who reinstate a closed account or open the same card during the offer period, or to existing BMO cardholders who transfer into this product. Bonus points may be cancelled if the card is cancelled within 365 days of opening. Do not force extra spend to chase bonus points if grocery, dining, and gas were not already in the budget.',
     faqs: [
         {
-            question: 'Is the BMO Eclipse Visa Infinite Card worth it in 2026?',
+            question: 'Is the BMO Eclipse Visa Infinite Card worth it in 2027?',
             answer:
                 'It is worth it when you want BMO Rewards on groceries, dining, gas, and transit, will use the lifestyle credit, and like the first-year waiver wrap. It is not worth it if you wanted 5% cash back (that is CashBack World Elite) or Privilege’s drugstore and travel 5x on an Infinite budget.',
         },

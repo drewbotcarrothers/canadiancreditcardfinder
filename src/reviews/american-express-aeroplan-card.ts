@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'american-express-aeroplan-card',
-    seoTitle: 'American Express Aeroplan Card Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'American Express Aeroplan Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'American Express Aeroplan Card Review',
     primaryKeyword: 'american express aeroplan card review',
     metaDescription:
-        'American Express Aeroplan Card review for 2026: $120-class annual fee, Aeroplan earn rates, welcome bonus, and how it compares with Reserve and TD Aeroplan.',
+        'American Express Aeroplan Card review for 2027: $120-class annual fee, Aeroplan earn rates, welcome bonus, and how it compares with Reserve and TD Aeroplan.',
     intro:
         'The American Express Aeroplan Card is the accessible Air Canada cobrand from Amex: a moderate annual fee, 2x Aeroplan points on eligible Air Canada purchases, and 1.5x on eligible dining and food delivery in Canada. It is aimed at people who already fly Air Canada and want points to land directly in Aeroplan rather than in Membership Rewards. This American Express Aeroplan Card review covers who should stop at this tier, who should stretch to [Aeroplan Reserve](/card/american-express-aeroplan-reserve-card/), and when a Visa Infinite cobrand such as the [TD Aeroplan Visa Infinite Card](/card/td-aeroplan-visa-infinite-card/) is easier to use at the grocery till.',
     whoItsFor: [

@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'bmo-eclipse-visa-infinite-privilege-card',
     seoTitle:
-        'BMO Eclipse Visa Infinite Privilege Card Review (2026) — Fees, Rewards & Is It Worth It?',
+        'BMO Eclipse Visa Infinite Privilege Card Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'BMO Eclipse Visa Infinite Privilege Card Review',
     primaryKeyword: 'bmo eclipse visa infinite privilege card review',
     metaDescription:
-        'BMO Eclipse Visa Infinite Privilege Card review for 2026: 5x groceries dining and travel, $599-class fee, 0% balance-transfer offer, and who should skip it.',
+        'BMO Eclipse Visa Infinite Privilege Card review for 2027: 5x groceries dining and travel, $599-class fee, 0% balance-transfer offer, and who should skip it.',
     intro:
         'The BMO Eclipse Visa Infinite Privilege Card is BMO’s top personal Eclipse: 5 BMO Rewards points per dollar on groceries, dining in and out, drugstores, gas, and travel in the current features, 1x on everything else, and a premium-tier annual fee with a high income bar. It is the card you get when [Eclipse Visa Infinite](/card/bmo-eclipse-visa-infinite-card/)’s groceries, dining, gas, and transit mix is still too narrow — you also want drugstore and travel at 5x — and you will actually use lounge visits and a NEXUS-style statement credit. This BMO Eclipse Visa Infinite Privilege Card review covers the ongoing perks (a new up-to-200,000-point welcome, up to $1,333 in travel, runs for applications from November 2, 2026 to October 31, 2027), when [BMO CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/) is simpler, and why Privilege is not just Infinite with a louder metal.',
     whoItsFor: [
@@ -44,7 +44,7 @@ const review: CardEditorialReview = {
         'For applications received between November 2, 2026 and October 31, 2027, BMO’s terms list up to 200,000 BMO Rewards bonus points, worth up to $1,333 when redeemed for travel at 150 points = $1: 80,000 points after $10,000 in net purchases within the first 110 days, another 40,000 after $20,000 within 180 days, and another 80,000 after $40,000 within 12 months. BMO’s up-to-$2,700 headline also counts lounge visits, a NEXUS credit, a $200 travel credit, Instacart+, and a potential additional-cardholder bonus. There is also a balance-transfer offer for new customers approved on applications from December 15, 2025 (no end date stated): 0% on balance transfers posted in the first 12 statement periods, with a 2% fee on each transfer. After that, any remaining transferred balance moves to the cash advance rate (currently 23.99%). Balances from other BMO cards can’t be transferred, and transfers don’t earn points.',
     faqs: [
         {
-            question: 'Is the BMO Eclipse Visa Infinite Privilege Card worth it in 2026?',
+            question: 'Is the BMO Eclipse Visa Infinite Privilege Card worth it in 2027?',
             answer:
                 'It is worth it when you want 5x BMO Rewards on a wide everyday-and-travel stack, will use lounge and NEXUS-style credits, and meet the income bar. The current points welcome is up to 200,000 points, for applications received November 2, 2026 to October 31, 2027. It is not worth it if regular Infinite’s mix is enough, you wanted cash back, or you will not redeem points.',
         },

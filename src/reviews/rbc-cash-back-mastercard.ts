@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-cash-back-mastercard',
-    seoTitle: 'RBC Cash Back Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC Cash Back Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC Cash Back Mastercard Review',
     primaryKeyword: 'rbc cash back mastercard review',
     metaDescription:
-        'RBC Cash Back Mastercard review for 2026: $0 fee, 2% grocery cash back, vs Preferred World Elite, welcome window, and who should skip it.',
+        'RBC Cash Back Mastercard review for 2027: $0 fee, 2% grocery cash back, vs Preferred World Elite, welcome window, and who should skip it.',
     intro:
         'The RBC Cash Back Mastercard is RBC’s no-fee grocery cash-back card: 2% at grocery stores, 1% on gas, EV charging, rideshare and transit, 0.5% on everything else, extra cards at $0, and no World Elite income test. It is not the paid [RBC Cash Back Preferred World Elite Mastercard](/card/rbc-cash-back-preferred-world-elite-mastercard/), which pays 3% across more categories for $120 a year. This RBC Cash Back Mastercard review covers that grocery-first split, the six-month 5% welcome offer, and when Tangerine or Simplii is the simpler $0 everyday card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'New applications received from October 1, 2026 to February 2, 2027 earn an extra 5% cash back on net purchases (including pre-authorized bill payments) in the first six months, on up to $2,000 of purchases, for up to $100 on top of the regular rates. After $2,000 or six months, the standard rates apply. Additional cardholders, and existing cardholders on any RBC Royal Bank personal credit card who switch to this card during the offer period, are not eligible. Hit the cap with grocery you would buy anyway. The bonus is credited 4–6 weeks after each statement date in the period.',
     faqs: [
         {
-            question: 'Is the RBC Cash Back Mastercard worth it in 2026?',
+            question: 'Is the RBC Cash Back Mastercard worth it in 2027?',
             answer:
                 'It is worth it when grocery is the story, you want RBC cash back at $0, and you pay in full. It is not worth it as a catch-all for dining and bills (0.5%), a 5% grocery substitute, or a card you revolve.',
         },

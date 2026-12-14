@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'desjardins-cash-back-mastercard',
-    seoTitle: 'Desjardins Cash Back Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Desjardins Cash Back Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Cash Back Mastercard Review',
     primaryKeyword: 'desjardins cash back mastercard review',
     metaDescription:
-        'Desjardins Cash Back Mastercard review for 2026: $0 fee, 2% cash back on dining, bills, entertainment and transit, Costco acceptance, 3-day travel cover, and who should skip it.',
+        'Desjardins Cash Back Mastercard review for 2027: $0 fee, 2% cash back on dining, bills, entertainment and transit, Costco acceptance, 3-day travel cover, and who should skip it.',
     intro:
         'The Desjardins Cash Back Mastercard is the no-fee, Costco-capable cash-back card in the caisse lineup: 2% back on restaurants, pre-authorized payments, entertainment and alternative transportation, 0.5% on everything else, and $0 for primary and additional cards. It earns exactly what the [Desjardins Cash Back Visa](/card/desjardins-cash-back-visa/) earns — the network is the difference — and it is not the paid [Cash Back World Elite](/card/desjardins-cash-back-world-elite-mastercard/), which adds a grocery rate. This Desjardins Cash Back Mastercard review covers the $3,600 yearly caps, the free 3-day travel insurance, and when Tangerine’s chosen categories are the better $0 fit.',
     whoItsFor: [
@@ -48,7 +48,7 @@ const review: CardEditorialReview = {
     },
     faqs: [
         {
-            question: 'Is the Desjardins Cash Back Mastercard worth it in 2026?',
+            question: 'Is the Desjardins Cash Back Mastercard worth it in 2027?',
             answer:
                 'It is worth it if you want Desjardins cash back at $0, spend in its 2% categories (restaurants, pre-authorized bills, entertainment, transit), want a Mastercard for Costco, and pay in full. It is a weak fit for budgets that are mostly groceries and gas, which earn 0.5%.',
         },

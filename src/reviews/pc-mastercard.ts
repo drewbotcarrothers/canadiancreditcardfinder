@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'pc-mastercard',
-    seoTitle: 'PC Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'PC Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'PC Mastercard Review',
     primaryKeyword: 'pc mastercard review',
     metaDescription:
-        'PC Mastercard review for 2026: $0 annual fee, 1% back in PC Optimum points, 2.5% at Shoppers, 50,000-point welcome offer, vs PC World and World Elite.',
+        'PC Mastercard review for 2027: $0 annual fee, 1% back in PC Optimum points, 2.5% at Shoppers, 50,000-point welcome offer, vs PC World and World Elite.',
     intro:
         'The PC Mastercard is the bottom rung of PC Financial’s no-fee Optimum ladder: no annual fee, no minimum income, free additional cards, and PC Optimum points that land in the same wallet you already scan at Loblaw-family stores and Shoppers Drug Mart. It earns 10 points per dollar (1% back in points) almost everywhere, 25 points per dollar at Shoppers Drug Mart and Pharmaprix, and at least 30 points per litre at Esso and Mobil. This PC Mastercard review explains when that flat 1% is enough, when [PC World](/card/pc-world-mastercard/) or [PC World Elite](/card/pc-world-elite-mastercard/) is the free upgrade you actually want, and when [BMO CashBack](/card/bmo-cashback-mastercard/) is the simpler grocery product.',
     whoItsFor: [
@@ -47,7 +47,7 @@ const review: CardEditorialReview = {
     },
     faqs: [
         {
-            question: 'Is the PC Mastercard worth it in 2026?',
+            question: 'Is the PC Mastercard worth it in 2027?',
             answer:
                 'It is worth it when you already shop PC Optimum stores, want a $0 Mastercard with no income requirement, and will use the 50,000-point welcome offer. It is a weaker choice if you qualify for PC World or World Elite, which pay more at the grocery store for the same $0, or if your grocer is outside the Loblaw family.',
         },

@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rbc-visa-platinum',
-    seoTitle: 'RBC Visa Platinum Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'RBC Visa Platinum Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'RBC Visa Platinum Review',
     primaryKeyword: 'rbc visa platinum review',
     metaDescription:
-        'RBC Visa Platinum review for 2026: $0 fee, Petro-Points and Avion Offers, vs ION and Avion Platinum, insurance, who should skip it.',
+        'RBC Visa Platinum review for 2027: $0 fee, Petro-Points and Avion Offers, vs ION and Avion Platinum, insurance, who should skip it.',
     intro:
         'The RBC Visa Platinum is RBC’s no-fee offers card, not [Avion Visa Platinum](/card/rbc-avion-visa-platinum/) and not a cash-back Visa: $0 annual fee, up to 9 free additional cards, travel accident, rental car collision/loss damage, purchase security and extended warranty insurance, 3¢/L fuel savings at Petro-Canada, and access to Avion Rewards deals. It is listed under Rewards for those Avion Rewards offers rather than an earn rate, and there is no welcome offer. This RBC Visa Platinum review covers what you actually get, partner offers and insurance on a $0 Visa, and why [RBC ION Visa](/card/rbc-ion-visa/) is still the better everyday Avion earner if you wanted 1.5x on groceries.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'RBC is not running a welcome offer on the RBC Visa Platinum. If RBC adds a points or statement-credit offer, it will be on the Visa Platinum page. Do not expect an ION or Avion Platinum welcome bonus on this card.',
     faqs: [
         {
-            question: 'Is the RBC Visa Platinum worth it in 2026?',
+            question: 'Is the RBC Visa Platinum worth it in 2027?',
             answer:
                 'It is worth it when you will use Petro-Canada, Avion Rewards loaded offers, and purchase protection on a $0 Visa you pay in full. It is not worth it as an Avion earn card, a travel Infinite, or a low-rate card — and it is not Avion Visa Platinum.',
         },

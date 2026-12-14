@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'westjet-rbc-mastercard',
-    seoTitle: 'WestJet RBC Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'WestJet RBC Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'WestJet RBC Mastercard Review',
     primaryKeyword: 'westjet rbc mastercard review',
     metaDescription:
-        'WestJet RBC Mastercard review for 2026: $39 fee, 1.5x WestJet and dining, companion voucher, vs World Elite, welcome bonus, and who should skip it.',
+        'WestJet RBC Mastercard review for 2027: $39 fee, 1.5x WestJet and dining, companion voucher, vs World Elite, welcome bonus, and who should skip it.',
     intro:
         'The WestJet RBC Mastercard is the cheaper WestJet cobrand: a $39 annual fee, 1.5 WestJet points per $1 on WestJet flights, WestJet Vacations and Sunwing Vacations, 1.5 per $1 on restaurants, food delivery, digital subscriptions, streaming and digital games, and 1 per $1 on everything else. You also get a welcome round-trip companion voucher after your first purchase and a new one each year you spend $2,500. It is for people who already fly WestJet and will not pay World Elite prices for grocery 2x. This WestJet RBC Mastercard review covers the two-step welcome offer, the insurance, and when [WestJet RBC World Elite](/card/westjet-rbc-world-elite-mastercard/) or [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) is the better card.',
     whoItsFor: [
@@ -43,7 +43,7 @@ const review: CardEditorialReview = {
         'The current offer is up to 15,000 WestJet points in two steps: 5,000 after your first purchase, and 10,000 more when $1,000 in qualifying net purchases and/or pre-authorized bill payments posts in the first three months. Apply by November 18, 2026. Points arrive about six weeks after each step. Only the primary cardholder is eligible. Additional cardholders, and existing RBC personal credit cardholders transferring to this card, are not eligible. That last line catches a lot of people who already hold an RBC Visa and thought a product change would pay. Do not stretch spending to hit the hurdle if WestJet is not already in the calendar.',
     faqs: [
         {
-            question: 'Is the WestJet RBC Mastercard worth it in 2026?',
+            question: 'Is the WestJet RBC Mastercard worth it in 2027?',
             answer:
                 'It is worth it when WestJet is your airline, dining and streaming will use the 1.5x category, and you can hit the welcome stages as a new primary cardholder. It is not worth it as a generic travel card, an Aeroplan substitute, or a grocery 2x card.',
         },

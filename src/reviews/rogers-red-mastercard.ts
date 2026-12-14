@@ -2,11 +2,11 @@ import type { CardEditorialReview } from './types';
 
 const review: CardEditorialReview = {
     slug: 'rogers-red-mastercard',
-    seoTitle: 'Rogers Red Mastercard Review (2026) — Fees, Rewards & Is It Worth It?',
+    seoTitle: 'Rogers Red Mastercard Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Rogers Red Mastercard Review',
     primaryKeyword: 'rogers red mastercard review',
     metaDescription:
-        'Rogers Red Mastercard review for 2026: no annual fee, 2% cash back with a Rogers service, 5% on Rogers purchases from November 18, the $16,000 cap, and who should skip it.',
+        'Rogers Red Mastercard review for 2027: no annual fee, 2% cash back with a Rogers service, 5% on Rogers purchases from November 18, the $16,000 cap, and who should skip it.',
     intro:
         'The Rogers Red Mastercard is the entry card in Rogers Bank’s Red family: no annual fee, no minimum income listed, and 2% cash back on eligible purchases if you have an eligible Rogers, Fido, Shaw, or Comwave service (otherwise 2% on U.S. dollar purchases and 1% on everything else) on the first $16,000 a year. From November 18, 2026, eligible Rogers purchases earn 5% and the 1.5x redemption bonus ends. It is the approval path for people who cannot (or do not want to) clear World Elite income, not the richest earn mix in the lineup. This Rogers Red Mastercard review explains the $16,000 annual cap, when [Rogers Red World Elite](/card/rogers-red-world-elite-mastercard/) is the free upgrade you actually want, and why [World Legend](/card/rogers-red-world-legend-mastercard/) is a different, paid product.',
     whoItsFor: [
@@ -47,7 +47,7 @@ const review: CardEditorialReview = {
     },
     faqs: [
         {
-            question: 'Is the Rogers Red Mastercard worth it in 2026?',
+            question: 'Is the Rogers Red Mastercard worth it in 2027?',
             answer:
                 'It is worth it if you pay a Rogers-brand bill, want a $0 Mastercard, and cannot or do not want to apply for World Elite. It is a weaker choice if you qualify for World Elite, have no Rogers bill, or were hoping for a welcome bonus that is not currently listed.',
         },

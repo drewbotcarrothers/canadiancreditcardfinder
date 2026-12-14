@@ -3,11 +3,11 @@ import type { CardEditorialReview } from './types';
 const review: CardEditorialReview = {
     slug: 'desjardins-odyssey-visa-infinite-privilege',
     seoTitle:
-        'Desjardins Odyssey Visa Infinite Privilege Review (2026) — Fees, Rewards & Is It Worth It?',
+        'Desjardins Odyssey Visa Infinite Privilege Review (2027) — Fees, Rewards & Is It Worth It?',
     h1: 'Desjardins Odyssey Visa Infinite Privilege Review',
     primaryKeyword: 'desjardins odyssey visa infinite privilege review',
     metaDescription:
-        'Desjardins Odyssey Visa Infinite Privilege review for 2026: $295 member / $395 fee, 4% BONUSDOLLARS on dining, entertainment and transit, 11.90% rate, lounges, insurance, and who should skip it.',
+        'Desjardins Odyssey Visa Infinite Privilege review for 2027: $295 member / $395 fee, 4% BONUSDOLLARS on dining, entertainment and transit, 11.90% rate, lounges, insurance, and who should skip it.',
     intro:
         'The Desjardins Odyssey Visa Infinite Privilege is the top of Desjardins’ Odyssey travel ladder: $295 a year for Desjardins members ($395 for non-members), 4% in BONUSDOLLARS on restaurants, entertainment and alternative transportation, 3% on groceries and travel, and 1.5% on everything else. It also carries an unusually low variable purchase rate of 11.90%, 12 free passes a year to the Desjardins Odyssey Lounges at Montréal-Trudeau, 6 complimentary Visa Airport Companion lounge visits a year and comprehensive travel insurance. It sits above [Odyssey Gold](/card/desjardins-odyssey-gold-visa/) and the [Odyssey World Elite Mastercard](/card/desjardins-odyssey-world-elite-mastercard/). This Desjardins Odyssey Visa Infinite Privilege review covers the income test, the travel cap, the $95 additional-card fee and when a no-FX premium card is the better fit.',
     whoItsFor: [
@@ -45,7 +45,7 @@ const review: CardEditorialReview = {
         'Desjardins does not currently advertise a welcome bonus on the Odyssey Visa Infinite Privilege product page. Judge the card on ongoing earn, the lounge and insurance package and the member fee. If Desjardins adds an offer on the application page, read its terms there.',
     faqs: [
         {
-            question: 'Is the Desjardins Odyssey Visa Infinite Privilege worth it in 2026?',
+            question: 'Is the Desjardins Odyssey Visa Infinite Privilege worth it in 2027?',
             answer:
                 'It is worth it for Desjardins members who meet the income or assets test, spend heavily on dining, entertainment, transit and groceries, and will use the Montréal-Trudeau lounge passes and travel insurance. It is not worth it for non-members who will not redeem BONUSDOLLARS, or for travellers who mostly spend in foreign currencies (2.50% FX fee).',
         },
