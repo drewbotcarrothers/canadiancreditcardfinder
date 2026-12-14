@@ -2,14 +2,37 @@
 import PlaybookCTA from '../components/PlaybookCTA.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FinderContent from '../components/FinderContent';
+import { authorJsonLd, publisherJsonLd } from '../lib/author';
 import { getCards } from '../lib/data';
 
 const cards = await getCards();
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const title = 'Credit Card Finder & Spend Calculator (Canada) | Canadian Credit Card Finder';
+const description =
+    'Find the best Canadian credit card with our 30-second Quick Quiz or enter your monthly spending in the Advanced Spend Calculator to see exact net annual rewards and 2-card combos.';
+
+const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Canadian Credit Card Finder & Spend Calculator',
+    description,
+    url: canonical,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Web',
+    offers: {
+        '@type': 'Offer',
+        price: '0',
+        priceCurrency: 'CAD',
+    },
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+};
 ---
 
 <BaseLayout
-    title="Credit Card Finder — Best Card for You (2026) | Canadian Credit Card Finder"
-    description="Canadians answer a few questions to get a personalized credit card recommendation."
+    title={title}
+    description={description}
     noAds
 >
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
@@ -30,45 +53,48 @@ const cards = await getCards();
                 Credit Card Finder
             </h1>
             <p class="text-lg text-gray-600 max-w-2xl mx-auto">
-                Answer a few questions and we will narrow our live Canadian card catalog to a top match
-                plus a few alternatives. Approval is never guaranteed.
+                Take the 30-second Quick Quiz for a shortlist, or switch to the Spend Calculator to enter
+                your monthly budget and rank Canadian cards by net annual dollar value.
             </p>
             <p class="text-sm text-gray-500 max-w-2xl mx-auto mt-4">
-                Prefer a ready-made wallet plan?
+                Prefer a ready-made wallet plan?{' '}
                 <a href="/stacks/" class="text-red-600 hover:text-red-700 font-medium">Browse credit card stacks by persona</a>.
             </p>
         </header>
 
         <FinderContent client:load cards={cards} />
 
-        <div class="max-w-3xl mx-auto"><PlaybookCTA placement="finder" heading="Got your match? Build the full 12-month plan" /></div>
+        <div class="max-w-3xl mx-auto mt-10"><PlaybookCTA placement="finder" heading="Got your match? Build the full 12-month plan" /></div>
 
         <section class="mt-12 max-w-3xl mx-auto bg-white rounded-2xl shadow-md p-6 lg:p-8 text-gray-700 leading-relaxed space-y-4">
-            <h2 class="text-2xl font-bold text-gray-900">How to use the finder</h2>
+            <h2 class="text-2xl font-bold text-gray-900">Quick Quiz vs. Spend Calculator</h2>
             <p>
-                The finder asks up to five questions, one at a time. First, what you want from a card: cash back,
-                travel points, everyday rewards, a student card or a low interest rate. Second, how much you're willing
-                to pay each year: $0 only, up to about $150, or a premium fee. If you picked cash back, travel or
-                everyday rewards, it then asks where most of your money goes: groceries, gas and transit, dining,
-                travel or general spending. Travel answers get one more question about the program you prefer, such as
-                Aeroplan, WestJet, hotel points or flexible points. Last, it asks whether you'd like an American Express
-                card, one of the Big Five banks, or have no preference.
-            </p>
-            <h2 class="text-2xl font-bold text-gray-900">How cards are compared</h2>
-            <p>
-                Every Canadian card on this site goes into the comparison. Your goal and your fee limit work as filters,
-                so a $0-only answer leaves paid cards out. Your main spending category is a boost rather than
-                a cut: a card that earns more on groceries rises when you pick groceries, but a strong card without that
-                category can still appear. For low interest, cards with lower purchase rates rank higher. A listed
-                welcome bonus adds a small amount, and student cards are moved down unless you asked for one. If nothing
-                matches, the finder relaxes your bank preference first, then the travel program, then the fee limit, and
-                tells you which one it dropped.
+                <strong>Quick Quiz</strong> asks up to five simple questions — your goal (cash back, travel points,
+                everyday rewards, student, or low interest), annual fee limit, main spending category, travel
+                program, and bank preference — and returns one top match plus alternatives in about 30 seconds.
             </p>
             <p>
-                You get one top match and a few alternatives, each with a short reason. Treat them as a shortlist, not
-                an approval. Open each card's review to check the income requirement, insurance and current offer, and
-                confirm the details on the issuer's site before you apply.
+                <strong>Spend Calculator</strong> lets you enter your monthly Canadian-dollar spending across eight
+                categories (groceries, dining, gas &amp; transit, recurring bills, travel, drugstores, foreign
+                currency, and everything else), plus Canadian reality filters like your primary grocer (Loblaws,
+                Sobeys, or Costco), personal income tier, network acceptance, and Rogers/Fido or Tangerine accounts.
+            </p>
+            <h2 class="text-2xl font-bold text-gray-900">How the Spend Calculator math works</h2>
+            <p>
+                Every rewards card in our live catalog is scored on estimated annual net value:
+                <strong> (annual spend rewards + welcome bonus in Year 1) − annual fee − foreign transaction fees</strong>.
+                Category earn caps (such as monthly or annual grocery limits) are enforced, and points default to
+                conservative base floors so travel points aren&apos;t inflated — you can open
+                <em> Customize point values</em> at any time to adjust Aeroplan, Membership Rewards, Avion, Scene+,
+                or any other program to match how you redeem.
+            </p>
+            <p>
+                When a two-card pairing beats the best single card by at least $25/year, the calculator also highlights
+                a 2-card wallet split showing which card to swipe in each category. Treat all results as an estimate,
+                not an approval, and confirm live offers on each issuer&apos;s site before applying.
             </p>
         </section>
+
+        <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     </div>
 </BaseLayout>

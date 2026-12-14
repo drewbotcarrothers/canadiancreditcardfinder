@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
+import { useUrlSearchParams } from '../hooks/useUrlSearchParams';
 import { HUBS, type HubSlug } from '../lib/hubs';
 import {
     applyFinderAnswer,
@@ -15,13 +16,35 @@ import {
 import type { CreditCard } from '../lib/types';
 import CardItem from './CardItem';
 import FinderBestMatch from './FinderBestMatch';
+import SpendCalculator from './SpendCalculator';
+
+type FinderMode = 'quiz' | 'calculator';
 
 interface FinderContentProps {
     cards: CreditCard[];
 }
 
 export default function FinderContent({ cards }: FinderContentProps) {
+    const { searchParams, pushSearch } = useUrlSearchParams();
+    const urlMode: FinderMode = searchParams.get('mode') === 'calculator' ? 'calculator' : 'quiz';
+    const [mode, setMode] = useState<FinderMode>(urlMode);
     const [answers, setAnswers] = useState<FinderAnswers>({});
+
+    useEffect(() => {
+        setMode(urlMode);
+    }, [urlMode]);
+
+    const switchMode = (nextMode: FinderMode) => {
+        if (nextMode === mode) return;
+        setMode(nextMode);
+        if (nextMode === 'calculator') {
+            const params = new URLSearchParams();
+            params.set('mode', 'calculator');
+            pushSearch(params);
+        } else {
+            pushSearch(new URLSearchParams());
+        }
+    };
 
     const nextQuestionId = getNextQuestionId(answers);
     const complete = isFinderComplete(answers);
@@ -54,80 +77,142 @@ export default function FinderContent({ cards }: FinderContentProps) {
     };
 
     return (
-        <div className="max-w-4xl mx-auto">
-            <div className="mb-6">
-                <div className="flex items-center justify-between gap-3 mb-2">
-                    <p className="text-sm font-medium text-gray-600">
-                        {complete ? 'Your matches' : `Step ${currentStep} of ${totalSteps}`}
-                    </p>
-                    {canGoBack && (
-                        <button
-                            type="button"
-                            onClick={handleBack}
-                            className="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors"
-                        >
-                            Back
-                        </button>
-                    )}
-                </div>
+        <div>
+            {/* Mode Switcher: Simple Quiz vs Advanced Spend Calculator */}
+            <div className="max-w-2xl mx-auto mb-8">
                 <div
-                    className="h-2 bg-gray-200 rounded-full overflow-hidden"
-                    role="progressbar"
-                    aria-valuemin={0}
-                    aria-valuemax={100}
-                    aria-valuenow={progressPercent}
-                    aria-label="Finder progress"
+                    className="grid grid-cols-2 gap-2 p-1.5 bg-gray-200/80 rounded-2xl border border-gray-200"
+                    role="tablist"
+                    aria-label="Finder mode"
                 >
-                    <div
-                        className="h-full bg-red-600 rounded-full transition-all duration-200"
-                        style={{ width: `${progressPercent}%` }}
-                    />
+                    <button
+                        type="button"
+                        role="tab"
+                        aria-selected={mode === 'quiz'}
+                        onClick={() => switchMode('quiz')}
+                        className={`rounded-xl px-4 py-3 text-left transition-all ${
+                            mode === 'quiz'
+                                ? 'bg-white text-gray-900 shadow-sm ring-1 ring-gray-200'
+                                : 'text-gray-600 hover:text-gray-900'
+                        }`}
+                    >
+                        <span className="block font-bold text-sm sm:text-base">Quick Quiz</span>
+                        <span className="block text-xs text-gray-500 mt-0.5">
+                            5 simple questions · 30 seconds
+                        </span>
+                    </button>
+                    <button
+                        type="button"
+                        role="tab"
+                        aria-selected={mode === 'calculator'}
+                        onClick={() => switchMode('calculator')}
+                        className={`rounded-xl px-4 py-3 text-left transition-all ${
+                            mode === 'calculator'
+                                ? 'bg-white text-gray-900 shadow-sm ring-1 ring-gray-200'
+                                : 'text-gray-600 hover:text-gray-900'
+                        }`}
+                    >
+                        <span className="flex items-center gap-2 font-bold text-sm sm:text-base">
+                            Spend Calculator
+                            <span className="inline-flex items-center rounded-full bg-red-100 text-red-700 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide">
+                                Exact $
+                            </span>
+                        </span>
+                        <span className="block text-xs text-gray-500 mt-0.5">
+                            Enter monthly spend · Net $/yr &amp; 2-card combos
+                        </span>
+                    </button>
                 </div>
             </div>
 
-            {!complete && question && (
-                <section className="bg-white rounded-2xl border border-gray-200 shadow-sm p-5 sm:p-8" aria-live="polite">
-                    <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">
-                        {question.title}
-                    </h2>
-                    {question.subtitle && (
-                        <p className="text-gray-600 mb-6 leading-relaxed">{question.subtitle}</p>
+            {mode === 'calculator' ? (
+                <div className="max-w-7xl mx-auto">
+                    <SpendCalculator cards={cards} />
+                    <p className="mt-8 text-xs text-gray-500 leading-relaxed max-w-4xl">
+                        Estimates use published earn rates, category caps, foreign transaction fees, and
+                        conservative base point floors (all editable above). Annual travel/lifestyle credits,
+                        partner offers, and approval odds are not guaranteed. Confirm current fees, earn rates,
+                        and welcome offers on the issuer&apos;s site before you apply.
+                    </p>
+                </div>
+            ) : (
+                <div className="max-w-4xl mx-auto">
+                    <div className="mb-6">
+                        <div className="flex items-center justify-between gap-3 mb-2">
+                            <p className="text-sm font-medium text-gray-600">
+                                {complete ? 'Your matches' : `Step ${currentStep} of ${totalSteps}`}
+                            </p>
+                            {canGoBack && (
+                                <button
+                                    type="button"
+                                    onClick={handleBack}
+                                    className="text-sm font-medium text-gray-600 hover:text-red-600 transition-colors"
+                                >
+                                    Back
+                                </button>
+                            )}
+                        </div>
+                        <div
+                            className="h-2 bg-gray-200 rounded-full overflow-hidden"
+                            role="progressbar"
+                            aria-valuemin={0}
+                            aria-valuemax={100}
+                            aria-valuenow={progressPercent}
+                            aria-label="Finder progress"
+                        >
+                            <div
+                                className="h-full bg-red-600 rounded-full transition-all duration-200"
+                                style={{ width: `${progressPercent}%` }}
+                            />
+                        </div>
+                    </div>
+
+                    {!complete && question && (
+                        <section className="bg-white rounded-2xl border border-gray-200 shadow-sm p-5 sm:p-8" aria-live="polite">
+                            <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">
+                                {question.title}
+                            </h2>
+                            {question.subtitle && (
+                                <p className="text-gray-600 mb-6 leading-relaxed">{question.subtitle}</p>
+                            )}
+
+                            <div className="grid grid-cols-1 gap-3">
+                                {question.choices.map((choice) => (
+                                    <button
+                                        key={choice.value}
+                                        type="button"
+                                        onClick={() => handleChoice(question.id, choice.value)}
+                                        className="w-full text-left rounded-xl border-2 border-gray-200 bg-white px-4 py-4 min-h-16 hover:border-red-600 hover:bg-red-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2"
+                                    >
+                                        <span className="block font-semibold text-gray-900 text-lg">
+                                            {choice.label}
+                                        </span>
+                                        <span className="block text-sm text-gray-600 mt-1 leading-snug">
+                                            {choice.description}
+                                        </span>
+                                    </button>
+                                ))}
+                            </div>
+                        </section>
                     )}
 
-                    <div className="grid grid-cols-1 gap-3">
-                        {question.choices.map((choice) => (
-                            <button
-                                key={choice.value}
-                                type="button"
-                                onClick={() => handleChoice(question.id, choice.value)}
-                                className="w-full text-left rounded-xl border-2 border-gray-200 bg-white px-4 py-4 min-h-16 hover:border-red-600 hover:bg-red-50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-500 focus-visible:ring-offset-2"
-                            >
-                                <span className="block font-semibold text-gray-900 text-lg">
-                                    {choice.label}
-                                </span>
-                                <span className="block text-sm text-gray-600 mt-1 leading-snug">
-                                    {choice.description}
-                                </span>
-                            </button>
-                        ))}
-                    </div>
-                </section>
-            )}
+                    {complete && recommendation && (
+                        <ResultsPanel
+                            recommendation={recommendation}
+                            recap={recap}
+                            choseAmex={answers.issuer === 'amex'}
+                            onRestart={handleRestart}
+                            onSwitchToCalculator={() => switchMode('calculator')}
+                        />
+                    )}
 
-            {complete && recommendation && (
-                <ResultsPanel
-                    recommendation={recommendation}
-                    recap={recap}
-                    choseAmex={answers.issuer === 'amex'}
-                    onRestart={handleRestart}
-                />
+                    <p className="mt-8 text-xs text-gray-500 leading-relaxed">
+                        This quiz is not financial advice and does not guarantee approval. Eligibility depends on
+                        the issuer. Fees, rewards, and offers can change — confirm details on the card review page
+                        and with the issuer before you apply.
+                    </p>
+                </div>
             )}
-
-            <p className="mt-8 text-xs text-gray-500 leading-relaxed">
-                This quiz is not financial advice and does not guarantee approval. Eligibility depends on
-                the issuer. Fees, rewards, and offers can change — confirm details on the card review page
-                and with the issuer before you apply.
-            </p>
         </div>
     );
 }
@@ -137,11 +222,13 @@ function ResultsPanel({
     recap,
     choseAmex,
     onRestart,
+    onSwitchToCalculator,
 }: {
     recommendation: ReturnType<typeof recommendCards>;
     recap: { label: string; value: string }[];
     choseAmex: boolean;
     onRestart: () => void;
+    onSwitchToCalculator: () => void;
 }) {
     const { best, alternatives, relaxed, fallbackHubs } = recommendation;
     const compareSlugs = [best, ...alternatives]
@@ -224,7 +311,7 @@ function ResultsPanel({
             )}
 
             {best && compareSlugs.length > 1 && (
-                <div className="mb-10 text-center">
+                <div className="mb-8 text-center">
                     <a
                         href={compareHref}
                         className="inline-block bg-gray-900 hover:bg-gray-800 text-white py-3 px-8 rounded-lg font-semibold transition-colors"
@@ -233,6 +320,22 @@ function ResultsPanel({
                     </a>
                 </div>
             )}
+
+            <div className="mb-8 rounded-2xl border border-red-100 bg-red-50/70 p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                <div>
+                    <h3 className="font-bold text-gray-900">Want exact annual dollar math?</h3>
+                    <p className="text-sm text-gray-600 mt-0.5">
+                        Enter your monthly groceries, dining, gas, and bills in the Spend Calculator to see exact net rewards and 2-card combos.
+                    </p>
+                </div>
+                <button
+                    type="button"
+                    onClick={onSwitchToCalculator}
+                    className="shrink-0 rounded-lg bg-red-600 hover:bg-red-700 text-white font-semibold px-5 py-2.5 text-sm transition-colors"
+                >
+                    Open Spend Calculator →
+                </button>
+            </div>
 
             <RelatedHubs hubs={fallbackHubs} />
         </section>

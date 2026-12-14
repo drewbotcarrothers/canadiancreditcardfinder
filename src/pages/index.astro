@@ -73,12 +73,20 @@ const siteJsonLd = [
                 Use our credit card finder to compare Canadian credit cards and find your match.
                 Filter by rewards, cashback, travel perks, and more.
             </p>
-            <a
-                href="/finder/"
-                class="inline-block mt-8 bg-red-600 hover:bg-red-700 text-white py-3 px-8 rounded-lg font-semibold transition-colors"
-            >
-                Find my card
-            </a>
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a
+                    href="/finder/"
+                    class="inline-block w-full sm:w-auto bg-red-600 hover:bg-red-700 text-white py-3 px-8 rounded-lg font-semibold transition-colors"
+                >
+                    Find my card
+                </a>
+                <a
+                    href="/finder/?mode=calculator"
+                    class="inline-block w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white border border-white/25 py-3 px-7 rounded-lg font-semibold transition-colors"
+                >
+                    Spend Calculator
+                </a>
+            </div>
         </div>
     </section>
 
