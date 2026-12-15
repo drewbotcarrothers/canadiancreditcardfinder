@@ -1,0 +1,89 @@
+---
+import PlaybookCTA from '../../components/PlaybookCTA.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CompareContent from '../../components/CompareContent';
+import { COMPARISON_CATEGORIES, CURATED_MATCHUPS } from '../../lib/comparisons';
+import { getCards } from '../../lib/data';
+
+const cards = await getCards();
+const matchupsByCategory = COMPARISON_CATEGORIES.map((category) => ({
+    category,
+    items: CURATED_MATCHUPS.filter((m) => m.category === category),
+}));
+---
+
+<BaseLayout
+    title="Compare Canadian Credit Cards Side by Side (2027) | Credit Card Finder"
+    description="Compare up to 3 Canadian credit cards side by side or read 50+ head-to-head Canadian credit card matchups with live fees, earn rates, FX fees, and annual dollar math."
+    noAds
+>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="text-center mb-8">
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                Compare Canadian Credit Cards Side by Side
+            </h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Pick up to 3 cards from our live Canadian catalog to compare side by side, or jump straight into
+                one of our {CURATED_MATCHUPS.length} head-to-head showdowns below.
+            </p>
+        </div>
+
+        <CompareContent client:load allCards={cards} />
+
+        <section class="mt-14" aria-labelledby="popular-matchups-heading">
+            <div class="mb-6">
+                <h2 id="popular-matchups-heading" class="text-2xl lg:text-3xl font-bold text-gray-900 mb-2">
+                    Popular Head-to-Head Comparisons (2027)
+                </h2>
+                <p class="text-gray-600 max-w-3xl">
+                    Every matchup compares live annual fees, welcome bonuses, foreign transaction fees, Costco
+                    acceptance, and real estimated annual dollar rewards — plus an interactive spend calculator.
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                {matchupsByCategory.map(({ category, items }) => (
+                    <div class="bg-white rounded-2xl border border-gray-200 shadow-sm p-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-4">{category}</h3>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                            {items.map((m) => (
+                                <li>
+                                    <a
+                                        href={`/compare/${m.slug}/`}
+                                        class="block h-full rounded-xl border border-gray-200 hover:border-red-500 hover:bg-red-50/40 p-3.5 transition-colors"
+                                    >
+                                        <span class="block font-semibold text-sm text-gray-900">
+                                            {m.shortA} vs {m.shortB}
+                                        </span>
+                                        <span class="block text-xs text-gray-500 mt-1 line-clamp-2">
+                                            {m.angle}
+                                        </span>
+                                    </a>
+                                </li>
+                            ))}
+                            {category === 'Rewards & Points' && (
+                                <li>
+                                    <a
+                                        href="/guides/amex-cobalt-vs-gold-rewards/"
+                                        class="block h-full rounded-xl border border-gray-200 hover:border-red-500 hover:bg-red-50/40 p-3.5 transition-colors"
+                                    >
+                                        <span class="block font-semibold text-sm text-gray-900">
+                                            Amex Cobalt vs Amex Gold Rewards
+                                        </span>
+                                        <span class="block text-xs text-gray-500 mt-1 line-clamp-2">
+                                            5x eats &amp; drinks versus 2x travel, gas, drugstores, $100 travel credit, and 4 Plaza Premium visits.
+                                        </span>
+                                    </a>
+                                </li>
+                            )}
+                        </ul>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <div class="mt-10">
+            <PlaybookCTA placement="compare" variant="compact" />
+        </div>
+    </div>
+</BaseLayout>

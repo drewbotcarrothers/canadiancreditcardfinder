@@ -5,6 +5,7 @@ import { getStackPersonas, stackPath } from '../lib/stacks';
 import { HUBS } from '../lib/hubs';
 import { getIssuerHubSlugs } from '../lib/issuers';
 import { isIndexableIssuer } from '../lib/issuerGuides';
+import { CURATED_MATCHUPS } from '../lib/comparisons';
 import { lastModified, latestDate, reviewSourceFile } from '../lib/contentDates';
 
 // Per-page <lastmod> from the git history of each page's own source files. Falls back to the
@@ -19,7 +20,14 @@ export const GET: APIRoute = async ({ site }) => {
 
     const urls = [
         { loc: `${baseUrl}/`, lastmod: buildTime.toISOString(), changefreq: 'daily', priority: '1.0' },
-        { loc: `${baseUrl}/finder/`, lastmod: dateOf('src/pages/finder.astro', 'src/components/FinderContent.tsx'), changefreq: 'weekly', priority: '0.9' },
+        { loc: `${baseUrl}/finder/`, lastmod: dateOf('src/pages/finder.astro', 'src/components/FinderContent.tsx', 'src/lib/spendCalculator.ts'), changefreq: 'weekly', priority: '0.9' },
+        { loc: `${baseUrl}/compare/`, lastmod: dateOf('src/pages/compare/index.astro', 'src/lib/comparisons.ts'), changefreq: 'weekly', priority: '0.9' },
+        ...CURATED_MATCHUPS.map((matchup) => ({
+            loc: `${baseUrl}/compare/${matchup.slug}/`,
+            lastmod: dateOf('src/lib/comparisons.ts', 'src/pages/compare/[slug].astro', 'src/lib/publishedCardFacts.ts'),
+            changefreq: 'weekly',
+            priority: '0.8',
+        })),
         { loc: `${baseUrl}/guides/`, lastmod: dateOf('src/pages/guides/index.astro', ...guides.map((g) => `src/content/guides/${g.id}.md`)), changefreq: 'weekly', priority: '0.9' },
         { loc: `${baseUrl}/stacks/`, lastmod: dateOf('src/pages/stacks/index.astro', 'src/lib/stacks.ts'), changefreq: 'weekly', priority: '0.9' },
         ...personas.map((persona) => ({
@@ -48,7 +56,7 @@ export const GET: APIRoute = async ({ site }) => {
         { loc: `${baseUrl}/data/credit-card-index/`, lastmod: buildTime.toISOString(), changefreq: 'weekly', priority: '0.8' },
         { loc: `${baseUrl}/no-foreign-transaction-fee-credit-cards/`, lastmod: buildTime.toISOString(), changefreq: 'weekly', priority: '0.8' },
         { loc: `${baseUrl}/tools/points-value-calculator/`, lastmod: dateOf('src/pages/tools/points-value-calculator/index.astro', 'src/lib/pointValues.ts', 'src/content/guides/credit-card-points-value-canada.md'), changefreq: 'monthly', priority: '0.7' },
-        // Bank pages with editorial content are indexable. Other issuer hubs and /compare/ stay noindex and out of the sitemap.
+        // Bank pages with editorial content are indexable.
         ...getIssuerHubSlugs()
             .filter(isIndexableIssuer)
             .map((slug) => ({

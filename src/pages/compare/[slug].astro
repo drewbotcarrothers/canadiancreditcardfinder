@@ -1,0 +1,571 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Byline from '../../components/Byline.astro';
+import CompareSpendWidget from '../../components/CompareSpendWidget';
+import HubLinks from '../../components/HubLinks.astro';
+import PlaybookCTA from '../../components/PlaybookCTA.astro';
+import { authorJsonLd, publisherJsonLd } from '../../lib/author';
+import { CARD_IMAGE_HEIGHT, CARD_IMAGE_WIDTH, cardImageSrc, PLACEHOLDER_IMAGE_SRC } from '../../lib/cardImage';
+import {
+    buildVideoObjectJsonLd,
+    formatDuration,
+    getHeadToHeadVideos,
+    youtubeWatchUrl,
+} from '../../lib/cardVideos';
+import {
+    buildComparison,
+    CURATED_MATCHUPS,
+    getRelatedMatchups,
+    type CuratedMatchup,
+} from '../../lib/comparisons';
+import { lastModified } from '../../lib/contentDates';
+import { getCards, getDataFetchedAt } from '../../lib/data';
+import type { CreditCard } from '../../lib/types';
+
+export async function getStaticPaths() {
+    const allCards = await getCards();
+    const bySlug = new Map(allCards.map((c) => [c.slug, c]));
+
+    return CURATED_MATCHUPS.flatMap((matchup) => {
+        const cardA = bySlug.get(matchup.cardA);
+        const cardB = bySlug.get(matchup.cardB);
+        if (!cardA || !cardB) {
+            throw new Error(
+                `Comparison "${matchup.slug}" references unknown card slug(s): ${matchup.cardA}, ${matchup.cardB}`,
+            );
+        }
+        return [
+            {
+                params: { slug: matchup.slug },
+                props: { matchup, cardA, cardB },
+            },
+        ];
+    });
+}
+
+interface Props {
+    matchup: CuratedMatchup;
+    cardA: CreditCard;
+    cardB: CreditCard;
+}
+
+const { matchup, cardA, cardB } = Astro.props;
+const dataFetchedAt = getDataFetchedAt() ?? new Date();
+const pageUpdated = lastModified('src/lib/comparisons.ts') ?? dataFetchedAt;
+const built = buildComparison(matchup, cardA, cardB, dataFetchedAt);
+const relatedMatchups = getRelatedMatchups(matchup, 6);
+const videos = getHeadToHeadVideos(cardA.slug, cardB.slug).filter(
+    (v) => Date.parse(v.publishAt) <= dataFetchedAt.getTime(),
+);
+
+const imgA = cardImageSrc(cardA.imageFile);
+const imgB = cardImageSrc(cardB.imageFile);
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const interactiveCompareHref = `/compare/?cards=${cardA.slug},${cardB.slug}`;
+
+function fmtCad(amount: number, showSign = false): string {
+    const rounded = Math.round(amount);
+    const abs = Math.abs(rounded).toLocaleString('en-CA');
+    if (rounded < 0) return `-$${abs}`;
+    if (showSign && rounded > 0) return `+$${abs}`;
+    return `$${abs}`;
+}
+
+const articleJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: built.h1,
+    description: built.metaDescription,
+    url: canonical,
+    mainEntityOfPage: canonical,
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    dateModified: pageUpdated.toISOString(),
+    about: [
+        {
+            '@type': 'FinancialProduct',
+            name: cardA.creditCardName,
+            url: new URL(`/card/${cardA.slug}/`, Astro.site).href,
+        },
+        {
+            '@type': 'FinancialProduct',
+            name: cardB.creditCardName,
+            url: new URL(`/card/${cardB.slug}/`, Astro.site).href,
+        },
+    ],
+};
+
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: built.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+        },
+    })),
+};
+
+const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: new URL('/', Astro.site).href },
+        { '@type': 'ListItem', position: 2, name: 'Compare', item: new URL('/compare/', Astro.site).href },
+        { '@type': 'ListItem', position: 3, name: `${matchup.shortA} vs ${matchup.shortB}`, item: canonical },
+    ],
+};
+
+const videoJsonLd = videos.map((v) => buildVideoObjectJsonLd(v));
+const jsonLd = [articleJsonLd, faqJsonLd, breadcrumbJsonLd, ...videoJsonLd];
+---
+
+<BaseLayout title={built.seoTitle} description={built.metaDescription}>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex items-center space-x-2 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li>
+                    <a href="/compare/" class="text-gray-500 hover:text-red-600 transition-colors">Compare</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium truncate">
+                    {matchup.shortA} vs {matchup.shortB}
+                </li>
+            </ol>
+        </nav>
+
+        <header class="mb-8">
+            <span class="inline-block rounded-full bg-red-50 text-red-700 border border-red-100 text-xs font-semibold uppercase tracking-wide px-3 py-1 mb-3">
+                {matchup.category} Comparison
+            </span>
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-3 leading-tight">
+                {built.h1}
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl leading-relaxed mb-4">
+                {matchup.angle}
+            </p>
+            <Byline updated={pageUpdated} dataAsOf={dataFetchedAt} />
+        </header>
+
+        {/* Side-by-Side Hero Card Showcase */}
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8" aria-label="Cards compared">
+            {[
+                { card: cardA, img: imgA, label: 'Card A' },
+                { card: cardB, img: imgB, label: 'Card B' },
+            ].map(({ card, img }) => (
+                <article class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 flex flex-col">
+                    <div class="flex items-center gap-4 mb-4">
+                        <a
+                            href={`/card/${card.slug}/`}
+                            class="relative block w-28 sm:w-32 aspect-[250/200] rounded-xl bg-gray-50 border border-gray-100 p-2 shrink-0"
+                        >
+                            <img
+                                src={img}
+                                alt={`${card.creditCardName} credit card`}
+                                width={CARD_IMAGE_WIDTH}
+                                height={CARD_IMAGE_HEIGHT}
+                                class="absolute inset-0 w-full h-full object-contain p-1"
+                                fetchpriority="high"
+                                onerror={`this.onerror=null;this.src='${PLACEHOLDER_IMAGE_SRC}'`}
+                            />
+                        </a>
+                        <div class="min-w-0">
+                            <p class="text-xs font-semibold uppercase tracking-wide text-gray-500">
+                                {card.issuer}
+                            </p>
+                            <h2 class="text-xl font-bold text-gray-900 leading-snug mt-0.5">
+                                <a href={`/card/${card.slug}/`} class="hover:text-red-600 transition-colors">
+                                    {card.creditCardName}
+                                </a>
+                            </h2>
+                            <p class="text-sm text-gray-600 mt-1">
+                                Annual fee: <strong class="text-gray-900">{card.annualFeeDisplay}</strong>
+                            </p>
+                        </div>
+                    </div>
+
+                    {card.welcomeBonusValue && (
+                        <p class="text-xs sm:text-sm text-red-700 bg-red-50 border border-red-100 rounded-lg px-3 py-2 mb-4">
+                            <strong>Welcome offer:</strong> {card.welcomeBonusValue}
+                        </p>
+                    )}
+
+                    <div class="mt-auto flex flex-wrap gap-3 pt-2">
+                        <a
+                            href={`/card/${card.slug}/`}
+                            class="flex-1 text-center rounded-lg border border-gray-300 bg-white hover:bg-gray-50 text-gray-800 font-semibold py-2.5 px-4 text-sm transition-colors"
+                        >
+                            Full review
+                        </a>
+                        {card.productLink && (
+                            <a
+                                href={card.productLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex-1 text-center rounded-lg bg-red-600 hover:bg-red-700 text-white font-semibold py-2.5 px-4 text-sm transition-colors"
+                            >
+                                Apply now
+                            </a>
+                        )}
+                    </div>
+                </article>
+            ))}
+        </section>
+
+        {/* Quick Verdict: Who Should Pick Which Card */}
+        <section class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8" aria-labelledby="verdict-heading">
+            <h2 id="verdict-heading" class="text-2xl font-bold text-gray-900 mb-6">
+                Quick verdict: which card should you pick?
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="rounded-xl border border-gray-200 bg-gray-50/70 p-5">
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">
+                        Choose {matchup.shortA} if…
+                    </h3>
+                    <ul class="space-y-2.5 text-sm text-gray-700 leading-relaxed list-disc pl-5">
+                        {matchup.chooseA.map((point) => (
+                            <li>{point}</li>
+                        ))}
+                    </ul>
+                </div>
+                <div class="rounded-xl border border-gray-200 bg-gray-50/70 p-5">
+                    <h3 class="text-lg font-bold text-gray-900 mb-3">
+                        Choose {matchup.shortB} if…
+                    </h3>
+                    <ul class="space-y-2.5 text-sm text-gray-700 leading-relaxed list-disc pl-5">
+                        {matchup.chooseB.map((point) => (
+                            <li>{point}</li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        {/* Side-by-Side Specs Table */}
+        <section class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8" aria-labelledby="specs-heading">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-5">
+                <h2 id="specs-heading" class="text-2xl font-bold text-gray-900">
+                    Side-by-side comparison
+                </h2>
+                <a
+                    href={interactiveCompareHref}
+                    class="text-sm font-semibold text-red-600 hover:text-red-700 underline underline-offset-2"
+                >
+                    Add a 3rd card in Compare →
+                </a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="min-w-full text-sm text-left">
+                    <thead>
+                        <tr class="border-b-2 border-gray-200 text-gray-600">
+                            <th scope="col" class="py-3 pr-4 font-semibold w-1/4">Feature</th>
+                            <th scope="col" class="py-3 px-4 font-bold text-gray-900 w-[37.5%]">
+                                {matchup.shortA}
+                            </th>
+                            <th scope="col" class="py-3 pl-4 font-bold text-gray-900 w-[37.5%]">
+                                {matchup.shortB}
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        {built.specRows.map((row) => (
+                            <tr>
+                                <th scope="row" class="py-3.5 pr-4 font-medium text-gray-700 align-top">
+                                    {row.label}
+                                </th>
+                                <td
+                                    class={`py-3.5 px-4 align-top ${
+                                        row.edge === 'A'
+                                            ? 'bg-green-50/70 font-semibold text-gray-900'
+                                            : 'text-gray-700'
+                                    }`}
+                                >
+                                    {row.valueA}
+                                </td>
+                                <td
+                                    class={`py-3.5 pl-4 align-top ${
+                                        row.edge === 'B'
+                                            ? 'bg-green-50/70 font-semibold text-gray-900'
+                                            : 'text-gray-700'
+                                    }`}
+                                >
+                                    {row.valueB}
+                                </td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        {/* Real Canadian Spend Scenarios (Static SSR Math Table) */}
+        {built.hasRewardsMath && (
+            <section class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8" aria-labelledby="scenarios-heading">
+                <h2 id="scenarios-heading" class="text-2xl font-bold text-gray-900 mb-2">
+                    Estimated net annual rewards across 3 Canadian budgets
+                </h2>
+                <p class="text-sm text-gray-600 mb-5 max-w-3xl">
+                    Calculated using conservative base point floors (no inflated travel valuations), published category caps,
+                    foreign transaction fees, and ongoing annual fees. Year 1 adds the current advertised welcome bonus and any
+                    first-year fee waiver.
+                </p>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full text-sm text-left">
+                        <thead>
+                            <tr class="border-b-2 border-gray-200 text-gray-500">
+                                <th scope="col" class="py-2.5 pr-4 font-semibold">Budget scenario</th>
+                                <th scope="col" class="py-2.5 px-3 font-semibold text-right">
+                                    {matchup.shortA} (Ongoing)
+                                </th>
+                                <th scope="col" class="py-2.5 px-3 font-semibold text-right">
+                                    {matchup.shortB} (Ongoing)
+                                </th>
+                                <th scope="col" class="py-2.5 px-3 font-semibold text-right">
+                                    {matchup.shortA} (Year 1)
+                                </th>
+                                <th scope="col" class="py-2.5 pl-3 font-semibold text-right">
+                                    {matchup.shortB} (Year 1)
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            {built.scenarios.map((sc) => {
+                                const ongoingWinA = sc.ongoingA.netValue > sc.ongoingB.netValue + 2;
+                                const ongoingWinB = sc.ongoingB.netValue > sc.ongoingA.netValue + 2;
+                                const y1WinA = sc.year1A.netValue > sc.year1B.netValue + 2;
+                                const y1WinB = sc.year1B.netValue > sc.year1A.netValue + 2;
+                                return (
+                                    <tr>
+                                        <th scope="row" class="py-3 pr-4 font-medium text-gray-900">
+                                            {sc.label}
+                                            <span class="block text-xs font-normal text-gray-500">
+                                                {sc.monthlyLabel}
+                                            </span>
+                                        </th>
+                                        <td
+                                            class={`py-3 px-3 text-right ${
+                                                ongoingWinA ? 'font-bold text-green-700 bg-green-50/60' : 'text-gray-700'
+                                            }`}
+                                        >
+                                            {fmtCad(sc.ongoingA.netValue, true)}
+                                        </td>
+                                        <td
+                                            class={`py-3 px-3 text-right ${
+                                                ongoingWinB ? 'font-bold text-green-700 bg-green-50/60' : 'text-gray-700'
+                                            }`}
+                                        >
+                                            {fmtCad(sc.ongoingB.netValue, true)}
+                                        </td>
+                                        <td
+                                            class={`py-3 px-3 text-right ${
+                                                y1WinA ? 'font-bold text-green-700 bg-green-50/60' : 'text-gray-700'
+                                            }`}
+                                        >
+                                            {fmtCad(sc.year1A.netValue, true)}
+                                        </td>
+                                        <td
+                                            class={`py-3 pl-3 text-right ${
+                                                y1WinB ? 'font-bold text-green-700 bg-green-50/60' : 'text-gray-700'
+                                            }`}
+                                        >
+                                            {fmtCad(sc.year1B.netValue, true)}
+                                        </td>
+                                    </tr>
+                                );
+                            })}
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        )}
+
+        {/* Interactive Spend Calculator Widget */}
+        {built.hasRewardsMath && (
+            <CompareSpendWidget
+                client:load
+                cardA={cardA}
+                cardB={cardB}
+                shortA={matchup.shortA}
+                shortB={matchup.shortB}
+            />
+        )}
+
+        {/* Head-to-Head Video Embed (if a synced YouTube video covers both cards) */}
+        {videos.length > 0 && (
+            <section class="mb-8 space-y-6" aria-label="Head-to-head comparison video">
+                {videos.map((video) => {
+                    const duration = formatDuration(video.duration);
+                    return (
+                        <article class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8">
+                            <h2 class="text-2xl font-bold text-gray-900 mb-2">Watch: {video.title}</h2>
+                            <p class="text-gray-600 mb-5">{video.description}</p>
+                            <div class="relative w-full aspect-video overflow-hidden rounded-xl bg-gray-900">
+                                <a
+                                    href={youtubeWatchUrl(video.videoId)}
+                                    class="group absolute inset-0 block focus:outline-none focus-visible:ring-4 focus-visible:ring-red-500"
+                                    data-yt-play
+                                    data-video-id={video.videoId}
+                                    data-title={video.title}
+                                    aria-label={`Play video: ${video.title}`}
+                                >
+                                    <img
+                                        src={`https://i.ytimg.com/vi/${video.videoId}/maxresdefault.jpg`}
+                                        alt=""
+                                        width="1280"
+                                        height="720"
+                                        loading="lazy"
+                                        decoding="async"
+                                        class="absolute inset-0 w-full h-full object-cover"
+                                        onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.src.replace('maxresdefault','hqdefault');}else{this.style.visibility='hidden';}"
+                                    />
+                                    <span class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
+                                    <span class="absolute inset-0 flex items-center justify-center">
+                                        <svg class="w-[68px] h-12 drop-shadow-lg" viewBox="0 0 68 48" aria-hidden="true">
+                                            <path
+                                                class="fill-[#212121] opacity-80 group-hover:fill-red-600 group-hover:opacity-100 transition"
+                                                d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z"
+                                            />
+                                            <path fill="#fff" d="M45 24 27 14v20" />
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
+                            <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-sm">
+                                <p class="text-gray-500">
+                                    {duration ? `Duration: ${duration} · ` : ''}Confirm current rates and welcome offers in the table above.
+                                </p>
+                                <a
+                                    href={youtubeWatchUrl(video.videoId)}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="font-semibold text-red-600 hover:text-red-700 underline underline-offset-2"
+                                >
+                                    Watch on YouTube
+                                </a>
+                            </div>
+                        </article>
+                    );
+                })}
+            </section>
+        )}
+
+        {/* Key Features & Insurance Breakdown */}
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8" aria-label="Published features and insurance">
+            {[
+                { card: cardA, short: matchup.shortA },
+                { card: cardB, short: matchup.shortB },
+            ].map(({ card, short }) => (
+                <div class="bg-white rounded-2xl shadow-md border border-gray-200 p-6">
+                    <h2 class="text-xl font-bold text-gray-900 mb-3">{short} highlights</h2>
+                    {card.features && (
+                        <div class="mb-4">
+                            <h3 class="text-xs font-semibold uppercase tracking-wide text-gray-500 mb-1">
+                                Earn rates &amp; features
+                            </h3>
+                            <p class="text-sm text-gray-700 leading-relaxed">{card.features}</p>
+                        </div>
+                    )}
+                    {card.insurance && (
+                        <div class="mb-4">
+                            <h3 class="text-xs font-semibold uppercase tracking-wide text-gray-500 mb-1">
+                                Insurance coverage
+                            </h3>
+                            <p class="text-sm text-gray-700 leading-relaxed line-clamp-5">{card.insurance}</p>
+                        </div>
+                    )}
+                    <a
+                        href={`/card/${card.slug}/`}
+                        class="inline-block text-sm font-semibold text-red-600 hover:text-red-700 underline underline-offset-2"
+                    >
+                        Read our full {card.creditCardName} review →
+                    </a>
+                </div>
+            ))}
+        </section>
+
+        {/* FAQ */}
+        <section class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8" aria-labelledby="compare-faq-heading">
+            <h2 id="compare-faq-heading" class="text-2xl font-bold text-gray-900 mb-5">
+                Frequently asked questions
+            </h2>
+            <div class="divide-y divide-gray-100">
+                {built.faqs.map((faq) => (
+                    <div class="py-4 first:pt-0 last:pb-0">
+                        <h3 class="text-base font-semibold text-gray-900 mb-1.5">{faq.question}</h3>
+                        <p class="text-sm text-gray-700 leading-relaxed">{faq.answer}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        {/* Related Comparisons */}
+        {relatedMatchups.length > 0 && (
+            <section class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8" aria-labelledby="related-matchups-heading">
+                <h2 id="related-matchups-heading" class="text-xl font-bold text-gray-900 mb-4">
+                    Related Canadian card comparisons
+                </h2>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                    {relatedMatchups.map((rel) => (
+                        <li>
+                            <a
+                                href={`/compare/${rel.slug}/`}
+                                class="block rounded-xl border border-gray-200 hover:border-red-500 hover:bg-red-50/40 p-3.5 transition-colors"
+                            >
+                                <span class="block font-semibold text-sm text-gray-900">
+                                    {rel.shortA} vs {rel.shortB}
+                                </span>
+                                <span class="block text-xs text-gray-500 mt-0.5">{rel.category}</span>
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+                <p class="mt-4 text-sm">
+                    <a href="/compare/" class="text-red-600 hover:text-red-700 font-semibold underline underline-offset-2">
+                        Browse all {CURATED_MATCHUPS.length} head-to-head comparisons →
+                    </a>
+                </p>
+            </section>
+        )}
+
+        <PlaybookCTA placement={`compare-${matchup.slug}`} variant="compact" />
+
+        <aside class="text-xs text-gray-500 leading-relaxed mt-6 mb-10">
+            <p>
+                This comparison is for general information only and is not financial advice or an approval guarantee.
+                Credit card fees, earn rates, welcome offers, and eligibility rules change — confirm current terms on{' '}
+                {cardA.issuer} and {cardB.issuer}&apos;s official pages before applying.
+            </p>
+        </aside>
+
+        <section>
+            <h2 class="text-lg font-semibold text-gray-900 mb-4">More ways to browse</h2>
+            <HubLinks showIssuers />
+        </section>
+
+        <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+        {videos.length > 0 && (
+            <script is:inline>
+                document.addEventListener('click', function (e) {
+                    var a = e.target && e.target.closest ? e.target.closest('[data-yt-play]') : null;
+                    if (!a || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+                    e.preventDefault();
+                    var f = document.createElement('iframe');
+                    f.src = 'https://www.youtube-nocookie.com/embed/' + a.getAttribute('data-video-id') + '?autoplay=1&rel=0';
+                    f.title = a.getAttribute('data-title') || 'YouTube video';
+                    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                    f.allowFullscreen = true;
+                    f.referrerPolicy = 'strict-origin-when-cross-origin';
+                    f.className = 'absolute inset-0 w-full h-full border-0';
+                    a.replaceWith(f);
+                });
+            </script>
+        )}
+    </div>
+</BaseLayout>

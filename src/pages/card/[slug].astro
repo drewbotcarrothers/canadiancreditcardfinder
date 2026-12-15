@@ -18,6 +18,7 @@ import { renderMarkdownParagraphs } from '../../lib/inlineMarkdown';
 import { buildCardProductJsonLd } from '../../lib/productSchema';
 import { getGuides } from '../../lib/guides';
 import { getRelatedGuidesForCard } from '../../lib/cardGuides';
+import { getMatchupsForCard } from '../../lib/comparisons';
 import type { CreditCard } from '../../lib/types';
 
 export async function getStaticPaths() {
@@ -47,6 +48,7 @@ const issuerSiblings = issuerHub
     : [];
 const cardGuides = getRelatedGuidesForCard(card, await getGuides());
 const memberHubs = HUBS.filter((hub) => filterCardsForHub(allCards, hub.slug).some((c) => c.slug === card.slug));
+const cardMatchups = getMatchupsForCard(card.slug);
 const imageSrc = cardImageSrc(card.imageFile);
 const heading = review?.h1 ?? card.creditCardName;
 const SITE_SUFFIX = ' | Canadian Credit Card Finder';
@@ -408,9 +410,28 @@ const jsonLd = [productJsonLd, articleJsonLd, faqJsonLd].filter(Boolean);
             </section>
         )}
 
-        {(issuerSiblings.length > 0 || memberHubs.length > 0) && (
+        {(cardMatchups.length > 0 || issuerSiblings.length > 0 || memberHubs.length > 0) && (
             <section class="mt-8 bg-white rounded-2xl shadow-md p-6 lg:p-8" aria-labelledby="more-cards-heading">
                 <h2 id="more-cards-heading" class="text-xl font-bold text-gray-900 mb-4">Keep comparing</h2>
+                {cardMatchups.length > 0 && (
+                    <div class="mb-5">
+                        <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-2">
+                            Head-to-head comparisons
+                        </h3>
+                        <ul class="flex flex-wrap gap-2">
+                            {cardMatchups.map((matchup) => (
+                                <li>
+                                    <a
+                                        href={`/compare/${matchup.slug}/`}
+                                        class="inline-block rounded-full border border-red-200 bg-red-50/50 px-3 py-1 text-sm font-medium text-red-700 hover:border-red-400 hover:bg-red-50 transition-colors"
+                                    >
+                                        {matchup.shortA} vs {matchup.shortB}
+                                    </a>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                )}
                 {memberHubs.length > 0 && (
                     <div class="mb-4">
                         <h3 class="text-sm font-semibold text-gray-500 uppercase tracking-wide mb-2">Featured in</h3>

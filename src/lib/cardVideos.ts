@@ -28,6 +28,13 @@ export function getVideosForCard(slug: string, max = MAX_VIDEOS_PER_CARD): CardV
         .slice(0, max);
 }
 
+/** Videos that cover both cards in a head-to-head comparison, newest first. */
+export function getHeadToHeadVideos(slugA: string, slugB: string): CardVideo[] {
+    return ALL_VIDEOS.filter(
+        (video) => video.cards.includes(slugA) && video.cards.includes(slugB),
+    ).sort((a, b) => Date.parse(b.publishAt) - Date.parse(a.publishAt));
+}
+
 export function youtubeThumbnail(videoId: string): string {
     return `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
 }
