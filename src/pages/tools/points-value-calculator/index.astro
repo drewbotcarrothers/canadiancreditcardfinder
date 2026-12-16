@@ -9,7 +9,12 @@ import { authorJsonLd, publisherJsonLd } from '../../../lib/author';
 import { OFFERS_CHANGE_NOTE } from '../../../lib/cardIndex';
 import { formatDisplayDate, formatIsoDate, lastModified, latestDate } from '../../../lib/contentDates';
 import { getGuides } from '../../../lib/guides';
-import { POINT_PROGRAMS, POINTS_GUIDE_PATH, formatCentsPerPoint } from '../../../lib/pointValues';
+import {
+    CALCULATOR_POINT_PROGRAMS,
+    POINTS_GUIDE_PATH,
+    formatCentsPerPoint,
+    pointsValueCad,
+} from '../../../lib/pointValues';
 
 const guides = await getGuides();
 const pointsGuide = guides.find((guide) => guide.id === 'credit-card-points-value-canada');
@@ -17,13 +22,14 @@ if (!pointsGuide) throw new Error('Missing credit-card-points-value-canada guide
 const asOf =
     latestDate(
         lastModified('src/content/guides/credit-card-points-value-canada.md'),
+        lastModified('src/lib/pointValues.ts'),
         pointsGuide.data.updatedAt,
     ) ?? pointsGuide.data.publishedAt;
 
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const title = 'Credit Card Points Value Calculator (Canada) | Canadian Credit Card Finder';
+const title = 'Canadian Points Value Calculator (2027) — Aeroplan & More';
 const description =
-    'Estimate the Canadian-dollar value of a points balance using the cents-per-point floors published in our points value guide: Amex Membership Rewards, RBC Avion, Scene+, TD Rewards, BMO Rewards and PC Optimum.';
+    'Convert Canadian credit card points to CAD: Aeroplan, Amex Membership Rewards, CIBC Aventura, RBC Avion, WestJet points, Marriott Bonvoy, Scene+, TD Rewards, BMO Rewards & PC Optimum — plus a flight/hotel cents-per-point checker.';
 
 const pageUpdated = latestDate(
     lastModified('src/pages/tools/points-value-calculator/index.astro'),
@@ -31,10 +37,42 @@ const pageUpdated = latestDate(
     asOf,
 );
 
-const jsonLd = {
+const fixedPrograms = CALCULATOR_POINT_PROGRAMS.filter((p) => p.kind === 'fixed');
+const variablePrograms = CALCULATOR_POINT_PROGRAMS.filter((p) => p.kind === 'variable');
+
+const QUICK_BALANCES = [10000, 25000, 50000, 100000] as const;
+
+function formatWholeCad(amount: number): string {
+    return `$${Math.round(amount).toLocaleString('en-CA')}`;
+}
+
+const faqs = [
+    {
+        question: 'How much are Aeroplan points worth in Canada?',
+        answer: 'Aeroplan has no fixed redemption value because Air Canada flights use dynamic pricing. A conservative baseline is 1.0¢ per point ($500 for 50,000 points), while typical flight redemptions often land around 1.8¢ to 2.2¢+ per point ($900 to $1,100+ for 50,000 points). Gift cards and merchandise usually yield less than 1¢ per point.',
+    },
+    {
+        question: 'How much are CIBC Aventura points worth?',
+        answer: 'CIBC Aventura points are worth about 1.0¢ per point on flexible travel through the CIBC Rewards Centre ($500 for 50,000 points), and can stretch to roughly 1.3¢–1.8¢+ per point when booked through the Aventura Airline Rewards Chart near the regional base-fare cap.',
+    },
+    {
+        question: 'How much are WestJet points worth?',
+        answer: 'WestJet points have a straightforward baseline value of 1.0¢ per point (100 WestJet points = $1 CAD toward eligible WestJet flights and WestJet Vacations), so 50,000 WestJet points equal $500 CAD off travel. Select Member Exclusive fares can occasionally push value slightly higher.',
+    },
+    {
+        question: 'How much are Marriott Bonvoy points worth in CAD?',
+        answer: 'Marriott Bonvoy uses dynamic hotel award pricing rather than a fixed cash rate. Typical Canadian redemptions average around 0.7¢ to 1.0¢ CAD per point ($350 to $500 for 50,000 points), with higher value on 5-night award stays (Stay for 5, Pay for 4) and peak-rate properties.',
+    },
+    {
+        question: 'How do I check if a specific flight or hotel points booking is a good deal?',
+        answer: 'Use the formula (Cash price you would actually pay − cash taxes and fees still owed) ÷ points required × 100. Switch to the "Check a Redemption (¢/pt)" tab in the calculator above to compare any real booking against your program’s baseline.',
+    },
+];
+
+const webAppJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
-    name: 'Credit card points value calculator',
+    name: 'Canadian credit card points value calculator',
     description,
     url: canonical,
     applicationCategory: 'FinanceApplication',
@@ -50,7 +88,20 @@ const jsonLd = {
     dateModified: asOf.toISOString(),
 };
 
-const thClass = 'py-2 pr-4 font-semibold text-gray-500';
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+        },
+    })),
+};
+
+const thClass = 'py-2.5 pr-4 font-semibold text-gray-500 text-xs uppercase tracking-wider';
 const tdClass = 'py-3 pr-4 align-top text-gray-900';
 ---
 
@@ -68,14 +119,17 @@ const tdClass = 'py-3 pr-4 align-top text-gray-900';
 
         <header class="mb-8 max-w-3xl">
             <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-                Credit card points value calculator
+                Canadian credit card points value calculator (2027)
             </h1>
             <p class="text-lg text-gray-600 leading-relaxed mb-4">
-                Pick a program and a point balance. The estimate uses the cents-per-point floors in{' '}
-                <a href={POINTS_GUIDE_PATH} class="text-red-600 hover:text-red-700 font-medium">
+                Convert a points balance to Canadian dollars across 10 major programs — including{' '}
+                <strong>Aeroplan</strong>, <strong>CIBC Aventura</strong>, <strong>WestJet points</strong>,{' '}
+                <strong>Marriott Bonvoy</strong>, Amex Membership Rewards, RBC Avion, Scene+, TD Rewards,
+                BMO Rewards and PC Optimum — or check the exact cents per point on a real flight or hotel quote.
+                See our companion guide,{' '}
+                <a href={POINTS_GUIDE_PATH} class="text-red-600 hover:text-red-700 font-medium underline underline-offset-2">
                     How much are credit card points worth in Canada?
-                </a>{' '}
-                The math runs in your browser.
+                </a>
             </p>
             <AsOf date={asOf} class="mb-2" />
             <Byline updated={pageUpdated} class="mb-3" />
@@ -83,37 +137,60 @@ const tdClass = 'py-3 pr-4 align-top text-gray-900';
         </header>
 
         <section class="mb-8" aria-labelledby="data-tools-heading">
-            <h2 id="data-tools-heading" class="text-sm font-semibold text-gray-900 mb-3">Data & tools</h2>
+            <h2 id="data-tools-heading" class="text-sm font-semibold text-gray-900 mb-3">Data &amp; tools</h2>
             <DataToolsLinks current="calculator" />
         </section>
 
+        <!-- Primary Interactive Calculator -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8"
+            aria-labelledby="calculator-heading"
+        >
+            <h2 id="calculator-heading" class="text-2xl font-bold text-gray-900 mb-4">
+                Calculate your points value
+            </h2>
+            <PointsValueCalculator client:load />
+        </section>
+
+        <!-- Program Valuation Tables -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
-            <section class="bg-white rounded-2xl shadow-md p-6 lg:p-8" aria-labelledby="rates-heading">
-                <h2 id="rates-heading" class="text-2xl font-bold text-gray-900 mb-2">Published rates</h2>
-                <p class="text-gray-600 mb-4">
-                    These are the fixed floors from the guide, as of{' '}
-                    <time datetime={formatIsoDate(asOf)}>{formatDisplayDate(asOf)}</time>.
-                    The guide does not assign a fixed cents-per-point rate to Aeroplan, CIBC Aventura or
-                    Air Miles, so those programs are left out.
+            <section
+                class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8"
+                aria-labelledby="variable-rates-heading"
+            >
+                <h2 id="variable-rates-heading" class="text-2xl font-bold text-gray-900 mb-2">
+                    Variable airline &amp; hotel programs
+                </h2>
+                <p class="text-sm text-gray-600 mb-4">
+                    These currencies do not have a single fixed cash rate — value depends on the flight or
+                    hotel you book. Use the conservative floor to stay grounded, or switch scenarios above
+                    to model typical travel redemptions.
                 </p>
                 <div class="overflow-x-auto">
                     <table class="min-w-full text-sm text-left">
                         <thead>
                             <tr class="border-b border-gray-200">
                                 <th scope="col" class={thClass}>Program</th>
-                                <th scope="col" class={thClass}>Published rate</th>
-                                <th scope="col" class={thClass}>Cents per point</th>
+                                <th scope="col" class={thClass}>How it prices</th>
+                                <th scope="col" class={thClass}>Typical range</th>
                             </tr>
                         </thead>
                         <tbody>
                             {
-                                POINT_PROGRAMS.map((program) => (
+                                variablePrograms.map((program) => (
                                     <tr class="border-b border-gray-100">
-                                        <th scope="row" class={`${tdClass} font-medium`}>
-                                            {program.name}
+                                        <th scope="row" class={`${tdClass} font-semibold whitespace-nowrap`}>
+                                            <a
+                                                href={program.topCardHref}
+                                                class="text-gray-900 hover:text-red-600 transition-colors"
+                                            >
+                                                {program.name}
+                                            </a>
                                         </th>
-                                        <td class={tdClass}>{program.basis}</td>
-                                        <td class={tdClass}>{formatCentsPerPoint(program.centsPerPoint)}</td>
+                                        <td class={`${tdClass} text-gray-600`}>{program.basis}</td>
+                                        <td class={`${tdClass} font-semibold whitespace-nowrap`}>
+                                            {program.rangeDisplay}
+                                        </td>
                                     </tr>
                                 ))
                             }
@@ -122,22 +199,158 @@ const tdClass = 'py-3 pr-4 align-top text-gray-900';
                 </div>
             </section>
 
-            <section class="bg-white rounded-2xl shadow-md p-6 lg:p-8" aria-labelledby="calculator-heading">
-                <h2 id="calculator-heading" class="text-2xl font-bold text-gray-900 mb-4">Calculator</h2>
-                <PointsValueCalculator client:load />
+            <section
+                class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8"
+                aria-labelledby="fixed-rates-heading"
+            >
+                <h2 id="fixed-rates-heading" class="text-2xl font-bold text-gray-900 mb-2">
+                    Fixed-floor &amp; flexible bank programs
+                </h2>
+                <p class="text-sm text-gray-600 mb-4">
+                    Published baseline redemption rates as of{' '}
+                    <time datetime={formatIsoDate(asOf)}>{formatDisplayDate(asOf)}</time>. Transferable
+                    currencies (Amex MR and RBC Avion) also have higher flight-transfer scenarios built into
+                    the calculator.
+                </p>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full text-sm text-left">
+                        <thead>
+                            <tr class="border-b border-gray-200">
+                                <th scope="col" class={thClass}>Program</th>
+                                <th scope="col" class={thClass}>Published baseline</th>
+                                <th scope="col" class={thClass}>Value</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {
+                                fixedPrograms.map((program) => (
+                                    <tr class="border-b border-gray-100">
+                                        <th scope="row" class={`${tdClass} font-semibold whitespace-nowrap`}>
+                                            <a
+                                                href={program.topCardHref}
+                                                class="text-gray-900 hover:text-red-600 transition-colors"
+                                            >
+                                                {program.name}
+                                            </a>
+                                        </th>
+                                        <td class={`${tdClass} text-gray-600`}>{program.basis}</td>
+                                        <td class={`${tdClass} font-semibold whitespace-nowrap`}>
+                                            {formatCentsPerPoint(program.floorCents)}
+                                        </td>
+                                    </tr>
+                                ))
+                            }
+                        </tbody>
+                    </table>
+                </div>
             </section>
         </div>
 
+        <!-- Quick Reference Conversion Table (10k - 100k points) -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8"
+            aria-labelledby="conversion-table-heading"
+        >
+            <h2 id="conversion-table-heading" class="text-2xl font-bold text-gray-900 mb-2">
+                Quick chart: What 10,000 to 100,000 points are worth in Canada
+            </h2>
+            <p class="text-sm text-gray-600 mb-5">
+                Fixed-rate currencies show their published redemption value. Variable and transferable
+                programs show the range from conservative floor to strong travel redemptions.
+            </p>
+            <div class="overflow-x-auto">
+                <table class="min-w-full text-sm text-left">
+                    <thead>
+                        <tr class="border-b border-gray-200">
+                            <th scope="col" class={thClass}>Program</th>
+                            {
+                                QUICK_BALANCES.map((pts) => (
+                                    <th scope="col" class={`${thClass} text-right`}>
+                                        {pts.toLocaleString('en-CA')} pts
+                                    </th>
+                                ))
+                            }
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {
+                            CALCULATOR_POINT_PROGRAMS.map((program) => {
+                                const showRange = program.highCents > program.floorCents + 1e-6;
+                                return (
+                                    <tr class="border-b border-gray-100">
+                                        <th scope="row" class={`${tdClass} font-semibold whitespace-nowrap`}>
+                                            {program.name}
+                                        </th>
+                                        {QUICK_BALANCES.map((pts) => {
+                                            const low = pointsValueCad(pts, program.floorCents);
+                                            const high = pointsValueCad(pts, program.highCents);
+                                            return (
+                                                <td class={`${tdClass} text-right whitespace-nowrap`}>
+                                                    {showRange
+                                                        ? `${formatWholeCad(low)} – ${formatWholeCad(high)}`
+                                                        : formatWholeCad(low)}
+                                                </td>
+                                            );
+                                        })}
+                                    </tr>
+                                );
+                            })
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Spend Calculator Cross-Link Banner -->
+        <section class="rounded-2xl bg-gray-900 text-white p-6 lg:p-8 mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+                <h2 class="text-xl lg:text-2xl font-bold">
+                    Want to see which card earns the most dollars on your monthly spend?
+                </h2>
+                <p class="text-sm text-gray-300 mt-1 max-w-2xl">
+                    Plug your groceries, dining, gas, recurring bills, and travel into our Spend Calculator
+                    to compare 100+ Canadian cards after annual fees and FX charges — with customizable point
+                    valuations.
+                </p>
+            </div>
+            <a
+                href="/finder/?mode=calculator"
+                class="inline-flex items-center justify-center rounded-lg bg-red-600 hover:bg-red-700 px-5 py-3 text-sm font-semibold text-white transition-colors shrink-0"
+            >
+                Open Spend Calculator →
+            </a>
+        </section>
+
+        <!-- FAQs -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8"
+            aria-labelledby="points-faq-heading"
+        >
+            <h2 id="points-faq-heading" class="text-2xl font-bold text-gray-900 mb-5">
+                Frequently asked questions
+            </h2>
+            <div class="divide-y divide-gray-100">
+                {
+                    faqs.map((faq) => (
+                        <div class="py-4 first:pt-0 last:pb-0">
+                            <h3 class="text-base font-bold text-gray-900 mb-1.5">{faq.question}</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+                        </div>
+                    ))
+                }
+            </div>
+        </section>
+
         <aside class="bg-gray-50 border border-gray-200 rounded-xl p-5 mb-8 max-w-3xl">
             <p class="text-sm text-gray-600 leading-relaxed">
-                <strong class="text-gray-800">How to read the estimate.</strong>{' '}
-                Value is the point balance times the guide's cents per point, shown in Canadian dollars.
-                A fixed floor is what you get from the published redemption, such as a statement credit or
-                travel booked at the program's rate. It is not a promise that a flight reward will be worth
-                more. {OFFERS_CHANGE_NOTE}
+                <strong class="text-gray-800">How to read these estimates.</strong>{' '}
+                Value is your point balance multiplied by the selected cents per point, shown in Canadian
+                dollars. Fixed floors reflect published statement-credit or portal travel rates. Variable
+                ranges for Aeroplan, CIBC Aventura, and Marriott Bonvoy illustrate common travel redemptions
+                and are not guaranteed on every flight or hotel night. {OFFERS_CHANGE_NOTE}
             </p>
         </aside>
 
-        <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+        <script type="application/ld+json" set:html={JSON.stringify([webAppJsonLd, faqJsonLd])} />
     </div>
 </BaseLayout>

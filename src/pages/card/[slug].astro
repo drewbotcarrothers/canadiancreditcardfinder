@@ -5,6 +5,7 @@ import AddToCompareButton from '../../components/AddToCompareButton';
 import CardGrid from '../../components/CardGrid';
 import CardReview from '../../components/CardReview.astro';
 import CardVideos from '../../components/CardVideos.astro';
+import CardWorthCalculator from '../../components/CardWorthCalculator';
 import RelatedGuide from '../../components/RelatedGuide.astro';
 import Byline from '../../components/Byline.astro';
 import { authorJsonLd, publisherJsonLd } from '../../lib/author';
@@ -185,7 +186,7 @@ const jsonLd = [productJsonLd, articleJsonLd, faqJsonLd].filter(Boolean);
                         />
                     )}
 
-                    <div class="flex flex-col sm:flex-row gap-4">
+                    <div class="flex flex-wrap gap-3 items-center">
                         <a
                             href={card.productLink}
                             target="_blank"
@@ -195,6 +196,12 @@ const jsonLd = [productJsonLd, articleJsonLd, faqJsonLd].filter(Boolean);
                             Apply Now
                         </a>
                         <AddToCompareButton client:load slug={card.slug} />
+                        <a
+                            href="#worth-it-calculator"
+                            class="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white hover:bg-gray-50 text-gray-700 hover:text-red-600 py-3 px-4 text-sm font-semibold transition-colors"
+                        >
+                            Is it worth it? ↓
+                        </a>
                     </div>
                 </div>
             </div>
@@ -319,6 +326,8 @@ const jsonLd = [productJsonLd, articleJsonLd, faqJsonLd].filter(Boolean);
                 )}
             </section>
         )}
+
+        <CardWorthCalculator client:visible card={card} />
 
         {card.insurance && (
             <section class="bg-white rounded-2xl shadow-md p-6 lg:p-8 mb-8">
