@@ -10,6 +10,15 @@ export const HUB_SLUGS = [
     'low-interest',
     'us-dollar',
     'premium',
+    'aeroplan',
+    'scene-plus',
+    'airport-lounge',
+    'dining',
+    'gas',
+    'costco',
+    'first-year-free',
+    'balance-transfer',
+    'travel-insurance',
 ] as const;
 
 export type HubSlug = (typeof HUB_SLUGS)[number];
@@ -257,6 +266,315 @@ export const HUBS: HubDefinition[] = [
         navLabel: 'Premium',
         teaser: 'Higher-fee Infinite Privilege, World Elite, and Platinum cards',
     },
+    {
+        slug: 'aeroplan',
+        title: 'Best Aeroplan Credit Cards in Canada (2027), Compared',
+        h1: 'Best Aeroplan Credit Cards in Canada (2027)',
+        description:
+            'Compare the best Aeroplan credit cards in Canada for 2027 across TD, CIBC, and American Express: free checked bags, Maple Leaf Lounges, welcome bonuses & annual fees.',
+        intro:
+            'Aeroplan credit cards are issued in Canada by TD, CIBC, and American Express across three tiers: entry cards (under $100 or $0), core mid-tier travel cards (around $139–$150), and premium metal cards ($599) with Maple Leaf Lounge access. The right pick depends on how often you fly Air Canada, whether you check a bag, and whether you also want everyday grocery or dining multipliers.',
+        navLabel: 'Aeroplan',
+        teaser: 'Air Canada & Star Alliance points, checked bags & lounges',
+        guideNote:
+            'New to Aeroplan? Read [Aeroplan for beginners in Canada](/guides/aeroplan-for-beginners-canada/) or plug your balance into our [points value calculator](/tools/points-value-calculator/?program=aeroplan).',
+        analysis: [
+            {
+                heading: 'The three Aeroplan card tiers explained',
+                body: 'Entry-level cards like the [CIBC Aeroplan Visa Card](/card/cibc-aeroplan-visa-card/) ($0) and [TD Aeroplan Visa Platinum](/card/td-aeroplan-visa-platinum-credit-card/) ($89) keep your points from expiring and unlock preferred flight pricing, but skip the free checked bag. Core cards — [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), [CIBC Aeroplan Visa Infinite](/card/cibc-aeroplan-visa-infinite-card/), and the [American Express Aeroplan Card](/card/american-express-aeroplan-card/) — add a free first checked bag on Air Canada flights for you and up to eight companions on the same booking. Premium $599 cards (Visa Infinite Privilege and Amex Aeroplan Reserve) layer in Maple Leaf Lounge access, priority boarding, and a Worldwide Companion Pass after $25,000 in annual spend.',
+            },
+            {
+                heading: 'Don’t overlook Amex Membership Rewards as an Aeroplan earner',
+                body: 'If most of your spending is groceries and dining rather than Air Canada tickets, the [American Express Cobalt Card](/card/american-express-cobalt-card/) earns 5 Membership Rewards points per dollar on eats and drinks in Canada and transfers 1:1 to Aeroplan. Many Canadian travellers pair Cobalt for everyday earning with a mid-tier TD or CIBC Aeroplan Visa for the free checked bag and Visa backup where Amex isn’t accepted. Compare them side by side on [Amex Cobalt vs TD Aeroplan Visa Infinite](/compare/amex-cobalt-vs-td-aeroplan-visa-infinite/).',
+            },
+            {
+                heading: 'Pitfalls to watch before applying',
+                body: 'Welcome bonuses on Aeroplan cards are often split into stages (first purchase, 90–180 day spend target, and an anniversary bonus after 12 months). Cancel before the second-year annual fee posts and you forfeit the final slice. Also remember that Aeroplan flight pricing is dynamic: check real flight costs with our [points value calculator](/tools/points-value-calculator/?program=aeroplan) before paying a $599 fee.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Which Aeroplan credit card is best for most Canadians?',
+                answer: 'For households that fly Air Canada at least twice a year with checked bags, a core Visa Infinite card like the [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) or [CIBC Aeroplan Visa Infinite](/card/cibc-aeroplan-visa-infinite-card/) usually hits the sweet spot between annual fee, travel insurance, and checked-bag savings. Pair it with [Amex Cobalt](/card/american-express-cobalt-card/) if you want faster points earning on groceries and restaurants.',
+            },
+            {
+                question: 'Do Aeroplan points expire if I hold an Aeroplan credit card?',
+                answer: 'Aeroplan points normally expire after 18 months of account inactivity, but holding any primary Aeroplan cobranded credit card from TD, CIBC, or American Express keeps your points from expiring while the card remains open and in good standing.',
+            },
+            {
+                question: 'Is a $599 Aeroplan Reserve or Infinite Privilege card worth it?',
+                answer: 'Only if you fly Air Canada frequently enough to use Maple Leaf Lounges, priority airport services, and the $25,000-spend Worldwide Companion Pass. If you fly once or twice a year, a $139 core card gives you the same free checked bag for roughly $460 less per year.',
+            },
+        ],
+    },
+    {
+        slug: 'scene-plus',
+        title: 'Best Scene+ Credit Cards in Canada (2027), Compared',
+        h1: 'Best Scene+ Credit Cards in Canada (2027)',
+        description:
+            'Compare every Scotiabank Scene+ credit card in Canada for 2027: earn rates at Sobeys & FreshCo, no-FX travel options, annual fees, and full reviews.',
+        intro:
+            'Scene+ is one of the simplest rewards currencies in Canada: 100 points equal $1 on travel (including Apply Points to Travel on any booking made in the past 12 months) and 1,000 points equal $10 at Sobeys, Safeway, FreshCo, Foodland, and Cineplex. Because Scotiabank issues the entire Scene+ card lineup, picking the right card comes down to your grocery store, foreign travel spend, and fee tolerance.',
+        navLabel: 'Scene+',
+        teaser: 'Simple 1¢ points for travel, Sobeys/FreshCo & Cineplex',
+        guideNote:
+            'Want the full breakdown of redemption rates and partners? Read [Scene+ explained](/guides/scene-plus-explained/) or compare [Aeroplan vs Scene+](/guides/aeroplan-vs-scene-plus-canada/).',
+        analysis: [
+            {
+                heading: 'Gold Amex vs Passport Visa Infinite: the two standouts',
+                body: 'The [Scotiabank Gold American Express Card](/card/scotiabank-gold-american-express-card/) is the everyday earning powerhouse: 6x Scene+ at Sobeys-family grocers, 5x on other eligible groceries, dining, and entertainment, plus 0% foreign transaction fees. The [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) trades those high grocery multipliers for Visa acceptance worldwide, 0% FX fees, and six complimentary airport lounge passes per year. See our full head-to-head on [Scotiabank Passport Visa Infinite vs Scotiabank Gold Amex](/compare/scotiabank-passport-visa-infinite-vs-scotiabank-gold-amex/).',
+            },
+            {
+                heading: 'No-fee and student Scene+ options',
+                body: 'If you want $0 annual fee, the [Scotiabank Scene+ Visa Card](/card/scotiabank-scene-visa-card/) and [Scotiabank American Express Card](/card/scotiabank-american-express-card/) (plus their student versions) earn Scene+ points on everyday purchases with no yearly commitment. They earn less than the Gold Amex, but pair nicely if you shop at Sobeys or FreshCo and want a simple backup card.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'How much are Scene+ points worth in Canada?',
+                answer: 'Scene+ points are worth a flat 1 cent per point (100 points = $1) on Scene+ Travel, Apply Points to Travel, and in 1,000-point ($10) increments at Sobeys, Safeway, FreshCo, Foodland, IGA, and Cineplex. Check any balance with our [points value calculator](/tools/points-value-calculator/?program=scene-plus).',
+            },
+            {
+                question: 'Which Scene+ card has no foreign transaction fees?',
+                answer: 'The [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/), [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), [Scotiabank Passport Visa Infinite Privilege](/card/scotiabank-passport-visa-infinite-privilege-card/), and [Scotiabank Platinum American Express](/card/scotiabank-platinum-american-express-card/) all waive the standard 2.5% foreign transaction fee.',
+            },
+        ],
+    },
+    {
+        slug: 'airport-lounge',
+        title: 'Best Airport Lounge Credit Cards in Canada (2027)',
+        h1: 'Best Airport Lounge Credit Cards in Canada (2027)',
+        description:
+            'Compare Canadian credit cards with airport lounge access in 2027: unlimited Maple Leaf & Centurion Lounges, Visa Airport Companion passes, and fees weighed against visits.',
+        intro:
+            'Airport lounge access in Canada splits cleanly into two tiers: mid-fee travel cards ($139–$250) that include 4 to 6 complimentary DragonPass or Priority Pass visits per year, and premium $599–$799 cards with unlimited lounge visits for you and a guest. Before paying extra for lounge access, count how many trips you actually take in a year and verify whether your home airport even has a participating lounge.',
+        navLabel: 'Airport Lounge',
+        teaser: 'Complimentary lounge passes, Maple Leaf & Centurion access',
+        guideNote:
+            'Weighing a $599+ fee against lounge perks? Read [Are premium credit cards worth it in Canada?](/guides/are-premium-credit-cards-worth-it-canada/).',
+        analysis: [
+            {
+                heading: 'Best mid-fee cards with 4–6 free lounge passes',
+                body: 'Most occasional travellers get far better value from a $139–$250 card than a $799 metal card. Cards like the [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (6 DragonPass visits + 0% FX fee), [BMO Ascend World Elite Mastercard](/card/bmo-ascend-world-elite-mastercard/) (4 visits), [CIBC Aventura Visa Infinite](/card/cibc-aventura-visa-infinite-card/) (4 visits), and [American Express Gold Rewards Card](/card/american-express-gold-rewards-card/) (4 Plaza Premium visits in Canada + $100 travel credit) cover two or three round trips a year without a $600 fee.',
+            },
+            {
+                heading: 'When unlimited lounge cards actually pay off',
+                body: 'Unlimited lounge cards — such as [The Platinum Card from American Express](/card/the-platinum-card/) (Centurion, Priority Pass, Plaza Premium, and Delta Sky Clubs when flying Delta) or the $599 Aeroplan Visa Infinite Privilege / [Amex Aeroplan Reserve](/card/american-express-aeroplan-reserve-card/) (Maple Leaf Lounges in North America) — only make financial sense if you fly frequently, travel with a companion, and also use their annual dining/travel credits and insurance.',
+            },
+            {
+                heading: 'Watch out for "membership included, visits extra"',
+                body: 'Several Canadian cards advertise Priority Pass or Visa Airport Companion membership, but include zero complimentary visits — meaning you still pay roughly US$32–$35 per person at the door. Always check the exact number of free annual passes on the card page before applying.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'What is the cheapest Canadian credit card with free airport lounge passes?',
+                answer: 'Mid-tier travel cards around $139–$150 per year — including [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (6 free visits), [CIBC Aventura Visa Infinite](/card/cibc-aventura-visa-infinite-card/) (4 free visits), and [BMO Ascend World Elite Mastercard](/card/bmo-ascend-world-elite-mastercard/) (4 free visits) — offer the lowest annual fees with complimentary passes included.',
+            },
+            {
+                question: 'Can I bring a guest into an airport lounge with my credit card passes?',
+                answer: 'With pass-based programs (like Visa Airport Companion / DragonPass on Passport Visa Infinite or CIBC Aventura), you can usually use one of your annual passes for a travelling companion. With unlimited lounge cards like [The Platinum Card](/card/the-platinum-card/) or Aeroplan Infinite Privilege, one guest is typically included on the same flight or lounge visit — check the issuer’s current guest policy.',
+            },
+        ],
+    },
+    {
+        slug: 'dining',
+        title: 'Best Dining & Restaurant Credit Cards in Canada (2027)',
+        h1: 'Best Dining & Restaurant Credit Cards in Canada (2027)',
+        description:
+            'Compare the best Canadian credit cards for restaurants, cafés, bars, and food delivery (Uber Eats, DoorDash) in 2027, with earn rates, caps, and annual fees.',
+        intro:
+            'Dining and food delivery is one of the highest-return bonus categories on Canadian credit cards, with top cards earning 4% to 5x points at restaurants, cafés, bars, and apps like Uber Eats and DoorDash. Because American Express isn’t accepted at every independent restaurant, compare both high-multiplier Amex cards and strong Visa or Mastercard alternatives below.',
+        navLabel: 'Dining',
+        teaser: 'Top earn rates on restaurants, cafés, bars & food delivery',
+        guideNote:
+            'Want to check merchant-code quirks on cafés and delivery apps? Read [best dining credit cards in Canada](/guides/best-dining-restaurant-credit-cards-canada/).',
+        analysis: [
+            {
+                heading: 'Top earners vs. universal acceptance',
+                body: 'At 5x Membership Rewards on eats and drinks in Canada, the [American Express Cobalt Card](/card/american-express-cobalt-card/) is the benchmark dining card, followed closely by the [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/) (5x Scene+) and [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) (5x MBNA Rewards with Mastercard acceptance). For $0 annual fee, the [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/) (4% on restaurants up to its annual cap) and [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) (2% chosen category) give you universal Visa/Mastercard backup.',
+            },
+            {
+                heading: 'How much dining spend justifies an annual fee?',
+                body: 'If you spend $500 a month ($6,000 a year) on restaurants and delivery, jumping from a 2% no-fee card to a 5% card earns an extra $180 per year — nearly covering a mid-tier annual fee from dining alone, before counting groceries. Test your exact monthly dining and grocery numbers in our [Spend Calculator](/finder/?mode=calculator).',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Do Uber Eats, DoorDash, and SkipTheDishes count as dining in Canada?',
+                answer: 'Most major Canadian food delivery apps code as restaurants or food delivery on American Express, Visa, and Mastercard, though grocery orders placed inside delivery apps can sometimes code differently. Check the card’s terms and test a small order if you rely heavily on delivery.',
+            },
+            {
+                question: 'What is the best no-fee restaurant credit card in Canada?',
+                answer: 'The [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/) is a standout at $0 annual fee with 4% cash back on eligible restaurants, bars, and coffee shops (up to its annual spend cap), though it requires a Simplii Financial bank account (not available in Quebec).',
+            },
+        ],
+    },
+    {
+        slug: 'gas',
+        title: 'Best Gas & EV Charging Credit Cards in Canada (2027)',
+        h1: 'Best Gas & EV Charging Credit Cards in Canada (2027)',
+        description:
+            'Compare the best Canadian credit cards for gas stations and EV charging in 2027: cash back, instant cents-per-litre discounts, annual caps, and no-fee picks.',
+        intro:
+            'Canadian drivers can earn 3% to 4% back at the pump — or stack instant cents-per-litre fuel discounts at Petro-Canada, Shell, Esso, or Canadian Tire Gas+ with credit card rewards. Whether you drive a gas vehicle or plug into public EV chargers, compare the earn rate, annual spend cap, and annual fee across the cards below.',
+        navLabel: 'Gas & EV',
+        teaser: 'Cash back, points & fuel discounts at gas stations & EV chargers',
+        guideNote:
+            'Compare fuel discounts, EV charging codes, and Costco Gas rules in our [best gas credit cards guide](/guides/best-gas-credit-cards-canada/).',
+        analysis: [
+            {
+                heading: 'Cash back vs. cents-per-litre fuel discounts',
+                body: 'Dedicated cash-back cards like the [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/) (4% on gas and EV charging + Journie fuel savings) and [TD Cash Back Visa Infinite](/card/td-cash-back-visa-infinite-card/) (3% on gas and EV charging) return strong value at almost any station. Meanwhile, $0 cards like the [CIBC Costco Mastercard](/card/cibc-costco-mastercard/) (3% at Costco Gas, 2% other gas), [Triangle World Elite Mastercard](/card/triangle-world-elite-mastercard/) (5¢–7¢/L in CT Money at Gas+), and RBC cards linked to Petro-Canada (instant 3¢/L off) work well if you stay loyal to one brand.',
+            },
+            {
+                heading: 'Check whether Costco Gas and EV chargers qualify',
+                body: 'Costco Gas stations in Canada accept Mastercard only (and Visa debit/Interac) at the pump, so a Visa gas card won’t work there. Also verify whether public EV charging is explicitly listed in the card’s gas/transit multiplier — several newer cards now include EV charging, while older ones still exclude it.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Which credit cards earn extra rewards on EV charging in Canada?',
+                answer: 'Cards that explicitly include EV charging in their bonus categories include [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/), [TD Cash Back Visa Infinite](/card/td-cash-back-visa-infinite-card/), [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), and [WestJet RBC World Elite Mastercard](/card/westjet-rbc-world-elite-mastercard/).',
+            },
+            {
+                question: 'What is the best credit card for Costco Gas in Canada?',
+                answer: 'Because Costco Canada warehouses and gas bars only take Mastercard, the [CIBC Costco Mastercard](/card/cibc-costco-mastercard/) (3% at Costco Gas, $0 fee) and [Rogers Red World Elite Mastercard](/card/rogers-red-world-elite-mastercard/) (2% everywhere for Rogers/Fido/Shaw customers, or 3% value when redeemed against Rogers bills) are the strongest options.',
+            },
+        ],
+    },
+    {
+        slug: 'costco',
+        title: 'Best Credit Cards for Costco Canada (2027): Mastercards',
+        h1: 'Best Credit Cards for Costco Canada (2027)',
+        description:
+            'Compare the best Mastercards to use at Costco Canada warehouses in 2027: Rogers Red World Elite, CIBC Costco Mastercard, MBNA Rewards, and top no-fee picks.',
+        intro:
+            'Costco Canada warehouses only accept Mastercard in store (Visa and Mastercard both work online at Costco.ca), and Costco does not code as a grocery store — so supermarket bonus multipliers drop to the card’s base earn rate. That means the best Costco credit card is almost always the Mastercard with the highest flat everyday earn rate. Every card below is a Canadian rewards or cash-back Mastercard accepted inside Costco warehouses.',
+        navLabel: 'Costco',
+        teaser: 'Best Mastercards accepted at Costco Canada warehouses',
+        guideNote:
+            'See how Costco warehouse coding affects grocery cards in our [Costco credit card guide](/guides/costco-credit-card-canada/), or test your Costco budget in our [Spend Calculator](/finder/?mode=calculator&gr=costco).',
+        analysis: [
+            {
+                heading: 'Why Rogers Red World Elite often beats the CIBC Costco Mastercard inside the warehouse',
+                body: 'Surprisingly, the [CIBC Costco Mastercard](/card/cibc-costco-mastercard/) only earns 1% cash back inside Costco Canada warehouses (its higher rates are 3% on restaurants and Costco Gas, and 2% on Costco.ca). If you have Rogers, Fido, or Shaw service, the $0 [Rogers Red World Elite Mastercard](/card/rogers-red-world-elite-mastercard/) earns 2% flat everywhere — and up to 3% effective return when redeemed on Rogers bills — making it twice to three times as rewarding on in-store Costco carts. Compare them directly on [Rogers Red World Elite vs CIBC Costco Mastercard](/compare/rogers-red-world-elite-vs-cibc-costco-mastercard/).',
+            },
+            {
+                heading: 'Best Costco options if you aren’t a Rogers customer',
+                body: 'Even without Rogers service, the [Rogers Red World Elite Mastercard](/card/rogers-red-world-elite-mastercard/) earns 1.5% flat at $0 fee, matching or beating most Canadian Mastercards at Costco. If you prefer travel points or want strong purchase/travel insurance on big-ticket Costco electronics, look at the [WestJet RBC World Elite Mastercard](/card/westjet-rbc-world-elite-mastercard/) (1.5x everywhere) or [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) (1x base plus 10% birthday bonus and strong warranty/insurance).',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Does Costco Canada accept Visa or American Express?',
+                answer: 'Costco Canada warehouses accept Mastercard only for credit card payments (plus debit and cash). American Express is not accepted. Online at Costco.ca, both Mastercard and Visa are accepted.',
+            },
+            {
+                question: 'Does Costco count as a grocery store on Canadian credit cards?',
+                answer: 'No. Costco is coded as a wholesale club, not a supermarket. Even cards that earn 3% to 5% on groceries drop to their base "everything else" rate inside Costco.',
+            },
+        ],
+    },
+    {
+        slug: 'first-year-free',
+        title: 'Best First-Year-Free Credit Cards in Canada (2027)',
+        h1: 'Best First-Year-Free Credit Cards in Canada (2027)',
+        description:
+            'Compare Canadian credit cards with a first-year annual fee waiver or rebate in 2027: test premium travel and cash-back perks for $0 in year one, then decide before renewal.',
+        intro:
+            'First-year-free (FYF) offers waive or rebate a paid credit card’s annual fee for the first 12 months — letting you collect a large welcome bonus and test travel insurance, lounge passes, or 4% cash back without paying $120 to $150 upfront. Always check the regular year-two fee below and set a calendar reminder at month 11 to decide whether the card earns its keep long term.',
+        navLabel: 'First Year Free',
+        teaser: 'Paid cards with the first-year annual fee waived or rebated',
+        guideNote:
+            'Know the rules before applying or downgrading: read [welcome bonus eligibility rules](/guides/welcome-bonus-eligibility-rules-canada/) and [product switch vs cancel](/guides/product-switch-vs-cancel-credit-card-canada/).',
+        analysis: [
+            {
+                heading: 'How to make the most of a first-year-free offer',
+                body: 'First-year-free waivers are most valuable on $120–$150 mid-tier cards like [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/), [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/), and [BMO CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/). In year one, your rewards and welcome bonus are pure upside; in year two, use the "Is it worth it?" calculator on any card page to check if ongoing rewards beat the renewal fee.',
+            },
+            {
+                heading: 'Watch for anniversary bonuses tied to year two',
+                body: 'Several Canadian banks split their headline welcome bonus so the final chunk posts after month 12 — meaning you have to pay the second-year annual fee to unlock it. Always read the welcome bonus schedule and decide whether you want to keep the card, product-switch to a $0 sibling at the same bank, or cancel before renewal.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Is a first-year-free credit card really free for 12 months?',
+                answer: 'Yes — provided you pay your statement in full each month (so you incur no interest) and meet any stated condition, such as making your first purchase within 3 months. The standard annual fee will charge automatically at the start of year two unless you switch or cancel beforehand.',
+            },
+            {
+                question: 'Will switching to a no-fee card after year one hurt my credit score?',
+                answer: 'Product-switching to a $0 annual fee card at the same bank usually preserves your account history and credit limit without a hard credit pull, which is gentler on your credit score than closing the account outright. See our [product switch vs cancel guide](/guides/product-switch-vs-cancel-credit-card-canada/).',
+            },
+        ],
+    },
+    {
+        slug: 'balance-transfer',
+        title: 'Best Balance Transfer Credit Cards in Canada (2027)',
+        h1: 'Best Balance Transfer Credit Cards in Canada (2027)',
+        description:
+            'Compare the best balance transfer and low-rate credit cards in Canada for 2027: 0% intro APR promos, transfer fees, standard low rates, and payoff math.',
+        intro:
+            'A balance transfer credit card lets you move high-interest debt (often 20.99%–22.99%) onto a lower promotional or ongoing interest rate so more of each payment cuts into your principal. Compare promotional 0% transfer windows, the upfront transfer fee (usually 1% to 3%), and the standard rate that kicks in when the promotion ends.',
+        navLabel: 'Balance Transfer',
+        teaser: '0% promo transfers & low ongoing rates to pay down debt',
+        guideNote:
+            'Before moving a balance, read [balance transfers explained in Canada](/guides/balance-transfers-explained-canada/) so you don’t trigger hidden purchase interest.',
+        analysis: [
+            {
+                heading: '0% promo transfer vs. low everyday rate',
+                body: 'If you can pay off your balance within 9 to 12 months, a 0% promotional balance transfer like the [MBNA True Line Mastercard](/card/mbna-true-line-mastercard/) (typically 0% for 12 months with a 3% transfer fee and $0 annual fee) usually saves the most interest. If you need 18 to 36 months to clear the debt, compare the revert rate against a low ongoing-rate card like [National Bank Syncro](/card/national-bank-syncro-mastercard/), [Desjardins Flexi Visa](/card/desjardins-flexi-visa/), or [BMO Preferred Rate Mastercard](/card/bmo-preferred-rate-mastercard/).',
+            },
+            {
+                heading: 'The golden rule of balance transfers: don’t put new purchases on the card',
+                body: 'Once you carry a transferred balance, new purchases on that same card typically lose their 21-day interest-free grace period and start accruing interest immediately at the regular purchase rate. Put the balance-transfer card in a drawer, automate fixed monthly payments, and divide your balance by the promo months so it hits $0 before the promo expires.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Can I transfer a balance between two cards from the same bank?',
+                answer: 'No. Canadian issuers generally prohibit transferring a balance from one card to another issued by the same bank (for example, TD to TD or RBC to RBC). You need to transfer to a different issuer.',
+            },
+            {
+                question: 'How much does a balance transfer fee cost in Canada?',
+                answer: 'Promotional 0% offers usually charge an upfront transfer fee of 1% to 3% of the amount moved ($30 to $90 on a $3,000 balance). Even with a 3% fee, saving ~21% APR for 12 months still leaves you well ahead if you pay the balance down during the promo window.',
+            },
+        ],
+    },
+    {
+        slug: 'travel-insurance',
+        title: 'Best Travel Insurance Credit Cards in Canada (2027)',
+        h1: 'Best Travel Insurance Credit Cards in Canada (2027)',
+        description:
+            'Compare Canadian credit cards with strong travel medical, trip cancellation, trip interruption, baggage, and rental car insurance in 2027 — including age limits.',
+        intro:
+            'A strong travel insurance package on a $120–$150 Canadian credit card can easily save a couple or family hundreds of dollars a year compared with buying standalone trip medical and cancellation policies. Always verify three details before relying on card coverage: maximum emergency medical days, age cut-offs (especially 65+), and whether the card covers partial points bookings.',
+        navLabel: 'Travel Insurance',
+        teaser: 'Emergency medical, trip cancellation, baggage & rental car cover',
+        guideNote:
+            'Learn what credit card policies cover and exclude in our [credit card travel insurance guide](/guides/credit-card-travel-insurance-explained-canada/).',
+        analysis: [
+            {
+                heading: 'The four coverages that matter most',
+                body: 'Entry cards often include only rental car collision and basic flight delay coverage. Look for a full suite: **Emergency Travel Medical** (ideally 15–31 days for travellers under 65), **Trip Cancellation** ($1,500–$2,500+ per insured person), **Trip Interruption**, and **Flight/Baggage Delay**. Standouts in Canada include [National Bank World Elite Mastercard](/card/national-bank-world-elite-mastercard/) (up to 60 days medical under age 55), [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (25 days medical), and [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/).',
+            },
+            {
+                heading: 'Watch age limits and points-booking rules',
+                body: 'Most Canadian credit cards drop travel medical coverage sharply at age 65 (often to 3–4 days, or $0 on some cards), so travellers 65+ usually need separate top-up insurance. Also check whether trip cancellation requires 100% of the fare to be charged to the card — Aeroplan Visa Infinite cards and National Bank World Elite are notably friendlier when you pay taxes/fees on an award ticket.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Does credit card travel medical insurance cover me if I don’t charge the trip to the card?',
+                answer: 'Emergency travel medical coverage on most Canadian credit cards applies automatically simply by being a cardholder in good standing — you generally do not need to charge the trip to the card. However, trip cancellation, trip interruption, flight delay, and rental car insurance almost always require charging at least 75%–100% of the cost (or award taxes/fees on select cards) to the card.',
+            },
+            {
+                question: 'Which Canadian credit card has the longest travel medical insurance?',
+                answer: 'The [National Bank World Elite Mastercard](/card/national-bank-world-elite-mastercard/) is widely recognized for offering up to 60 days of emergency travel medical coverage for cardholders aged 54 and under (shorter windows apply for older travellers). Always verify exact day limits and pre-existing condition stability periods in the issuer’s current Certificate of Insurance.',
+            },
+        ],
+    },
 ];
 
 const hubsBySlug = Object.fromEntries(HUBS.map((hub) => [hub.slug, hub])) as Record<
@@ -383,6 +701,85 @@ export function isGroceryCard(card: CreditCard): boolean {
     return GROCERY_WORD.test(cleaned);
 }
 
+export function isAeroplanCard(card: CreditCard): boolean {
+    return /aeroplan/i.test(`${card.rewardsProgram} ${card.creditCardName}`);
+}
+
+export function isScenePlusCard(card: CreditCard): boolean {
+    return /scene\+/i.test(`${card.rewardsProgram} ${card.creditCardName}`);
+}
+
+export function isAirportLoungeCard(card: CreditCard): boolean {
+    const text = `${card.features} ${card.featuresDetailed}`;
+    const hasLoungeMention =
+        /\blounge\b|dragonpass|priority pass|maple leaf lounge|centurion lounge|plaza premium|visa airport companion|mastercard travel pass/i.test(
+            text,
+        );
+    if (!hasLoungeMention) {
+        return false;
+    }
+    // Exclude $0 cards that only list pay-per-visit Mastercard Travel Pass membership with no free visits.
+    if (card.annualFee < 100 && !/(?:complimentary|free|unlimited)[^.]{0,40}lounge/i.test(text)) {
+        return false;
+    }
+    return true;
+}
+
+export function isDiningCard(card: CreditCard): boolean {
+    if (isLowInterestCard(card) || isUsDollarCard(card)) {
+        return false;
+    }
+    const text = `${card.features} ${card.featuresDetailed}`;
+    return /\bdining\b|\brestaurant|\bfood delivery\b|\beating and drinking\b|\beating & drinking\b|\bdrinks and dining\b/i.test(
+        text,
+    );
+}
+
+export function isGasCard(card: CreditCard): boolean {
+    if (isLowInterestCard(card) || isUsDollarCard(card)) {
+        return false;
+    }
+    const text = `${card.features} ${card.featuresDetailed}`;
+    return /\bgas\b|\bfuel\b|\bev charging\b|\belectric vehicle charging\b|\bpetro-canada\b|\besso\b|\bmobil\b|\bshell\b/i.test(
+        text,
+    );
+}
+
+export function isCostcoCard(card: CreditCard): boolean {
+    if (isUsDollarCard(card) || isLowInterestCard(card) || isStudentCard(card)) {
+        return false;
+    }
+    return (
+        /master\s*card/i.test(card.creditCardName) ||
+        card.slug === 'tangerine-money-back-credit-card'
+    );
+}
+
+export function isFirstYearFreeCard(card: CreditCard): boolean {
+    if (!Number.isFinite(card.annualFee) || card.annualFee <= 0) {
+        return false;
+    }
+    const text = `${card.annualFeeDetail} ${card.welcomeBonus} ${card.welcomeBonusDetailed}`;
+    return /first[- ]year\s+(?:annual\s+)?fee\s+(?:waiver|waived|rebate|rebated|free)|annual\s+fee\s+(?:rebated|waived|rebate)\s+(?:for|in)\s+the\s+first\s+year|fee\s+(?:waived|rebated)\s+(?:for|in)\s+the\s+first\s+year|\$0\s+(?:annual\s+fee\s+)?(?:for|in)\s+the\s+first\s+year|first\s+year\s+free|\bfyf\b/i.test(
+        text,
+    );
+}
+
+export function isBalanceTransferCard(card: CreditCard): boolean {
+    if (isLowInterestCard(card)) {
+        return true;
+    }
+    const promoText = `${card.welcomeBonus} ${card.welcomeBonusDetailed}`;
+    return /(\d(?:\.\d+)?%\s*(?:introductory\s+|intro\s+|promotional\s+|promo\s+)?(?:interest\s+)?(?:rate\s+)?(?:on\s+)?balance\s+transfer|balance\s+transfer[^.]{0,55}?\d(?:\.\d+)?%)/i.test(
+        promoText,
+    );
+}
+
+export function isTravelInsuranceCard(card: CreditCard): boolean {
+    const text = `${card.insurance} ${card.features} ${card.featuresDetailed}`;
+    return /travel medical|emergency medical|trip cancellation|trip interruption/i.test(text);
+}
+
 export function filterCardsForHub(cards: CreditCard[], slug: HubSlug): CreditCard[] {
     switch (slug) {
         case 'travel':
@@ -403,6 +800,24 @@ export function filterCardsForHub(cards: CreditCard[], slug: HubSlug): CreditCar
             return cards.filter(isUsDollarCard);
         case 'premium':
             return cards.filter(isPremiumCard);
+        case 'aeroplan':
+            return cards.filter(isAeroplanCard);
+        case 'scene-plus':
+            return cards.filter(isScenePlusCard);
+        case 'airport-lounge':
+            return cards.filter(isAirportLoungeCard);
+        case 'dining':
+            return cards.filter(isDiningCard);
+        case 'gas':
+            return cards.filter(isGasCard);
+        case 'costco':
+            return cards.filter(isCostcoCard);
+        case 'first-year-free':
+            return cards.filter(isFirstYearFreeCard);
+        case 'balance-transfer':
+            return cards.filter(isBalanceTransferCard);
+        case 'travel-insurance':
+            return cards.filter(isTravelInsuranceCard);
     }
 }
 

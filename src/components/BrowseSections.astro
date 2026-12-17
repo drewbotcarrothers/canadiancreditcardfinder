@@ -66,6 +66,51 @@ const USE_CASE_ICONS: Record<Exclude<HubSlug, 'no-annual-fee'>, IconPart[]> = {
         },
         { tag: 'path', d: 'M5 21h14' },
     ],
+    aeroplan: [
+        { tag: 'path', d: 'M2 12h20' },
+        { tag: 'path', d: 'M13 2 9 12l4 10' },
+        { tag: 'path', d: 'M17 6 22 12l-5 6' },
+    ],
+    'scene-plus': [
+        { tag: 'rect', x: 2, y: 4, width: 20, height: 16, rx: 2 },
+        { tag: 'path', d: 'M7 4v16M17 4v16M2 9h5M17 9h5M2 15h5M17 15h5' },
+    ],
+    'airport-lounge': [
+        { tag: 'path', d: 'M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3' },
+        { tag: 'path', d: 'M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z' },
+        { tag: 'path', d: 'M5 18v2M19 18v2' },
+    ],
+    dining: [
+        { tag: 'path', d: 'M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2' },
+        { tag: 'path', d: 'M7 2v20' },
+        { tag: 'path', d: 'M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3v7' },
+    ],
+    gas: [
+        { tag: 'path', d: 'M3 22h12' },
+        { tag: 'path', d: 'M4 22V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v17' },
+        { tag: 'path', d: 'M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5' },
+        { tag: 'rect', x: 7, y: 6, width: 4, height: 4, rx: 1 },
+    ],
+    costco: [
+        { tag: 'path', d: 'M3 9h18v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z' },
+        { tag: 'path', d: 'M3 9 5 4h14l2 5' },
+        { tag: 'path', d: 'M9 14h6' },
+    ],
+    'first-year-free': [
+        { tag: 'rect', x: 3, y: 4, width: 18, height: 18, rx: 2 },
+        { tag: 'path', d: 'M16 2v4M8 2v4M3 10h18' },
+        { tag: 'path', d: 'm9 16 2 2 4-4' },
+    ],
+    'balance-transfer': [
+        { tag: 'path', d: 'm17 2 4 4-4 4' },
+        { tag: 'path', d: 'M3 11V9a4 4 0 0 1 4-4h14' },
+        { tag: 'path', d: 'm7 22-4-4 4-4' },
+        { tag: 'path', d: 'M21 13v2a4 4 0 0 1-4 4H3' },
+    ],
+    'travel-insurance': [
+        { tag: 'path', d: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z' },
+        { tag: 'path', d: 'm9 12 2 2 4-4' },
+    ],
 };
 
 const ISSUER_BADGES: Record<IssuerHubSlug, { label: string; bg: string }> = {

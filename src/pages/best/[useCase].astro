@@ -34,7 +34,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const hubUpdated = lastModified('src/lib/hubs.ts');
 const dataFetchedAt = getDataFetchedAt();
 
-const jsonLd = {
+const collectionJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
     name: hub.h1,
@@ -55,6 +55,24 @@ const jsonLd = {
         })),
     },
 };
+
+const faqJsonLd =
+    hub.faqs && hub.faqs.length > 0
+        ? {
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: hub.faqs.map((faq) => ({
+                  '@type': 'Question',
+                  name: faq.question,
+                  acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: faq.answer.replace(/\[([^\]]+)\]\((\/[^)]+)\)/g, '$1'),
+                  },
+              })),
+          }
+        : null;
+
+const jsonLd = faqJsonLd ? [collectionJsonLd, faqJsonLd] : collectionJsonLd;
 ---
 
 <BaseLayout title={hub.title} description={hub.description}>
