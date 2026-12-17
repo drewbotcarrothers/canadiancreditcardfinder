@@ -123,6 +123,8 @@ export const HOME_GUIDE_GROUPS: { heading: string; links: { href: string; label:
             { href: '/finder/?mode=calculator', label: 'Spend Calculator', note: 'exact net $/yr & 2-card combos' },
             { href: '/compare/', label: 'Head-to-head comparisons', note: '70+ Canadian card vs card matchups' },
             { href: '/tools/points-value-calculator/', label: 'Points value calculator', note: 'Aeroplan, Aventura, WestJet, Bonvoy & more' },
+            { href: '/tools/balance-transfer-calculator/', label: 'Balance transfer calculator', note: '0% promo payoff & fee savings' },
+            { href: '/tools/fx-fee-calculator/', label: 'FX fee calculator', note: '2.5% foreign markup vs 0% FX cards' },
             { href: '/no-foreign-transaction-fee-credit-cards/', label: 'No FX fee credit cards', note: 'full 0% FX Canadian list' },
             { href: '/credit-card-offers/', label: 'Card offers this month', note: 'filterable welcome bonuses & FYF offers' },
             { href: '/data/credit-card-index/', label: 'Canadian Credit Card Index', note: 'median fees, APRs & CSV data' },

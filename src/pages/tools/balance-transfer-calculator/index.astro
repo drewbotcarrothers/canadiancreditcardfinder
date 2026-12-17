@@ -1,0 +1,221 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Byline from '../../../components/Byline.astro';
+import DataToolsLinks from '../../../components/DataToolsLinks.astro';
+import OfferChangeNote from '../../../components/OfferChangeNote.astro';
+import BalanceTransferCalculator from '../../../components/BalanceTransferCalculator';
+import { authorJsonLd, publisherJsonLd } from '../../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../../lib/breadcrumbs';
+import { lastModified, latestDate } from '../../../lib/contentDates';
+import { getCards, getDataFetchedAt } from '../../../lib/data';
+import { isBalanceTransferCard, isLowInterestCard } from '../../../lib/hubs';
+
+const cards = await getCards();
+const dataFetchedAt = getDataFetchedAt();
+const btCards = cards
+    .filter((card) => isLowInterestCard(card) || isBalanceTransferCard(card))
+    .sort((a, b) => {
+        const rateA = a.purchaseInterestRate > 0 ? a.purchaseInterestRate : 99;
+        const rateB = b.purchaseInterestRate > 0 ? b.purchaseInterestRate : 99;
+        return rateA - rateB || a.annualFee - b.annualFee || a.creditCardName.localeCompare(b.creditCardName);
+    })
+    .slice(0, 10);
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const title = 'Balance Transfer Calculator Canada (2027) — Savings & Fees';
+const description =
+    'Calculate how much interest a 0% balance transfer credit card in Canada saves after the 1%–3% transfer fee, promo expiry, and revert APR — with MBNA, Scotiabank & CIBC presets.';
+
+const pageUpdated = latestDate(
+    lastModified('src/pages/tools/balance-transfer-calculator/index.astro'),
+    lastModified('src/components/BalanceTransferCalculator.tsx'),
+);
+
+const faqs = [
+    {
+        question: 'Is a 0% balance transfer with a 3% fee still worth it in Canada?',
+        answer: 'Usually yes if you would otherwise take 6 to 12+ months to pay off a 20.99% card. On a $5,000 balance paid over 12 months, a 20.99% card costs about $587 in interest, while a 0% 12-month promo with a 3% fee costs $150 — saving roughly $437.',
+    },
+    {
+        question: 'What happens if I don’t pay off the balance before the promo ends?',
+        answer: 'Any unpaid balance remaining when the promotional window closes immediately begins accruing interest at the card’s standard balance-transfer or purchase rate (often 12.99%–22.99%). Use the calculator above with a payoff period longer than the promo months to see the post-promo interest impact.',
+    },
+    {
+        question: 'Why shouldn’t I make new purchases on a balance transfer card?',
+        answer: 'When you carry a transferred balance, most Canadian credit cards remove the 21-day interest-free grace period on new purchases, charging standard purchase interest from the transaction date. Keep everyday spending on a separate card you pay in full.',
+    },
+    {
+        question: 'Can I transfer a balance between two cards from the same Canadian bank?',
+        answer: 'No. Canadian issuers generally do not allow balance transfers between two cards from the same bank (such as TD to TD or RBC to RBC). You need to apply for a balance transfer card from a different issuer.',
+    },
+];
+
+const webAppJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Canadian credit card balance transfer calculator',
+    description,
+    url: canonical,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Web',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'CAD' },
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    ...(pageUpdated ? { dateModified: pageUpdated.toISOString() } : {}),
+};
+
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Points & Tools', path: '/tools/points-value-calculator/' },
+        { name: 'Balance transfer calculator', path: '/tools/balance-transfer-calculator/' },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout title={title} description={description} noAds>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex items-center space-x-2 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium truncate">Balance transfer calculator</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8 max-w-3xl">
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                Credit card balance transfer calculator (Canada, 2027)
+            </h1>
+            <p class="text-lg text-gray-600 leading-relaxed mb-4">
+                See how much interest a 0% promotional balance transfer or low-rate Canadian card actually
+                saves after the upfront 1%–3% transfer fee, annual fee, and any post-promo revert rate.
+                New to transfers? Read{' '}
+                <a
+                    href="/guides/balance-transfers-explained-canada/"
+                    class="text-red-600 hover:text-red-700 font-medium underline underline-offset-2"
+                >
+                    Balance transfers explained in Canada
+                </a>
+                .
+            </p>
+            <Byline updated={pageUpdated} dataAsOf={dataFetchedAt} class="mb-3" />
+            <OfferChangeNote />
+        </header>
+
+        <section class="mb-8" aria-labelledby="data-tools-heading">
+            <h2 id="data-tools-heading" class="text-sm font-semibold text-gray-900 mb-3">
+                Data &amp; tools
+            </h2>
+            <DataToolsLinks current="balance-transfer" />
+        </section>
+
+        <!-- Interactive Calculator -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8"
+            aria-labelledby="bt-calc-heading"
+        >
+            <h2 id="bt-calc-heading" class="text-2xl font-bold text-gray-900 mb-4">
+                Estimate your balance transfer savings
+            </h2>
+            <BalanceTransferCalculator client:load />
+        </section>
+
+        <!-- Live Low-Rate & Balance Transfer Cards Table -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8"
+            aria-labelledby="bt-cards-heading"
+        >
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-5">
+                <div>
+                    <h2 id="bt-cards-heading" class="text-2xl font-bold text-gray-900">
+                        Top Canadian low-rate &amp; balance transfer cards
+                    </h2>
+                    <p class="text-sm text-gray-600 mt-1">
+                        Lowest listed purchase rates across the Canadian cards we track. Check each review
+                        for live promotional transfer windows.
+                    </p>
+                </div>
+                <a
+                    href="/best/balance-transfer/"
+                    class="text-sm font-semibold text-red-600 hover:text-red-700 underline underline-offset-2 shrink-0"
+                >
+                    See all balance transfer cards →
+                </a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm text-left">
+                    <thead>
+                        <tr class="border-b border-gray-200 text-xs uppercase tracking-wider text-gray-500">
+                            <th scope="col" class="py-2.5 pr-4 font-semibold">Card</th>
+                            <th scope="col" class="py-2.5 pr-4 font-semibold">Purchase rate</th>
+                            <th scope="col" class="py-2.5 pr-4 font-semibold">Annual fee</th>
+                            <th scope="col" class="py-2.5 font-semibold">Current promo / offer</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        {btCards.map((card) => (
+                            <tr>
+                                <td class="py-3 pr-4 align-top">
+                                    <a
+                                        href={`/card/${card.slug}/`}
+                                        class="font-semibold text-gray-900 hover:text-red-600 underline decoration-gray-300 hover:decoration-red-600 underline-offset-2"
+                                    >
+                                        {card.creditCardName}
+                                    </a>
+                                    <span class="block text-xs text-gray-500 mt-0.5">{card.issuer}</span>
+                                </td>
+                                <td class="py-3 pr-4 align-top font-semibold text-gray-900 whitespace-nowrap">
+                                    {card.purchaseInterestRateDisplay || 'Variable'}
+                                </td>
+                                <td class="py-3 pr-4 align-top text-gray-700 whitespace-nowrap">
+                                    {card.annualFeeDisplay}
+                                </td>
+                                <td class="py-3 align-top text-gray-600 max-w-md">
+                                    {card.welcomeBonus || 'Standard low ongoing rate'}
+                                </td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- FAQs -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 max-w-4xl mb-8"
+            aria-labelledby="bt-faq-heading"
+        >
+            <h2 id="bt-faq-heading" class="text-2xl font-bold text-gray-900 mb-4">
+                Frequently asked questions
+            </h2>
+            <div class="divide-y divide-gray-100">
+                {faqs.map((faq) => (
+                    <div class="py-4 first:pt-0 last:pb-0">
+                        <h3 class="font-semibold text-gray-900 mb-1.5">{faq.question}</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <script
+            type="application/ld+json"
+            set:html={JSON.stringify([webAppJsonLd, faqJsonLd, breadcrumbJsonLd])}
+        />
+    </div>
+</BaseLayout>

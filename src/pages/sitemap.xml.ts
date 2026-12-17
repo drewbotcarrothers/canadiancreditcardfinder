@@ -55,7 +55,9 @@ export const GET: APIRoute = async ({ site }) => {
         // Index and no-FX list are rebuilt from the card catalog on every build.
         { loc: `${baseUrl}/data/credit-card-index/`, lastmod: buildTime.toISOString(), changefreq: 'weekly', priority: '0.8' },
         { loc: `${baseUrl}/no-foreign-transaction-fee-credit-cards/`, lastmod: buildTime.toISOString(), changefreq: 'weekly', priority: '0.8' },
-        { loc: `${baseUrl}/tools/points-value-calculator/`, lastmod: dateOf('src/pages/tools/points-value-calculator/index.astro', 'src/lib/pointValues.ts', 'src/content/guides/credit-card-points-value-canada.md'), changefreq: 'monthly', priority: '0.7' },
+        { loc: `${baseUrl}/tools/points-value-calculator/`, lastmod: dateOf('src/pages/tools/points-value-calculator/index.astro', 'src/lib/pointValues.ts', 'src/content/guides/credit-card-points-value-canada.md'), changefreq: 'monthly', priority: '0.8' },
+        { loc: `${baseUrl}/tools/balance-transfer-calculator/`, lastmod: dateOf('src/pages/tools/balance-transfer-calculator/index.astro', 'src/components/BalanceTransferCalculator.tsx'), changefreq: 'monthly', priority: '0.8' },
+        { loc: `${baseUrl}/tools/fx-fee-calculator/`, lastmod: dateOf('src/pages/tools/fx-fee-calculator/index.astro', 'src/components/FxFeeCalculator.tsx'), changefreq: 'monthly', priority: '0.8' },
         // Bank pages with editorial content are indexable.
         ...getIssuerHubSlugs()
             .filter(isIndexableIssuer)

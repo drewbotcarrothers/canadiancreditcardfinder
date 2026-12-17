@@ -1,0 +1,185 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Byline from '../../../components/Byline.astro';
+import DataToolsLinks from '../../../components/DataToolsLinks.astro';
+import OfferChangeNote from '../../../components/OfferChangeNote.astro';
+import FxFeeCalculator, { type NoFxCardOption } from '../../../components/FxFeeCalculator';
+import { authorJsonLd, publisherJsonLd } from '../../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../../lib/breadcrumbs';
+import { buildCardIndex, FX_GUIDE_PATH } from '../../../lib/cardIndex';
+import { lastModified, latestDate } from '../../../lib/contentDates';
+import { getCards, getDataFetchedAt } from '../../../lib/data';
+import { cardNetwork } from '../../../lib/networkAndOffers';
+
+const cards = await getCards();
+const dataFetchedAt = getDataFetchedAt();
+const index = buildCardIndex(cards, Astro.site);
+
+const noFxCardOptions: NoFxCardOption[] = index.noFxCards.map((card) => ({
+    slug: card.slug,
+    name: card.creditCardName,
+    issuer: card.issuer,
+    network: cardNetwork(card) ?? '',
+    annualFee: card.annualFee,
+    annualFeeDisplay: card.annualFeeDisplay,
+    rewardsProgram: card.rewardsProgram || '',
+}));
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+const title = 'Foreign Transaction Fee Calculator Canada (2027) — 2.5% FX';
+const description =
+    'Calculate how much the standard 2.5% Canadian credit card foreign transaction fee costs you each year on travel and USD shopping, and see when a 0% FX card pays for itself.';
+
+const pageUpdated = latestDate(
+    lastModified('src/pages/tools/fx-fee-calculator/index.astro'),
+    lastModified('src/components/FxFeeCalculator.tsx'),
+);
+
+const faqs = [
+    {
+        question: 'How much is the standard foreign transaction fee on Canadian credit cards?',
+        answer: 'Most Canadian credit cards add a 2.5% foreign currency conversion markup on top of the Visa, Mastercard, or American Express exchange rate — meaning $25 in hidden fees on every $1,000 spent abroad or billed in USD, EUR, GBP, or other non-CAD currencies.',
+    },
+    {
+        question: 'How much foreign spending justifies a $150 no-FX travel card?',
+        answer: 'At a 2.5% FX markup, $6,000 per year in foreign-currency spending saves $150 in FX fees alone — fully covering a card like the Scotiabank Passport Visa Infinite before counting its 6 airport lounge passes, travel insurance, or Scene+ points earned.',
+    },
+    {
+        question: 'Should I pay in Canadian dollars or local currency when travelling abroad?',
+        answer: 'Always choose the local currency (for example, USD, EUR, JPY, or MXN) on foreign payment terminals and ATMs. Choosing CAD triggers Dynamic Currency Conversion (DCC), which typically embeds a 4% to 8% exchange markup — even if you use a 0% FX credit card.',
+    },
+    {
+        question: 'Is a 0% FX Canadian-dollar card better than a U.S. dollar credit card?',
+        answer: 'If you earn and pay bills in Canadian dollars or travel to multiple countries (Europe, Mexico, Japan, U.S.), a 0% FX CAD card is usually simpler and works in every currency. A U.S. dollar credit card is mainly better if you already earn or hold USD in a U.S. dollar bank account.',
+    },
+];
+
+const webAppJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Canadian credit card foreign transaction fee calculator',
+    description,
+    url: canonical,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Web',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'CAD' },
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    ...(pageUpdated ? { dateModified: pageUpdated.toISOString() } : {}),
+};
+
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Points & Tools', path: '/tools/points-value-calculator/' },
+        { name: 'FX fee calculator', path: '/tools/fx-fee-calculator/' },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout title={title} description={description} noAds>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex items-center space-x-2 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium truncate">Foreign transaction fee calculator</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8 max-w-3xl">
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                Foreign transaction fee calculator (Canada, 2027)
+            </h1>
+            <p class="text-lg text-gray-600 leading-relaxed mb-4">
+                See how much the standard 2.5% Canadian credit card foreign-currency markup costs you each
+                year on international travel and USD online shopping — and how much you need to spend for a
+                no-FX card to pay for itself. Read our companion guide:{' '}
+                <a
+                    href={FX_GUIDE_PATH}
+                    class="text-red-600 hover:text-red-700 font-medium underline underline-offset-2"
+                >
+                    Foreign transaction fees in Canada explained
+                </a>
+                .
+            </p>
+            <Byline updated={pageUpdated} dataAsOf={dataFetchedAt} class="mb-3" />
+            <OfferChangeNote />
+        </header>
+
+        <section class="mb-8" aria-labelledby="data-tools-heading">
+            <h2 id="data-tools-heading" class="text-sm font-semibold text-gray-900 mb-3">
+                Data &amp; tools
+            </h2>
+            <DataToolsLinks current="fx" />
+        </section>
+
+        <!-- Interactive FX Calculator -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 mb-8"
+            aria-labelledby="fx-calc-heading"
+        >
+            <h2 id="fx-calc-heading" class="text-2xl font-bold text-gray-900 mb-4">
+                Calculate your foreign transaction fees
+            </h2>
+            <FxFeeCalculator client:load noFxCards={noFxCardOptions} />
+        </section>
+
+        <!-- Spend Calculator Cross-Link -->
+        <section class="rounded-2xl bg-gray-900 text-white p-6 lg:p-8 mb-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+                <h2 class="text-xl lg:text-2xl font-bold">
+                    Factor FX fees into your entire monthly budget
+                </h2>
+                <p class="text-sm text-gray-300 mt-1 max-w-2xl">
+                    Our Spend Calculator automatically deducts each card&apos;s exact FX fee from your foreign
+                    currency spend while comparing rewards across 100+ Canadian cards — and even finds the
+                    best 2-card travel + everyday combo.
+                </p>
+            </div>
+            <a
+                href="/finder/?mode=calculator"
+                class="inline-flex items-center justify-center rounded-lg bg-red-600 hover:bg-red-700 px-5 py-3 text-sm font-semibold text-white transition-colors shrink-0"
+            >
+                Open Spend Calculator →
+            </a>
+        </section>
+
+        <!-- FAQs -->
+        <section
+            class="bg-white rounded-2xl shadow-md border border-gray-200 p-6 lg:p-8 max-w-4xl mb-8"
+            aria-labelledby="fx-faq-heading"
+        >
+            <h2 id="fx-faq-heading" class="text-2xl font-bold text-gray-900 mb-4">
+                Frequently asked questions
+            </h2>
+            <div class="divide-y divide-gray-100">
+                {faqs.map((faq) => (
+                    <div class="py-4 first:pt-0 last:pb-0">
+                        <h3 class="font-semibold text-gray-900 mb-1.5">{faq.question}</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <script
+            type="application/ld+json"
+            set:html={JSON.stringify([webAppJsonLd, faqJsonLd, breadcrumbJsonLd])}
+        />
+    </div>
+</BaseLayout>

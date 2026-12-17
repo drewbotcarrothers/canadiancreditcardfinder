@@ -3,15 +3,17 @@ import { CARD_INDEX_PATH, NO_FX_PATH } from '../lib/cardIndex';
 import { POINTS_CALCULATOR_PATH } from '../lib/pointValues';
 
 interface Props {
-    current?: 'index' | 'nofx' | 'calculator';
+    current?: 'index' | 'nofx' | 'calculator' | 'balance-transfer' | 'fx';
 }
 
 const { current } = Astro.props;
 
 const links: { id: NonNullable<Props['current']>; href: string; label: string }[] = [
-    { id: 'index', href: CARD_INDEX_PATH, label: 'Credit card index' },
-    { id: 'nofx', href: NO_FX_PATH, label: 'No foreign transaction fee cards' },
     { id: 'calculator', href: POINTS_CALCULATOR_PATH, label: 'Points value calculator' },
+    { id: 'balance-transfer', href: '/tools/balance-transfer-calculator/', label: 'Balance transfer calculator' },
+    { id: 'fx', href: '/tools/fx-fee-calculator/', label: 'FX fee calculator' },
+    { id: 'nofx', href: NO_FX_PATH, label: 'No foreign transaction fee cards' },
+    { id: 'index', href: CARD_INDEX_PATH, label: 'Credit card index' },
 ];
 
 const pillClass =

@@ -9,6 +9,7 @@ import CardWorthCalculator from '../../components/CardWorthCalculator';
 import RelatedGuide from '../../components/RelatedGuide.astro';
 import Byline from '../../components/Byline.astro';
 import { authorJsonLd, publisherJsonLd } from '../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../lib/breadcrumbs';
 import { firstPublished, lastModified, reviewSourceFile } from '../../lib/contentDates';
 import { CARD_IMAGE_HEIGHT, CARD_IMAGE_WIDTH, cardImageSrc, PLACEHOLDER_IMAGE_SRC } from '../../lib/cardImage';
 import { getCardEditorialReview, getReviewHubs } from '../../reviews';
@@ -108,7 +109,16 @@ const articleJsonLd = review
       }
     : null;
 
-const jsonLd = [productJsonLd, articleJsonLd, faqJsonLd].filter(Boolean);
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        ...(issuerHub ? [{ name: issuerHub.navLabel, path: `/issuer/${issuerHub.slug}/` }] : []),
+        { name: card.creditCardName, path: `/card/${card.slug}/` },
+    ],
+    Astro.site,
+);
+
+const jsonLd = [productJsonLd, articleJsonLd, faqJsonLd, breadcrumbJsonLd].filter(Boolean);
 ---
 
 <BaseLayout title={title} description={description}>
