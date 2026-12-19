@@ -780,6 +780,16 @@
       ],
       "kind": "head-to-head",
       "description": "PC World Elite vs Triangle World Elite: two free 3% grocery cards, and where the store restrictions decide the winner."
+    },
+    "pHEn6_rSOoE": {
+      "cards": [
+        "american-express-cobalt-card",
+        "mbna-rewards-world-elite-mastercard",
+        "rbc-ion-plus-visa",
+        "scotiabank-gold-american-express-card"
+      ],
+      "kind": "best-of",
+      "description": "Best dining credit cards in Canada: Amex Cobalt, MBNA Rewards World Elite, RBC ION+ and Scotiabank Gold Amex for restaurants and delivery."
     }
   },
   "skip": {
