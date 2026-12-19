@@ -780,6 +780,23 @@
       ],
       "kind": "head-to-head",
       "description": "PC World Elite vs Triangle World Elite: two free 3% grocery cards, and where the store restrictions decide the winner."
+    },
+    "ZfWNNdb5NT8": {
+      "cards": [
+        "american-express-gold-rewards-card",
+        "scotiabank-passport-visa-infinite-card"
+      ],
+      "kind": "head-to-head",
+      "description": "Amex Gold Rewards vs Scotiabank Passport: how each lounge perk works and what a free visit really costs."
+    },
+    "k5uTvGN1zv4": {
+      "cards": [
+        "brim-world-elite-mastercard",
+        "scotiabank-gold-american-express-card",
+        "td-u-s-dollar-visa-card"
+      ],
+      "kind": "guide",
+      "description": "Foreign transaction fees explained: what Canadians pay abroad, priced in dollars across three cards."
     }
   },
   "skip": {
