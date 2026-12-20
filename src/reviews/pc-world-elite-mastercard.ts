@@ -19,7 +19,7 @@ const review: CardEditorialReview = {
         'Shoppers whose grocer is Sobeys, Metro, Costco, or Amazon Fresh. PC Optimum does not print at those tills the way it does in the Loblaws family.',
         'Applicants who cannot meet the World Elite income test. [PC World Mastercard](/card/pc-world-mastercard/) currently lists a lower income bar and still earns Optimum; the entry PC Mastercard sits below that.',
         'People who want statement-credit cash back they can send to any bank. Optimum is a grocery currency.',
-        'Anyone applying only for a signup bonus. The 50,000-point offer is worth $50 in store.',
+        'Anyone applying only for a signup bonus. The 75,000-point offer is worth $75 in store.',
     ],
     pros: [
         'No annual fee on a World Elite Mastercard is the same rare trick Rogers Red uses — you are not financing a $150 grocery club.',
@@ -31,16 +31,16 @@ const review: CardEditorialReview = {
     cons: [
         'World Elite income on a $0 card still locks out a lot of Optimum collectors. The fee is not the hurdle; the income test is.',
         'Dining, transit and everything outside PC stores earn just 1% in points, and a statement credit only gets $7 per 10,000 points (versus $10 in store).',
-        'The welcome offer is modest: 50,000 PC Optimum points ($50 in store) for $100 of spending at participating stores within 60 days, for applications by December 31, 2026.',
+        'The welcome offer is modest: 75,000 PC Optimum points ($75 in store) for $150 of spending at participating stores within 60 days, for applications by January 31, 2027.',
         'Travel emergency medical only covers trips of up to 10 days for cardholders under 65, and foreign-currency purchases carry a 2.5% conversion fee.',
         'Optimum you never redeem is just a slower 1% card. If you do not shop the partner list, this product has no personality.',
     ],
     feesAndValue:
-        'The annual fee is $0, so “is the fee worth it?” is the wrong first question. Ask whether you qualify on income, whether Loblaws-family and partner spend is large, and whether the World Elite earn step versus PC World is worth a harder application. If you fail the income bar, PC World is the honest product in the same Optimum wallet. If you pass and barely shop those banners, a $0 cash-back card such as Tangerine will annoy you less. On $400 a month at PC grocery stores, this card earns about $144 a year in points there, versus $96 on PC World. Year one adds the 50,000-point welcome offer (worth $50 in store) for a $100 spend at participating stores within 60 days. Offers change. Pay in full.',
+        'The annual fee is $0, so “is the fee worth it?” is the wrong first question. Ask whether you qualify on income, whether Loblaws-family and partner spend is large, and whether the World Elite earn step versus PC World is worth a harder application. If you fail the income bar, PC World is the honest product in the same Optimum wallet. If you pass and barely shop those banners, a $0 cash-back card such as Tangerine will annoy you less. On $400 a month at PC grocery stores, this card earns about $144 a year in points there, versus $96 on PC World. Year one adds the 75,000-point welcome offer (worth $75 in store) for a $150 spend at participating stores within 60 days. Offers change. Pay in full.',
     rewardsExplained:
         'You earn PC Optimum points, not cash back and not transferable airline miles. Participating grocery stores where President’s Choice products are sold, and Joe Fresh, pay 30 points per dollar (3% back in points). Shoppers Drug Mart and Pharmaprix pay 45 points per dollar in total (30 from the card plus the 15 every Optimum member gets). Esso and Mobil stations pay at least 30 points per litre. Dining, transit and everything else earn 10 points per dollar (1%). Redeem from 10,000 points for $10 off at participating stores, or pay down your card balance at 10,000 points for a $7 statement credit. If you want 5% cash back at “grocery” as a merchant category, compare BMO CashBack World Elite, which pays cash, charges a fee, and does not care which banner you use as long as it codes as grocery.',
     welcomeBonus:
-        'New PC Financial Mastercard cardholders who apply by December 31, 2026 get 50,000 bonus PC Optimum points (worth $50 in store) after spending $100 or more with the new card within 60 days of approval at participating Loblaw banner grocery stores, The Mobile Shop, Joe Fresh, Shoppers Drug Mart, Pharmaprix, Esso or Mobil stations in Canada. The offer is one per new account and cannot be combined with other promotions, and points take 4–6 weeks to arrive.',
+        'New PC Financial Mastercard cardholders who apply by January 31, 2027 get 75,000 bonus PC Optimum points (worth $75 in store) after spending $150 or more with the new card within 60 days of approval at participating Loblaw banner grocery stores, The Mobile Shop, Joe Fresh, Shoppers Drug Mart, Pharmaprix, Esso or Mobil stations in Canada. The offer is one per new account and cannot be combined with other promotions, and points take 4–6 weeks to arrive.',
     faqs: [
         {
             question: 'Is the PC World Elite Mastercard worth it in 2027?',
