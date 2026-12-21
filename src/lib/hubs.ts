@@ -19,6 +19,12 @@ export const HUB_SLUGS = [
     'first-year-free',
     'balance-transfer',
     'travel-insurance',
+    'recurring-bills',
+    'mobile-insurance',
+    'no-income-requirement',
+    'newcomers',
+    'westjet',
+    'hotel',
 ] as const;
 
 export type HubSlug = (typeof HUB_SLUGS)[number];
@@ -326,7 +332,7 @@ export const HUBS: HubDefinition[] = [
             },
             {
                 heading: 'No-fee and student Scene+ options',
-                body: 'If you want $0 annual fee, the [Scotiabank Scene+ Visa Card](/card/scotiabank-scene-visa-card/) and [Scotiabank American Express Card](/card/scotiabank-american-express-card/) (plus their student versions) earn Scene+ points on everyday purchases with no yearly commitment. They earn less than the Gold Amex, but pair nicely if you shop at Sobeys or FreshCo and want a simple backup card.',
+                body: 'If you want $0 annual fee, the [Scotiabank Scene+ Visa Card](/card/scotiabank-scene-plus-visa-card/) and [Scotiabank American Express Card](/card/scotiabank-american-express-card/) (plus their student versions) earn Scene+ points on everyday purchases with no yearly commitment. They earn less than the Gold Amex, but pair nicely if you shop at Sobeys or FreshCo and want a simple backup card.',
             },
         ],
         faqs: [
@@ -575,6 +581,204 @@ export const HUBS: HubDefinition[] = [
             },
         ],
     },
+    {
+        slug: 'recurring-bills',
+        title: 'Best Credit Cards for Recurring Bills in Canada (2027)',
+        h1: 'Best Credit Cards for Recurring Bills in Canada (2027)',
+        description:
+            'Compare the best Canadian credit cards for pre-authorized bills, phone/internet, utilities, and streaming subscriptions in 2027 — up to 4%–5x back.',
+        intro:
+            'Pre-authorized recurring bills — cell phone plans, home internet, gym memberships, streaming subscriptions, and select utilities — quietly add up to hundreds of dollars every month. Putting those bills on a card with a dedicated recurring-bill multiplier earns 2% to 4% cash back (or 5x points) automatically on autopilot.',
+        navLabel: 'Recurring Bills',
+        teaser: 'Earn 2%–5x on pre-authorized bills, utilities & streaming',
+        guideNote:
+            'Also paying rent or property taxes? Check our guide on [paying rent and taxes with a credit card in Canada](/guides/pay-rent-taxes-credit-card-canada/).',
+        analysis: [
+            {
+                heading: 'Top recurring-bill cards in Canada',
+                body: 'The [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) sets the cash-back pace at 4% on recurring bill payments and groceries (up to its annual cap), while the [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) earns 5x MBNA Rewards on household utilities, digital media, and memberships. At $0 annual fee, the [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) lets you pick Recurring Bill Payments as a 2% category, and the [TD Cash Back Visa Infinite](/card/td-cash-back-visa-infinite-card/) earns 3% on pre-authorized bills.',
+            },
+            {
+                heading: 'Check merchant coding before assuming every bill qualifies',
+                body: 'Issuers classify recurring payments using the merchant’s billing flag, not just the company name. Paying a phone or internet bill manually each month can code as regular spend instead of a pre-authorized recurring payment — set up automatic billing on the provider’s portal to capture the bonus rate consistently.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Which Canadian credit card earns the most on recurring bills?',
+                answer: 'For pure cash back, the [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) earns 4% on eligible recurring bill payments. For points, the [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) earns 5x points on eligible household utilities, memberships, and digital media.',
+            },
+            {
+                question: 'Can I earn credit card rewards on property taxes or hydro bills in Canada?',
+                answer: 'Most municipalities don’t take credit cards directly without a 1.75%–2.5% third-party fee. However, [Triangle World Elite Mastercard](/card/triangle-world-elite-mastercard/) and [Triangle Mastercard](/card/triangle-mastercard/) let you pay select Canadian utilities, tuition, and property taxes through Canadian Tire’s online bill-pay portal with no fee and still earn 1% in CT Money.',
+            },
+        ],
+    },
+    {
+        slug: 'mobile-insurance',
+        title: 'Best Credit Cards with Cell Phone Insurance in Canada (2027)',
+        h1: 'Best Credit Cards with Mobile Device Insurance in Canada (2027)',
+        description:
+            'Compare Canadian credit cards that include mobile device insurance in 2027: up to $1,000–$1,500 coverage for cracked screens, theft, or loss — including $0 fee cards.',
+        intro:
+            'Mobile device insurance on a Canadian credit card can replace $15–$25/month carrier protection plans — covering smartphones and tablets for up to two years against accidental damage, theft, or loss up to $1,000 to $1,500 (minus depreciation and deductible). To activate coverage, you must either buy the device outright on the card or pay every monthly financed installment and wireless bill on that card.',
+        navLabel: 'Phone Insurance',
+        teaser: 'Up to $1,000–$1,500 cell phone & tablet coverage included',
+        guideNote:
+            'Learn how depreciation, deductibles, and carrier financing rules work in our [mobile device insurance guide](/guides/mobile-device-insurance-credit-cards-canada/).',
+        analysis: [
+            {
+                heading: 'How to make sure your claim won’t be denied',
+                body: 'Most Canadian mobile device policies require you to charge **100% of the purchase price** (if bought outright) OR **every monthly wireless plan and device-financing payment** to the insured credit card from the date of activation. Switching your phone bill to another card halfway through a 24-month contract usually voids coverage.',
+            },
+            {
+                heading: 'Standout cards with mobile device coverage',
+                body: 'Popular Canadian cards with up to $1,000–$1,500 mobile device insurance include [American Express Cobalt](/card/american-express-cobalt-card/), [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/), [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/), [Scotiabank Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/), and even no-fee options like [Tangerine Money-Back World Mastercard](/card/tangerine-money-back-world-mastercard/) and [BMO Eclipse Rise](/card/bmo-eclipse-rise-visa-card/).',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Does credit card mobile device insurance cover financed phones from Rogers, Bell, or Telus?',
+                answer: 'Yes on most Canadian policies — provided you charge any upfront down payment and **every monthly carrier bill** (including the device financing installment) to that same credit card without interruption. Always check the card’s Certificate of Insurance.',
+            },
+            {
+                question: 'Are there no-annual-fee Canadian credit cards with cell phone insurance?',
+                answer: 'Yes. Several $0 annual fee Canadian cards — including [Tangerine Money-Back World Mastercard](/card/tangerine-money-back-world-mastercard/), [BMO Eclipse Rise Visa](/card/bmo-eclipse-rise-visa-card/), and select no-fee bank cards on this list — include up to $1,000 in mobile device insurance.',
+            },
+        ],
+    },
+    {
+        slug: 'no-income-requirement',
+        title: 'Best Credit Cards With No Minimum Income in Canada (2027)',
+        h1: 'Best Credit Cards With No Minimum Income in Canada (2027)',
+        description:
+            'Compare the best Canadian credit cards with no $60k/$80k income threshold in 2027: Amex Cobalt, Rogers Red, Tangerine Money-Back, Simplii Cash Back, and more.',
+        intro:
+            'Visa Infinite ($60,000 personal / $100,000 household) and World Elite Mastercard ($80,000 personal / $150,000 household) cards lock out many Canadians — even those with excellent credit scores. Fortunately, several of Canada’s highest-earning cards, including American Express Cobalt and top no-fee cash-back cards, list no high minimum income hurdle.',
+        navLabel: 'No Min. Income',
+        teaser: 'Strong rewards & $0 fee cards without a $60k/$80k income wall',
+        guideNote:
+            'See how issuers verify income in our [low or no minimum income credit cards guide](/guides/credit-cards-low-income-no-minimum-canada/).',
+        analysis: [
+            {
+                heading: 'Why American Express cards stand out here',
+                body: 'Unlike Visa Infinite and World Elite Mastercard tiers, American Express Canada does not enforce a published $60,000 or $80,000 income floor on flagship cards like [American Express Cobalt](/card/american-express-cobalt-card/), [SimplyCash Preferred](/card/simplycash-preferred-card-from-american-express/), or [American Express Gold Rewards](/card/american-express-gold-rewards-card/). Approval depends on credit history and overall affordability rather than an arbitrary tier cutoff.',
+            },
+            {
+                heading: 'Best $0 fee Visa and Mastercard picks with low/no income floors',
+                body: 'If you want a $0 fee Visa or Mastercard with accessible approval requirements, look at [Rogers Red Mastercard](/card/rogers-red-mastercard/), [Tangerine Money-Back Credit Card](/card/tangerine-money-back-credit-card/), [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/), [BMO CashBack Mastercard](/card/bmo-cashback-mastercard/), and [PC Mastercard](/card/pc-mastercard/).',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Can I get a good rewards credit card in Canada if I earn under $60,000?',
+                answer: 'Yes. The [American Express Cobalt Card](/card/american-express-cobalt-card/) (5x groceries & dining), [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/) (only $12,000 minimum income), [Rogers Red Mastercard](/card/rogers-red-mastercard/), and [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/) all sit below the $60,000 Visa Infinite threshold.',
+            },
+            {
+                question: 'Does "no minimum income" mean guaranteed approval?',
+                answer: 'No. Issuers still check your Canadian credit score, debt-to-income ratio, and residency/age of majority. If you are building credit from scratch, start with a student or newcomer-friendly $0 fee card.',
+            },
+        ],
+    },
+    {
+        slug: 'newcomers',
+        title: 'Best Credit Cards for Newcomers to Canada (2027)',
+        h1: 'Best Credit Cards for Newcomers to Canada (2027)',
+        description:
+            'Compare the best Canadian credit cards for newcomers and permanent residents in 2027: build your Canadian credit history with $0 annual fee bank cards.',
+        intro:
+            'Arriving in Canada without a Canadian credit file makes getting approved for premium cards tough — even if you had strong credit back home. Every Big-5 Canadian bank offers newcomer banking packages that pair a chequing account with an accessible $0 annual fee credit card so you can start reporting on-time payments to Equifax and TransUnion immediately.',
+        navLabel: 'Newcomers',
+        teaser: 'Accessible $0 fee bank cards to build Canadian credit history',
+        guideNote:
+            'Step-by-step approval tips for permanent residents and work-permit holders: read [credit cards for newcomers to Canada](/guides/credit-cards-for-newcomers-canada/).',
+        analysis: [
+            {
+                heading: 'Start with your newcomer banking bundle',
+                body: 'RBC, TD, Scotiabank, BMO, CIBC, and National Bank all run dedicated newcomer programs that waive chequing fees for 12+ months and approve eligible newcomers for an unsecured $0 credit card (such as [Scotiabank Scene+ Visa](/card/scotiabank-scene-plus-visa-card/), [BMO CashBack Mastercard](/card/bmo-cashback-mastercard/), [CIBC Dividend Visa](/card/cibc-dividend-visa-card/), [TD Cash Back Visa](/card/td-cash-back-visa-card/), or [RBC Cash Back Mastercard](/card/rbc-cash-back-mastercard/)) without prior Canadian credit history.',
+            },
+            {
+                heading: 'How to build a 720+ Canadian credit score in your first year',
+                body: 'Keep your monthly statement balance below 30% of your credit limit, pay every statement in full before the due date, and keep your first $0 annual fee card open permanently to anchor your average credit history length. After 6 to 12 months of clean history, you can graduate to higher-earning rewards cards.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Can newcomers get an unsecured credit card in Canada with no Canadian credit history?',
+                answer: 'Yes. Through Big-5 bank newcomer packages (RBC, TD, Scotiabank, BMO, CIBC) and National Bank, eligible permanent residents, foreign workers, and international students can qualify for unsecured $0 annual fee credit cards upon opening a Canadian bank account — often without a security deposit.',
+            },
+            {
+                question: 'Does my U.S. or international credit score transfer to Canada?',
+                answer: 'Standard credit bureaus don’t automatically transfer foreign scores to Equifax Canada or TransUnion Canada. However, American Express Global Transfer lets existing Amex cardholders from select countries use their foreign Amex history to apply for a Canadian Amex card.',
+            },
+        ],
+    },
+    {
+        slug: 'westjet',
+        title: 'Best WestJet Credit Cards in Canada (2027), Compared',
+        h1: 'Best WestJet Credit Cards in Canada (2027)',
+        description:
+            'Compare WestJet RBC credit cards and RBC Avion cards that convert to WestJet points in 2027: free first checked bags, annual companion vouchers, fees & reviews.',
+        intro:
+            'WestJet Rewards is backed exclusively by RBC in Canada through two cobranded Mastercards — plus RBC Avion cards that let you convert Avion points directly into WestJet points. If you fly out of Calgary, Edmonton, Vancouver, or Winnipeg on WestJet even once or twice a year, the free first checked bag and annual companion voucher can outweigh the annual fee quickly.',
+        navLabel: 'WestJet',
+        teaser: 'WestJet points, free checked bags & companion vouchers',
+        guideNote:
+            'Wondering what WestJet points are worth? Check [100 WestJet points = $1 CAD in our points value calculator](/tools/points-value-calculator/?program=westjet-points).',
+        analysis: [
+            {
+                heading: 'WestJet RBC World Elite vs. WestJet RBC Mastercard',
+                body: 'The [WestJet RBC World Elite Mastercard](/card/westjet-rbc-world-elite-mastercard/) ($139/yr, $80k personal / $150k household income) is the flagship pick: 2x WestJet points on WestJet flights, groceries, gas, EV charging, and transit, 1.5x everywhere else, a free first checked bag for you and up to 8 companions, and an annual companion voucher after $5,000 in annual spend. The entry [WestJet RBC Mastercard](/card/westjet-rbc-mastercard/) ($39/yr, no high income minimum) drops the checked bag and World Elite insurance.',
+            },
+            {
+                heading: 'When RBC Avion is the smarter WestJet card',
+                body: 'If you aren’t sure you’ll fly WestJet every single year, [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) lets you keep flexible Avion points (redeemable on any airline via the Air Travel Redemption Schedule) and convert to WestJet points only when you actually need them.',
+            },
+        ],
+        faqs: [
+            {
+                question: 'How much are WestJet points worth in 2027?',
+                answer: 'WestJet points redeem at a clean baseline of 100 points = $1 CAD (1.0¢ per point) toward eligible WestJet flights and WestJet Vacations, with no expiry. Test any balance in our [points value calculator](/tools/points-value-calculator/?program=westjet-points).',
+            },
+            {
+                question: 'Does the WestJet RBC World Elite Mastercard work at Costco Canada?',
+                answer: 'Yes. Because it runs on the Mastercard network, it works inside Costco Canada warehouses and earns 1.5 WestJet points per dollar on general purchases (1.5% toward WestJet travel).',
+            },
+        ],
+    },
+    {
+        slug: 'hotel',
+        title: 'Best Hotel Credit Cards in Canada (2027), Compared',
+        h1: 'Best Hotel Credit Cards in Canada (2027)',
+        description:
+            'Compare the best Canadian credit cards for hotel stays in 2027: Marriott Bonvoy Amex free night awards, Hyatt & hotel transfer partners, and flexible travel points.',
+        intro:
+            'Canada has fewer dedicated cobranded hotel cards than the U.S., led by the Marriott Bonvoy American Express Card — which is why many Canadian travellers pair a Marriott Bonvoy card (for its annual 35,000-point Free Night Award) with flexible points cards like Amex Membership Rewards, Scene+, or TD Rewards that cover any hotel chain or boutique stay.',
+        navLabel: 'Hotels',
+        teaser: 'Marriott Bonvoy free nights, hotel status & flexible points',
+        guideNote:
+            'Check what Marriott Bonvoy points are worth in CAD using our [points value calculator](/tools/points-value-calculator/?program=marriott-bonvoy).',
+        analysis: [
+            {
+                heading: 'Marriott Bonvoy Amex vs. flexible travel points for hotels',
+                body: 'The [Marriott Bonvoy American Express Card](/card/marriott-bonvoy-american-express-card/) earns 5x Bonvoy points at Marriott properties, 2x everywhere else, 15 Elite Night Credits, and an Annual Free Night Award (up to 35,000 points) after year one — which alone often exceeds its annual fee. If you split nights across Hilton, Hyatt, IHG, and independent hotels, flexible cards like [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/) (Expedia for TD), [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (0% FX + Apply Points to Travel), or [The Platinum Card](/card/the-platinum-card/) (Fine Hotels + Resorts & Marriott/Hilton Gold status) keep you brand-agnostic.',
+            },
+            {
+                heading: 'Watch out for 2.5% foreign transaction fees on international hotels',
+                body: 'Paying for a U.S. or European hotel folio on a standard 2.5% FX Canadian card quietly adds $50 in currency fees on a $2,000 stay. For foreign hotel bills, use a 0% FX card from our [no foreign transaction fee cards list](/no-foreign-transaction-fee-credit-cards/) or check the break-even in our [FX fee calculator](/tools/fx-fee-calculator/).',
+            },
+        ],
+        faqs: [
+            {
+                question: 'Is the Marriott Bonvoy American Express Card worth keeping after year one?',
+                answer: 'Usually yes if you stay at Marriott properties at least once a year and redeem the annual 35,000-point Free Night Award on a room that would otherwise cost $200–$350+ CAD in cash.',
+            },
+            {
+                question: 'Which Canadian credit cards give automatic hotel elite status?',
+                answer: 'The [Marriott Bonvoy American Express Card](/card/marriott-bonvoy-american-express-card/) includes automatic Marriott Bonvoy Silver Elite status (and 15 Elite Night Credits), while [The Platinum Card from American Express](/card/the-platinum-card/) includes automatic Marriott Bonvoy Gold Elite and Hilton Honors Gold status upon enrollment.',
+            },
+        ],
+    },
 ];
 
 const hubsBySlug = Object.fromEntries(HUBS.map((hub) => [hub.slug, hub])) as Record<
@@ -780,6 +984,101 @@ export function isTravelInsuranceCard(card: CreditCard): boolean {
     return /travel medical|emergency medical|trip cancellation|trip interruption/i.test(text);
 }
 
+export function isRecurringBillsCard(card: CreditCard): boolean {
+    if (isLowInterestCard(card) || isUsDollarCard(card)) {
+        return false;
+    }
+    const text = `${card.features} ${card.featuresDetailed}`;
+    if (/pre-authorized payments earn only/i.test(text)) {
+        return false;
+    }
+    return /\brecurring\s+(?:bill|payment|payments|bills|subscriptions?)|pre-authorized\s+(?:bill|payment|payments|bills)|\bstreaming\b|household utilit/i.test(
+        text,
+    );
+}
+
+export function isMobileInsuranceCard(card: CreditCard): boolean {
+    const text = `${card.insurance} ${card.features} ${card.featuresDetailed}`;
+    return /mobile device/i.test(text);
+}
+
+export function isNoIncomeRequirementCard(card: CreditCard): boolean {
+    if (isUsDollarCard(card)) {
+        return false;
+    }
+    const name = card.creditCardName.toLowerCase();
+    if (/infinite privilege|world elite|world legend|world mastercard|visa infinite/.test(name)) {
+        return false;
+    }
+    const elig = `${card.cardEligibility} ${card.featuresDetailed}`.replace(/,/g, '');
+    const personal =
+        elig.match(/\$(\d{5,6})\s*(?:minimum\s+)?(?:annual\s+)?(?:personal|individual)/i) ||
+        elig.match(/(?:personal|individual)\s+(?:annual\s+)?income\s+of\s+(?:at\s+least\s+)?\$(\d{5,6})/i);
+    if (personal && parseInt(personal[1], 10) >= 50000) {
+        return false;
+    }
+    return true;
+}
+
+const NEWCOMER_BANKS = /^(rbc|td|cibc|scotiabank|bmo|national bank|tangerine|simplii financial|pc financial|american express)$/i;
+
+export function isNewcomerCard(card: CreditCard): boolean {
+    if (isUsDollarCard(card) || isStudentCard(card)) {
+        return false;
+    }
+    const elig = `${card.cardEligibility} ${card.features} ${card.featuresDetailed}`;
+    if (/\bnewcomer/i.test(elig)) {
+        return true;
+    }
+    return (
+        isNoAnnualFeeCard(card) &&
+        isNoIncomeRequirementCard(card) &&
+        NEWCOMER_BANKS.test(card.issuer.trim())
+    );
+}
+
+export function isWestJetCard(card: CreditCard): boolean {
+    if (/westjet/i.test(`${card.creditCardName} ${card.rewardsProgram}`)) {
+        return true;
+    }
+    // RBC Avion Visa cards convert directly to WestJet points
+    return /^rbc-avion-visa-(infinite|infinite-privilege|platinum)$/.test(card.slug);
+}
+
+const HOTEL_BOOKING_SLUGS = new Set([
+    'marriott-bonvoy-american-express-card',
+    'the-platinum-card',
+    'american-express-gold-rewards-card',
+    'american-express-cobalt-card',
+    'american-express-green-card',
+    'scotiabank-passport-visa-infinite-card',
+    'scotiabank-passport-visa-infinite-privilege-card',
+    'scotiabank-gold-american-express-card',
+    'td-first-class-travel-visa-infinite-card',
+    'td-platinum-travel-visa-card',
+    'td-rewards-visa-card',
+    'rbc-avion-visa-infinite',
+    'rbc-avion-visa-infinite-privilege',
+    'cibc-aventura-visa-infinite-card',
+    'cibc-aventura-visa-infinite-privilege-card',
+    'national-bank-world-elite-mastercard',
+    'bmo-ascend-world-elite-mastercard',
+]);
+
+export function isHotelCard(card: CreditCard): boolean {
+    if (isUsDollarCard(card) || isLowInterestCard(card)) {
+        return false;
+    }
+    if (HOTEL_BOOKING_SLUGS.has(card.slug)) {
+        return true;
+    }
+    if (/marriott|bonvoy|hilton|hyatt/i.test(`${card.creditCardName} ${card.rewardsProgram}`)) {
+        return true;
+    }
+    const text = `${card.features} ${card.featuresDetailed}`;
+    return /\bmarriott\b|\bhilton\b|\bhyatt\b|fine hotels|hotel credit|expedia for td/i.test(text);
+}
+
 export function filterCardsForHub(cards: CreditCard[], slug: HubSlug): CreditCard[] {
     switch (slug) {
         case 'travel':
@@ -818,6 +1117,18 @@ export function filterCardsForHub(cards: CreditCard[], slug: HubSlug): CreditCar
             return cards.filter(isBalanceTransferCard);
         case 'travel-insurance':
             return cards.filter(isTravelInsuranceCard);
+        case 'recurring-bills':
+            return cards.filter(isRecurringBillsCard);
+        case 'mobile-insurance':
+            return cards.filter(isMobileInsuranceCard);
+        case 'no-income-requirement':
+            return cards.filter(isNoIncomeRequirementCard);
+        case 'newcomers':
+            return cards.filter(isNewcomerCard);
+        case 'westjet':
+            return cards.filter(isWestJetCard);
+        case 'hotel':
+            return cards.filter(isHotelCard);
     }
 }
 

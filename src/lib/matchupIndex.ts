@@ -1,6 +1,6 @@
 /**
- * Lightweight lookup index of all 71 curated /compare/[slug]/ matchups.
- * Kept dependency-free so client islands (Header, CompareContent) can route
+ * Lightweight lookup index of all 123 curated /compare/[slug]/ matchups.
+ * Kept dependency-free so client islands (Header, CompareContent, ComboBuilder) can route
  * 2-card selections directly to curated head-to-head pages without bundling
  * spendCalculator.ts.
  */
@@ -438,6 +438,318 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
         "cardA": "scotiabank-scene-plus-visa-card-for-students",
         "cardB": "scotiabank-american-express-card-for-students",
         "label": "Scotiabank Scene+ Student Visa vs Scotiabank Amex Student"
+    },
+    {
+        "slug": "amex-cobalt-vs-rbc-avion-visa-infinite",
+        "cardA": "american-express-cobalt-card",
+        "cardB": "rbc-avion-visa-infinite",
+        "label": "Amex Cobalt vs RBC Avion Visa Infinite"
+    },
+    {
+        "slug": "amex-cobalt-vs-cibc-aventura-visa-infinite",
+        "cardA": "american-express-cobalt-card",
+        "cardB": "cibc-aventura-visa-infinite-card",
+        "label": "Amex Cobalt vs CIBC Aventura Visa Infinite"
+    },
+    {
+        "slug": "amex-cobalt-vs-scotiabank-passport-visa-infinite",
+        "cardA": "american-express-cobalt-card",
+        "cardB": "scotiabank-passport-visa-infinite-card",
+        "label": "Amex Cobalt vs Scotiabank Passport Visa Infinite"
+    },
+    {
+        "slug": "amex-cobalt-vs-rogers-red-world-elite",
+        "cardA": "american-express-cobalt-card",
+        "cardB": "rogers-red-world-elite-mastercard",
+        "label": "Amex Cobalt vs Rogers Red World Elite"
+    },
+    {
+        "slug": "amex-cobalt-vs-scotia-momentum-visa-infinite",
+        "cardA": "american-express-cobalt-card",
+        "cardB": "scotia-momentum-visa-infinite-card",
+        "label": "Amex Cobalt vs Scotia Momentum Visa Infinite"
+    },
+    {
+        "slug": "amex-gold-rewards-vs-scotiabank-passport-visa-infinite",
+        "cardA": "american-express-gold-rewards-card",
+        "cardB": "scotiabank-passport-visa-infinite-card",
+        "label": "Amex Gold Rewards vs Scotiabank Passport Visa Infinite"
+    },
+    {
+        "slug": "amex-gold-rewards-vs-rbc-avion-visa-infinite",
+        "cardA": "american-express-gold-rewards-card",
+        "cardB": "rbc-avion-visa-infinite",
+        "label": "Amex Gold Rewards vs RBC Avion Visa Infinite"
+    },
+    {
+        "slug": "amex-gold-rewards-vs-td-first-class-travel-visa-infinite",
+        "cardA": "american-express-gold-rewards-card",
+        "cardB": "td-first-class-travel-visa-infinite-card",
+        "label": "Amex Gold Rewards vs TD First Class Travel"
+    },
+    {
+        "slug": "td-first-class-travel-vs-cibc-aventura-visa-infinite",
+        "cardA": "td-first-class-travel-visa-infinite-card",
+        "cardB": "cibc-aventura-visa-infinite-card",
+        "label": "TD First Class Travel vs CIBC Aventura Visa Infinite"
+    },
+    {
+        "slug": "td-first-class-travel-vs-scotiabank-passport-visa-infinite",
+        "cardA": "td-first-class-travel-visa-infinite-card",
+        "cardB": "scotiabank-passport-visa-infinite-card",
+        "label": "TD First Class Travel vs Scotiabank Passport Visa Infinite"
+    },
+    {
+        "slug": "bmo-eclipse-visa-infinite-vs-scotiabank-gold-amex",
+        "cardA": "bmo-eclipse-visa-infinite-card",
+        "cardB": "scotiabank-gold-american-express-card",
+        "label": "BMO eclipse Visa Infinite vs Scotiabank Gold Amex"
+    },
+    {
+        "slug": "td-cash-back-visa-infinite-vs-bmo-cashback-world-elite",
+        "cardA": "td-cash-back-visa-infinite-card",
+        "cardB": "bmo-cashback-world-elite-mastercard",
+        "label": "TD Cash Back Visa Infinite vs BMO CashBack World Elite"
+    },
+    {
+        "slug": "td-cash-back-visa-infinite-vs-simplycash-preferred",
+        "cardA": "td-cash-back-visa-infinite-card",
+        "cardB": "simplycash-preferred-card-from-american-express",
+        "label": "TD Cash Back Visa Infinite vs SimplyCash Preferred Amex"
+    },
+    {
+        "slug": "cibc-dividend-visa-infinite-vs-simplycash-preferred",
+        "cardA": "cibc-dividend-visa-infinite-card",
+        "cardB": "simplycash-preferred-card-from-american-express",
+        "label": "CIBC Dividend Visa Infinite vs SimplyCash Preferred Amex"
+    },
+    {
+        "slug": "cibc-dividend-visa-infinite-vs-rogers-red-world-elite",
+        "cardA": "cibc-dividend-visa-infinite-card",
+        "cardB": "rogers-red-world-elite-mastercard",
+        "label": "CIBC Dividend Visa Infinite vs Rogers Red World Elite"
+    },
+    {
+        "slug": "scotia-momentum-visa-infinite-vs-rogers-red-world-elite",
+        "cardA": "scotia-momentum-visa-infinite-card",
+        "cardB": "rogers-red-world-elite-mastercard",
+        "label": "Scotia Momentum Visa Infinite vs Rogers Red World Elite"
+    },
+    {
+        "slug": "td-cash-back-visa-infinite-vs-rogers-red-world-elite",
+        "cardA": "td-cash-back-visa-infinite-card",
+        "cardB": "rogers-red-world-elite-mastercard",
+        "label": "TD Cash Back Visa Infinite vs Rogers Red World Elite"
+    },
+    {
+        "slug": "rbc-cash-back-preferred-vs-scotia-momentum-visa-infinite",
+        "cardA": "rbc-cash-back-preferred-world-elite-mastercard",
+        "cardB": "scotia-momentum-visa-infinite-card",
+        "label": "RBC Cash Back Preferred WE vs Scotia Momentum Visa Infinite"
+    },
+    {
+        "slug": "rbc-cash-back-preferred-vs-rogers-red-world-elite",
+        "cardA": "rbc-cash-back-preferred-world-elite-mastercard",
+        "cardB": "rogers-red-world-elite-mastercard",
+        "label": "RBC Cash Back Preferred WE vs Rogers Red World Elite"
+    },
+    {
+        "slug": "mbna-smart-cash-world-vs-bmo-cashback-world-elite",
+        "cardA": "mbna-smart-cash-world-mastercard",
+        "cardB": "bmo-cashback-world-elite-mastercard",
+        "label": "MBNA Smart Cash World vs BMO CashBack World Elite"
+    },
+    {
+        "slug": "rogers-red-mastercard-vs-tangerine-money-back",
+        "cardA": "rogers-red-mastercard",
+        "cardB": "tangerine-money-back-credit-card",
+        "label": "Rogers Red Mastercard vs Tangerine Money-Back"
+    },
+    {
+        "slug": "rogers-red-mastercard-vs-cibc-costco-mastercard",
+        "cardA": "rogers-red-mastercard",
+        "cardB": "cibc-costco-mastercard",
+        "label": "Rogers Red Mastercard vs CIBC Costco Mastercard"
+    },
+    {
+        "slug": "rogers-red-mastercard-vs-simplii-financial-cash-back-visa",
+        "cardA": "rogers-red-mastercard",
+        "cardB": "simplii-financial-cash-back-visa",
+        "label": "Rogers Red Mastercard vs Simplii Cash Back Visa"
+    },
+    {
+        "slug": "rogers-red-mastercard-vs-bmo-cashback-mastercard",
+        "cardA": "rogers-red-mastercard",
+        "cardB": "bmo-cashback-mastercard",
+        "label": "Rogers Red Mastercard vs BMO CashBack Mastercard"
+    },
+    {
+        "slug": "bmo-cashback-mastercard-vs-cibc-dividend-visa",
+        "cardA": "bmo-cashback-mastercard",
+        "cardB": "cibc-dividend-visa-card",
+        "label": "BMO CashBack Mastercard vs CIBC Dividend Visa"
+    },
+    {
+        "slug": "bmo-cashback-mastercard-vs-td-cash-back-visa",
+        "cardA": "bmo-cashback-mastercard",
+        "cardB": "td-cash-back-visa-card",
+        "label": "BMO CashBack Mastercard vs TD Cash Back Visa"
+    },
+    {
+        "slug": "bmo-cashback-mastercard-vs-rbc-cash-back-mastercard",
+        "cardA": "bmo-cashback-mastercard",
+        "cardB": "rbc-cash-back-mastercard",
+        "label": "BMO CashBack Mastercard vs RBC Cash Back Mastercard"
+    },
+    {
+        "slug": "cibc-dividend-visa-vs-td-cash-back-visa",
+        "cardA": "cibc-dividend-visa-card",
+        "cardB": "td-cash-back-visa-card",
+        "label": "CIBC Dividend Visa vs TD Cash Back Visa"
+    },
+    {
+        "slug": "cibc-dividend-visa-vs-scotia-momentum-no-fee-visa",
+        "cardA": "cibc-dividend-visa-card",
+        "cardB": "scotia-momentum-no-fee-visa-card",
+        "label": "CIBC Dividend Visa vs Scotia Momentum No-Fee Visa"
+    },
+    {
+        "slug": "simplii-financial-cash-back-visa-vs-simplycash-amex",
+        "cardA": "simplii-financial-cash-back-visa",
+        "cardB": "simplycash-card-from-american-express",
+        "label": "Simplii Cash Back Visa vs SimplyCash Amex"
+    },
+    {
+        "slug": "amex-green-vs-tangerine-money-back",
+        "cardA": "american-express-green-card",
+        "cardB": "tangerine-money-back-credit-card",
+        "label": "Amex Green Card vs Tangerine Money-Back"
+    },
+    {
+        "slug": "amex-aeroplan-card-vs-amex-cobalt",
+        "cardA": "american-express-aeroplan-card",
+        "cardB": "american-express-cobalt-card",
+        "label": "Amex Aeroplan Card vs Amex Cobalt"
+    },
+    {
+        "slug": "cibc-aeroplan-visa-infinite-vs-rbc-avion-visa-infinite",
+        "cardA": "cibc-aeroplan-visa-infinite-card",
+        "cardB": "rbc-avion-visa-infinite",
+        "label": "CIBC Aeroplan Visa Infinite vs RBC Avion Visa Infinite"
+    },
+    {
+        "slug": "cibc-aeroplan-visa-infinite-vs-cibc-aventura-visa-infinite",
+        "cardA": "cibc-aeroplan-visa-infinite-card",
+        "cardB": "cibc-aventura-visa-infinite-card",
+        "label": "CIBC Aeroplan Visa Infinite vs CIBC Aventura Visa Infinite"
+    },
+    {
+        "slug": "td-aeroplan-visa-infinite-vs-td-first-class-travel",
+        "cardA": "td-aeroplan-visa-infinite-card",
+        "cardB": "td-first-class-travel-visa-infinite-card",
+        "label": "TD Aeroplan Visa Infinite vs TD First Class Travel"
+    },
+    {
+        "slug": "td-aeroplan-visa-infinite-vs-scotiabank-passport-visa-infinite",
+        "cardA": "td-aeroplan-visa-infinite-card",
+        "cardB": "scotiabank-passport-visa-infinite-card",
+        "label": "TD Aeroplan Visa Infinite vs Scotiabank Passport Visa Infinite"
+    },
+    {
+        "slug": "westjet-rbc-world-elite-vs-rbc-avion-visa-infinite",
+        "cardA": "westjet-rbc-world-elite-mastercard",
+        "cardB": "rbc-avion-visa-infinite",
+        "label": "WestJet RBC World Elite vs RBC Avion Visa Infinite"
+    },
+    {
+        "slug": "westjet-rbc-world-elite-vs-westjet-rbc-mastercard",
+        "cardA": "westjet-rbc-world-elite-mastercard",
+        "cardB": "westjet-rbc-mastercard",
+        "label": "WestJet RBC World Elite vs WestJet RBC Mastercard"
+    },
+    {
+        "slug": "bmo-ascend-world-elite-vs-rbc-avion-visa-infinite",
+        "cardA": "bmo-ascend-world-elite-mastercard",
+        "cardB": "rbc-avion-visa-infinite",
+        "label": "BMO Ascend World Elite vs RBC Avion Visa Infinite"
+    },
+    {
+        "slug": "bmo-ascend-world-elite-vs-cibc-aventura-visa-infinite",
+        "cardA": "bmo-ascend-world-elite-mastercard",
+        "cardB": "cibc-aventura-visa-infinite-card",
+        "label": "BMO Ascend World Elite vs CIBC Aventura Visa Infinite"
+    },
+    {
+        "slug": "marriott-bonvoy-amex-vs-amex-gold-rewards",
+        "cardA": "marriott-bonvoy-american-express-card",
+        "cardB": "american-express-gold-rewards-card",
+        "label": "Marriott Bonvoy Amex vs Amex Gold Rewards"
+    },
+    {
+        "slug": "amex-platinum-vs-td-aeroplan-visa-infinite-privilege",
+        "cardA": "the-platinum-card",
+        "cardB": "td-aeroplan-visa-infinite-privilege-credit-card",
+        "label": "Amex Platinum vs TD Aeroplan Infinite Privilege"
+    },
+    {
+        "slug": "amex-platinum-vs-amex-aeroplan-reserve",
+        "cardA": "the-platinum-card",
+        "cardB": "american-express-aeroplan-reserve-card",
+        "label": "Amex Platinum vs Amex Aeroplan Reserve"
+    },
+    {
+        "slug": "amex-aeroplan-reserve-vs-cibc-aeroplan-visa-infinite-privilege",
+        "cardA": "american-express-aeroplan-reserve-card",
+        "cardB": "cibc-aeroplan-visa-infinite-privilege-card",
+        "label": "Amex Aeroplan Reserve vs CIBC Aeroplan Infinite Privilege"
+    },
+    {
+        "slug": "bmo-eclipse-visa-infinite-privilege-vs-td-aeroplan-visa-infinite-privilege",
+        "cardA": "bmo-eclipse-visa-infinite-privilege-card",
+        "cardB": "td-aeroplan-visa-infinite-privilege-credit-card",
+        "label": "BMO eclipse Infinite Privilege vs TD Aeroplan Infinite Privilege"
+    },
+    {
+        "slug": "cibc-aventura-visa-infinite-privilege-vs-rbc-avion-visa-infinite-privilege",
+        "cardA": "cibc-aventura-visa-infinite-privilege-card",
+        "cardB": "rbc-avion-visa-infinite-privilege",
+        "label": "CIBC Aventura Infinite Privilege vs RBC Avion Infinite Privilege"
+    },
+    {
+        "slug": "rogers-red-world-legend-vs-rogers-red-world-elite",
+        "cardA": "rogers-red-world-legend-mastercard",
+        "cardB": "rogers-red-world-elite-mastercard",
+        "label": "Rogers Red World Legend vs Rogers Red World Elite"
+    },
+    {
+        "slug": "national-bank-syncro-vs-desjardins-flexi-visa",
+        "cardA": "national-bank-syncro-mastercard",
+        "cardB": "desjardins-flexi-visa",
+        "label": "National Bank Syncro vs Desjardins Flexi Visa"
+    },
+    {
+        "slug": "national-bank-syncro-vs-mbna-true-line",
+        "cardA": "national-bank-syncro-mastercard",
+        "cardB": "mbna-true-line-mastercard",
+        "label": "National Bank Syncro vs MBNA True Line Mastercard"
+    },
+    {
+        "slug": "cibc-select-visa-vs-mbna-true-line",
+        "cardA": "cibc-select-visa-card",
+        "cardB": "mbna-true-line-mastercard",
+        "label": "CIBC Select Visa vs MBNA True Line Mastercard"
+    },
+    {
+        "slug": "bmo-us-dollar-mastercard-vs-td-us-dollar-visa",
+        "cardA": "bmo-u-s-dollar-mastercard",
+        "cardB": "td-u-s-dollar-visa-card",
+        "label": "BMO U.S. Dollar Mastercard vs TD U.S. Dollar Visa"
+    },
+    {
+        "slug": "rbc-us-dollar-visa-gold-vs-cibc-us-dollar-aventura-gold",
+        "cardA": "rbc-u-s-dollar-visa-gold",
+        "cardB": "cibc-u-s-dollar-aventura-gold-visa-card",
+        "label": "RBC U.S. Dollar Visa Gold vs CIBC U.S. Dollar Aventura Gold"
     }
 ];
 

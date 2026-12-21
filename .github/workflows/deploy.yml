@@ -51,6 +51,8 @@ jobs:
           test -f dist/index.html
           test -f dist/ads.txt
           test -f dist/robots.txt
+          test -f dist/llms.txt
+          test -f dist/sitemap.xml
           ls dist/card | wc -l
 
       - uses: actions/upload-artifact@v4
@@ -91,3 +93,26 @@ jobs:
           code=$(curl -sL -c /tmp/cj -b /tmp/cj -o /dev/null -w '%{http_code}' https://canadiancreditcardfinder.com/)
           echo "Homepage HTTP $code"
           test "$code" = "200"
+
+      - name: Ping IndexNow with sitemap URLs
+        continue-on-error: true
+        run: |
+          node -e '
+            const fs = require("fs");
+            const xml = fs.readFileSync("dist/sitemap.xml", "utf8");
+            const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+            const key = "a55745c7e3850391ff646f4d6a956b85";
+            const payload = {
+              host: "canadiancreditcardfinder.com",
+              key,
+              keyLocation: `https://canadiancreditcardfinder.com/${key}.txt`,
+              urlList: urls,
+            };
+            fetch("https://api.indexnow.org/IndexNow", {
+              method: "POST",
+              headers: { "Content-Type": "application/json; charset=utf-8" },
+              body: JSON.stringify(payload),
+            }).then((res) => {
+              console.log(`IndexNow submitted ${urls.length} URLs -> HTTP ${res.status}`);
+            });
+          '

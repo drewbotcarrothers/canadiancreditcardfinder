@@ -27,6 +27,12 @@ export const RELATED_GUIDE_IDS_BY_HUB = {
     'first-year-free': ['welcome-bonus-eligibility-rules-canada', 'best-no-annual-fee-credit-cards-canada'],
     'balance-transfer': ['balance-transfers-explained-canada', 'low-interest-vs-rewards-credit-cards-canada'],
     'travel-insurance': ['credit-card-travel-insurance-explained-canada', 'car-rental-insurance-credit-cards-canada'],
+    'recurring-bills': ['best-cash-back-credit-cards-canada', 'pay-rent-taxes-credit-card-canada'],
+    'mobile-insurance': ['mobile-device-insurance-credit-cards-canada', 'purchase-protection-extended-warranty-canada'],
+    'no-income-requirement': ['credit-cards-low-income-no-minimum-canada', 'visa-infinite-world-elite-income-requirements-canada'],
+    newcomers: ['credit-cards-for-newcomers-canada', 'how-credit-scores-work-canada'],
+    westjet: ['how-to-choose-travel-credit-card-canada', 'credit-card-points-value-canada'],
+    hotel: ['how-to-choose-travel-credit-card-canada', 'credit-card-points-value-canada'],
 } as const satisfies Record<HubSlug, readonly [string, ...string[]]>;
 
 /** Issuer hub slug → guide id(s). Only issuers with a matching guide are listed. */

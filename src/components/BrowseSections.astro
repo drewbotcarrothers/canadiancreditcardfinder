@@ -111,6 +111,33 @@ const USE_CASE_ICONS: Record<Exclude<HubSlug, 'no-annual-fee'>, IconPart[]> = {
         { tag: 'path', d: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z' },
         { tag: 'path', d: 'm9 12 2 2 4-4' },
     ],
+    'recurring-bills': [
+        { tag: 'path', d: 'M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8' },
+        { tag: 'path', d: 'M3 3v5h5' },
+        { tag: 'path', d: 'M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16' },
+        { tag: 'path', d: 'M16 16h5v5' },
+    ],
+    'mobile-insurance': [
+        { tag: 'rect', x: 5, y: 2, width: 14, height: 20, rx: 2 },
+        { tag: 'path', d: 'M12 18h.01' },
+    ],
+    'no-income-requirement': [
+        { tag: 'circle', cx: 12, cy: 12, r: 10 },
+        { tag: 'path', d: 'm9 12 2 2 4-4' },
+    ],
+    newcomers: [
+        { tag: 'circle', cx: 12, cy: 12, r: 10 },
+        { tag: 'path', d: 'M2 12h20' },
+        { tag: 'path', d: 'M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z' },
+    ],
+    westjet: [
+        { tag: 'path', d: 'M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z' },
+    ],
+    hotel: [
+        { tag: 'path', d: 'M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8' },
+        { tag: 'path', d: 'M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4' },
+        { tag: 'path', d: 'M2 16h20' },
+    ],
 };
 
 const ISSUER_BADGES: Record<IssuerHubSlug, { label: string; bg: string }> = {
