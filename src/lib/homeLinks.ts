@@ -121,6 +121,7 @@ export const HOME_GUIDE_GROUPS: { heading: string; links: { href: string; label:
         heading: 'Tools, data & offers',
         links: [
             { href: '/finder/?mode=calculator', label: 'Spend Calculator', note: 'exact net $/yr & 2-card combos' },
+            { href: '/tools/credit-card-combo-builder/', label: '2-Card Combo Builder', note: 'pair any 2 cards & share your wallet' },
             { href: '/compare/', label: 'Head-to-head comparisons', note: '70+ Canadian card vs card matchups' },
             { href: '/tools/points-value-calculator/', label: 'Points value calculator', note: 'Aeroplan, Aventura, WestJet, Bonvoy & more' },
             { href: '/tools/balance-transfer-calculator/', label: 'Balance transfer calculator', note: '0% promo payoff & fee savings' },

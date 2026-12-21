@@ -82,7 +82,7 @@ export default function Header() {
                                 Stacks
                             </a>
                             <a
-                                href="/tools/points-value-calculator/"
+                                href="/tools/"
                                 className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
                             >
                                 Tools
@@ -159,6 +159,20 @@ export default function Header() {
                                     onClick={() => setMobileMenuOpen(false)}
                                 >
                                     Stacks
+                                </a>
+                                <a
+                                    href="/tools/"
+                                    className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                    onClick={() => setMobileMenuOpen(false)}
+                                >
+                                    All Tools &amp; Calculators
+                                </a>
+                                <a
+                                    href="/tools/credit-card-combo-builder/"
+                                    className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                    onClick={() => setMobileMenuOpen(false)}
+                                >
+                                    2-Card Combo Builder
                                 </a>
                                 <a
                                     href="/tools/points-value-calculator/"

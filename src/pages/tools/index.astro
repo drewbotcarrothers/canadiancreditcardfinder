@@ -1,0 +1,182 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Byline from '../../components/Byline.astro';
+import HubLinks from '../../components/HubLinks.astro';
+import { authorJsonLd, publisherJsonLd } from '../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../lib/breadcrumbs';
+import { lastModified } from '../../lib/contentDates';
+import { getDataFetchedAt } from '../../lib/data';
+
+const dataFetchedAt = getDataFetchedAt();
+const pageUpdated = lastModified('src/pages/tools/index.astro');
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const title = 'Canadian Credit Card Calculators & Tools (2027)';
+const description =
+    'Free interactive Canadian credit card calculators: Spend Calculator, 2-Card Combo Builder, Aeroplan & Points Value Calculator, Balance Transfer Savings, FX Fee Calculator & Credit Card Index.';
+
+const tools = [
+    {
+        href: '/finder/?mode=calculator',
+        badge: 'Most Popular',
+        title: 'Spend Calculator & Card Finder',
+        summary:
+            'Enter your monthly groceries, dining, gas, recurring bills, and travel to rank 100+ Canadian cards by real net annual value after annual fees, welcome bonuses, and FX charges.',
+        cta: 'Open Spend Calculator →',
+    },
+    {
+        href: '/tools/credit-card-combo-builder/',
+        badge: 'New',
+        title: '2-Card Credit Card Combo Builder',
+        summary:
+            'Pair any two Canadian rewards or cash-back cards (like Amex Cobalt + Rogers Red World Elite or Passport VI), see which card to tap in each category, and share your combo link.',
+        cta: 'Build a 2-Card Combo →',
+    },
+    {
+        href: '/tools/points-value-calculator/',
+        badge: '10 Programs',
+        title: 'Credit Card Points Value Calculator',
+        summary:
+            'Convert balances to CAD across Aeroplan, CIBC Aventura, WestJet points, Marriott Bonvoy, Amex MR, RBC Avion, Scene+, TD Rewards, BMO Rewards, and PC Optimum — or grade any flight/hotel redemption.',
+        cta: 'Calculate Points Value →',
+    },
+    {
+        href: '/tools/balance-transfer-calculator/',
+        badge: 'Debt Payoff',
+        title: 'Balance Transfer Savings Calculator',
+        summary:
+            'Model 0% promotional balance transfer windows, 1%–3% transfer fees, post-promo revert APRs, and monthly payoff schedules against a typical 20.99% Canadian credit card.',
+        cta: 'Estimate Transfer Savings →',
+    },
+    {
+        href: '/tools/fx-fee-calculator/',
+        badge: 'Travel Math',
+        title: 'Foreign Transaction Fee Calculator',
+        summary:
+            'See how much the standard 2.5% Canadian foreign currency markup costs you on travel abroad and USD online shopping, and compare every 0% FX Canadian card side by side.',
+        cta: 'Calculate FX Fees →',
+    },
+    {
+        href: '/data/credit-card-index/',
+        badge: 'Open Data',
+        title: 'Canadian Credit Card Index & No-FX List',
+        summary:
+            'Explore live median annual fees, purchase interest rates, issuer breakdowns, downloadable CSV data, and the complete list of Canadian cards with 0% foreign transaction fees.',
+        cta: 'Explore Credit Card Index →',
+    },
+];
+
+const collectionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: title,
+    description,
+    url: canonical,
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    ...(pageUpdated ? { dateModified: pageUpdated.toISOString() } : {}),
+    mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: tools.length,
+        itemListElement: tools.map((tool, idx) => ({
+            '@type': 'ListItem',
+            position: idx + 1,
+            name: tool.title,
+            url: new URL(tool.href, Astro.site).href,
+        })),
+    },
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Tools & Calculators', path: '/tools/' },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout title={title} description={description} noAds>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex items-center space-x-2 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium truncate">Tools &amp; Calculators</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8 max-w-3xl">
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                Canadian credit card calculators &amp; tools (2027)
+            </h1>
+            <p class="text-lg text-gray-600 leading-relaxed mb-3">
+                Free, transparent calculators built on our live Canadian credit card catalog. Every tool
+                runs in your browser with conservative point floors, real annual fees, and no signup
+                required.
+            </p>
+            <Byline updated={pageUpdated} dataAsOf={dataFetchedAt} />
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10" aria-label="Interactive tools">
+            {tools.map((tool) => (
+                <a
+                    href={tool.href}
+                    class="group flex flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:border-red-600 hover:shadow-md transition-all"
+                >
+                    <div>
+                        <span class="inline-block rounded-full bg-red-50 border border-red-100 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-red-700 mb-3">
+                            {tool.badge}
+                        </span>
+                        <h2 class="text-xl font-bold text-gray-900 group-hover:text-red-600 transition-colors mb-2">
+                            {tool.title}
+                        </h2>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-5">
+                            {tool.summary}
+                        </p>
+                    </div>
+                    <span class="inline-flex items-center text-sm font-semibold text-red-600 group-hover:text-red-700">
+                        {tool.cta}
+                    </span>
+                </a>
+            ))}
+        </section>
+
+        <!-- Also link head-to-head comparisons & offers -->
+        <section class="rounded-2xl bg-gray-900 text-white p-6 lg:p-8 mb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+                <h2 class="text-xl lg:text-2xl font-bold">
+                    Looking for active welcome bonuses or card-vs-card matchups?
+                </h2>
+                <p class="text-sm text-gray-300 mt-1 max-w-2xl">
+                    Browse 70+ curated Canadian head-to-head card comparisons or filter all active welcome
+                    bonuses by First-Year Free and estimated Year-1 net value.
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-3 shrink-0">
+                <a
+                    href="/compare/"
+                    class="inline-flex items-center justify-center rounded-lg bg-red-600 hover:bg-red-700 px-4 py-2.5 text-sm font-semibold text-white transition-colors"
+                >
+                    Head-to-Head Comparisons →
+                </a>
+                <a
+                    href="/credit-card-offers/"
+                    class="inline-flex items-center justify-center rounded-lg border border-white/20 bg-white/10 hover:bg-white/20 px-4 py-2.5 text-sm font-semibold text-white transition-colors"
+                >
+                    Card Offers This Month
+                </a>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-lg font-semibold text-gray-900 mb-4">Browse credit cards by category</h2>
+            <HubLinks showIssuers />
+        </section>
+
+        <script type="application/ld+json" set:html={JSON.stringify([collectionJsonLd, breadcrumbJsonLd])} />
+    </div>
+</BaseLayout>

@@ -3,16 +3,18 @@ import { CARD_INDEX_PATH, NO_FX_PATH } from '../lib/cardIndex';
 import { POINTS_CALCULATOR_PATH } from '../lib/pointValues';
 
 interface Props {
-    current?: 'index' | 'nofx' | 'calculator' | 'balance-transfer' | 'fx';
+    current?: 'all' | 'combo' | 'calculator' | 'balance-transfer' | 'fx' | 'nofx' | 'index';
 }
 
 const { current } = Astro.props;
 
 const links: { id: NonNullable<Props['current']>; href: string; label: string }[] = [
+    { id: 'all', href: '/tools/', label: 'All tools' },
+    { id: 'combo', href: '/tools/credit-card-combo-builder/', label: '2-Card combo builder' },
     { id: 'calculator', href: POINTS_CALCULATOR_PATH, label: 'Points value calculator' },
     { id: 'balance-transfer', href: '/tools/balance-transfer-calculator/', label: 'Balance transfer calculator' },
     { id: 'fx', href: '/tools/fx-fee-calculator/', label: 'FX fee calculator' },
-    { id: 'nofx', href: NO_FX_PATH, label: 'No foreign transaction fee cards' },
+    { id: 'nofx', href: NO_FX_PATH, label: 'No FX fee cards' },
     { id: 'index', href: CARD_INDEX_PATH, label: 'Credit card index' },
 ];
 

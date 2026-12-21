@@ -27,11 +27,20 @@ function parseWholePoints(raw: string): number | null {
     return Number.isSafeInteger(num) ? num : NaN;
 }
 
-export default function PointsValueCalculator() {
+interface PointsValueCalculatorProps {
+    initialProgramId?: string;
+}
+
+export default function PointsValueCalculator({ initialProgramId }: PointsValueCalculatorProps = {}) {
+    const initialProg =
+        (initialProgramId
+            ? CALCULATOR_POINT_PROGRAMS.find((p) => p.id === initialProgramId)
+            : null) ?? CALCULATOR_POINT_PROGRAMS[0];
+
     const [mode, setMode] = useState<CalcMode>('balance');
-    const [programId, setProgramId] = useState<string>(CALCULATOR_POINT_PROGRAMS[0].id);
+    const [programId, setProgramId] = useState<string>(initialProg.id);
     const [balance, setBalance] = useState<string>('50000');
-    const [customCpp, setCustomCpp] = useState<number>(CALCULATOR_POINT_PROGRAMS[0].defaultCents);
+    const [customCpp, setCustomCpp] = useState<number>(initialProg.defaultCents);
 
     // Redemption CPP checker state
     const [cashPrice, setCashPrice] = useState<string>('520');
