@@ -8,7 +8,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Home Trust Preferred Visa review for 2027: $0 fee, 1% cash back, 0% foreign conversion charge, not available in Quebec, and who should skip it.',
     intro:
-        'The Home Trust Preferred Visa is Home Trust Company’s no-fee travel-friendly Visa: 1% cash back on eligible purchases with no cap, and no foreign currency conversion fee — Home Trust’s disclosure statement sets the conversion charge at 0%. It is not offered in Quebec, and Home Trust is not a bank with an issuer hub on this site. This Home Trust Preferred Visa review covers where the no-FX pitch earns its place, the catch that foreign-currency purchases do not earn cash back, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/), [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/), or [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the better fit.',
+        'The Home Trust Preferred Visa is Home Trust Company’s no-fee travel-friendly Visa: 1% cash back on eligible purchases with no cap, and no foreign currency conversion fee — Home Trust’s disclosure statement sets the conversion charge at 0%. It is not offered in Quebec, and Home Trust is not a bank with an issuer hub on this site. This Home Trust Preferred Visa review covers where the no-FX pitch earns its place, the catch that foreign-currency purchases do not earn cash back, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/), [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/), or [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) is the better fit.',
     whoItsFor: [
         'People outside Quebec who want a $0 Visa for foreign-currency spend — trips, USD subscriptions, cross-border online orders — without the typical 2.5% conversion fee.',
         'Travellers whose foreign spend is large enough that skipping conversion fees beats the rewards on a 2% domestic card. Remember that foreign transactions do not earn the 1% here; the saving is the missing fee.',
@@ -66,14 +66,14 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'No. Home Trust’s disclosure statement sets the foreign currency conversion charge at 0%: foreign purchases and cash advances are converted at Visa’s exchange rate with no added surcharge. Foreign-currency purchases do not earn cash back. For a no-FX card with lounge passes and travel insurance, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'No. Home Trust’s disclosure statement sets the foreign currency conversion charge at 0%: foreign purchases and cash advances are converted at Visa’s exchange rate with no added surcharge. Foreign-currency purchases do not earn cash back. For a no-FX card with lounge passes and travel insurance, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['cash-back', 'no-annual-fee', 'travel'],
     relatedCardSlugs: [
         'tangerine-money-back-credit-card',
         'simplii-financial-cash-back-visa',
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
     ],
 };
 

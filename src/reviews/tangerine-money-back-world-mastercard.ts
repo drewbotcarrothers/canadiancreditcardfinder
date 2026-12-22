@@ -66,7 +66,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. Tangerine adds a 2.50% foreign currency conversion fee. You can pick foreign currency spend as one of your 2% categories, which roughly cancels that fee but uses up a category. For overseas spend, also compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. Tangerine adds a 2.50% foreign currency conversion fee. You can pick foreign currency spend as one of your 2% categories, which roughly cancels that fee but uses up a category. For overseas spend, also compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['cash-back', 'no-annual-fee', 'groceries'],

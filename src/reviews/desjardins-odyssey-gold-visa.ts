@@ -66,7 +66,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. Desjardins’ cardholder contract lists a 2.50% conversion fee on transactions in a foreign currency. For a card that advertises no FX fee, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. Desjardins’ cardholder contract lists a 2.50% conversion fee on transactions in a foreign currency. For a card that advertises no FX fee, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['travel'],

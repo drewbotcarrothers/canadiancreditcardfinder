@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. Foreign-currency purchases carry a 2.5% conversion fee. This is a grocery Optimum card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. Foreign-currency purchases carry a 2.5% conversion fee. This is a grocery Optimum card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['rewards', 'groceries', 'no-annual-fee', 'premium'],

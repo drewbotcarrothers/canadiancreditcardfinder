@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Foreign-currency purchases are converted at the payment network’s exchange rate plus 2.50%. This is a grocery cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Foreign-currency purchases are converted at the payment network’s exchange rate plus 2.50%. This is a grocery cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['cash-back', 'groceries', 'no-annual-fee'],

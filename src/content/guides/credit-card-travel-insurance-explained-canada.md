@@ -13,7 +13,7 @@ hubLinks:
 relatedCardSlugs:
   - td-aeroplan-visa-infinite-card
   - rbc-avion-visa-infinite
-  - scotiabank-passport-visa-infinite-card
+  - scotiabank-passport-visa-infinite-plus-card
   - american-express-cobalt-card
 ---
 
@@ -47,11 +47,11 @@ Here's how these cards described their travel medical coverage when we checked i
 | --- | --- | --- |
 | [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) | Up to $2 million, first 21 days | First 4 days (if you or your spouse is 65+) |
 | [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) | First 15 days | First 3 days |
-| [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) | First 25 days | First 3 days |
+| [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) | First 25 days | First 3 days |
 | [American Express Cobalt](/card/american-express-cobalt-card/) | Up to $5 million, first 15 consecutive days | Not covered (under 65 only) |
 | [Brim World Elite Mastercard](/card/brim-world-elite-mastercard/) | Up to $5 million, 15 days | 3 days |
 
-Sources: [TD's card page](https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card), RBC's Avion Visa Infinite certificate of insurance, Scotiabank's Passport Visa Infinite certificate summary, [Amex's Cobalt page](https://www.americanexpress.com/en-ca/credit-cards/cobalt-card/), and [Brim's personal credit cards page](https://brimfinancial.com/personal-credit-cards). Brim also lists trip cancellation and trip interruption on the World Elite card. Travel insurance is unavailable to new Quebec applicants. Limits change, so confirm before every trip.
+Sources: [TD's card page](https://www.td.com/ca/en/personal-banking/products/credit-cards/aeroplan/aeroplan-visa-infinite-card), RBC's Avion Visa Infinite certificate of insurance, Scotiabank's Passport Visa Infinite + certificate summary, [Amex's Cobalt page](https://www.americanexpress.com/en-ca/credit-cards/cobalt-card/), and [Brim's personal credit cards page](https://brimfinancial.com/personal-credit-cards). Brim also lists trip cancellation and trip interruption on the World Elite card. Travel insurance is unavailable to new Quebec applicants. Limits change, so confirm before every trip.
 
 Two things stand out. First, the day count is usually the **first** X days of a trip, starting on your departure date. Second, coverage can drop sharply at 65, or end entirely on some cards. A 66-year-old with a TD Aeroplan Visa Infinite gets four days of coverage, not 21.
 

@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian no-fee Visas add a foreign-conversion fee on foreign-currency transactions. This cobrand is not marketed as a no-FX card. For trip spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm CIBC’s current FX rate in the agreement.',
+                'Most Canadian no-fee Visas add a foreign-conversion fee on foreign-currency transactions. This cobrand is not marketed as a no-FX card. For trip spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm CIBC’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['travel', 'groceries', 'no-annual-fee'],

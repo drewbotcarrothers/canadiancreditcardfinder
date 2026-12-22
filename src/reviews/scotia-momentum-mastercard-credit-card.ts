@@ -9,7 +9,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Scotia Momentum Mastercard credit card review for 2027: $0 annual fee, 1% grocery/gas/drugstore and recurring-bill cash back, vs Visa, No-Fee, and Infinite.',
     intro:
-        'The Scotia Momentum Mastercard credit card is Scotiabank’s $0 Costco-capable cash-back Mastercard: 1% on eligible gas station, grocery store, and drugstore purchases (Mastercard MCCs 5411, 5541, 5542, and 5912) and on eligible recurring bill payments, 0.5% on all other eligible purchases, and $0 for additional cards. It is not [Momentum Visa](/card/scotia-momentum-visa-card/)’s 2% everyday mix at $49 a year, not [Momentum No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/) (also $0 for the primary card and each additional card), and not [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/)’s 4% grocery-and-recurring pair. This Scotia Momentum Mastercard review covers that 1% list, the November cash-back deposit, and why a $0 fee does not make a thin earn rate the right card if Costco is not the reason you are here.',
+        'The Scotia Momentum Mastercard credit card is Scotiabank’s $0 Costco-capable cash-back Mastercard: 1% on eligible gas station, grocery store, and drugstore purchases (Mastercard MCCs 5411, 5541, 5542, and 5912) and on eligible recurring bill payments, 0.5% on all other eligible purchases, and $0 for additional cards. It is not [Momentum Visa](/card/scotia-momentum-visa-card/)’s 2% everyday mix at $49 a year, not [Momentum No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/) (also $0 for the primary card and each additional card), and not [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/)’s 4% grocery-and-recurring pair. This Scotia Momentum Mastercard review covers that 1% list, the November cash-back deposit, and why a $0 fee does not make a thin earn rate the right card if Costco is not the reason you are here.',
     whoItsFor: [
         'Households that shop Costco Canada and still want Momentum cash back on the same Mastercard, because the Visa rungs will not go through at the warehouse.',
         'People who want cash back, not Scene+. Passport and Gold American Express are the Scene+ products; Momentum is the cash-back ladder.',
@@ -18,7 +18,7 @@ const review: CardEditorialReview = {
     ],
     whoShouldSkip: [
         'Anyone who does not need Costco on this plastic. [Momentum Visa](/card/scotia-momentum-visa-card/) pays a 2% everyday mix at $49 a year — a better earn story when the warehouse is not the constraint.',
-        'Households that will clear an Infinite fee with 4% grocery and recurring bills. That is [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/).',
+        'Households that will clear an Infinite fee with 4% grocery and recurring bills. That is [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/).',
         'Shoppers who wanted a higher category rate than 1% and do not need a Scotia Mastercard at Costco. [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the $0 category Mastercard if Scotia branding is not the point.',
         'Scene+ collectors who wanted 6x at Sobeys. That is [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/), not Momentum.',
     ],
@@ -51,7 +51,7 @@ const review: CardEditorialReview = {
         {
             question: 'Momentum Mastercard vs Momentum Visa vs Infinite vs No-Fee Visa?',
             answer:
-                'This Mastercard is $0 a year, with additional cards at $0: 1% on grocery, gas, drugstore, and eligible recurring bill payments, and 0.5% elsewhere. [Momentum Visa](/card/scotia-momentum-visa-card/) is $49 a year ($15 for each supplementary card) with a 2% everyday mix up to $25,000 a year in those categories. [Infinite](/card/scotia-momentum-visa-infinite-card/) leads with 4% grocery and recurring at a Visa Infinite fee. [No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/) is also $0 for the primary card and for each additional card. Choose this Mastercard if Costco is the constraint. Choose the Visa rungs if the warehouse is not.',
+                'This Mastercard is $0 a year, with additional cards at $0: 1% on grocery, gas, drugstore, and eligible recurring bill payments, and 0.5% elsewhere. [Momentum Visa](/card/scotia-momentum-visa-card/) is $49 a year ($15 for each supplementary card) with a 2% everyday mix up to $25,000 a year in those categories. [Infinite](/card/scotia-momentum-visa-infinite-plus-card/) leads with 4% grocery and recurring at a Visa Infinite fee. [No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/) is also $0 for the primary card and for each additional card. Choose this Mastercard if Costco is the constraint. Choose the Visa rungs if the warehouse is not.',
         },
         {
             question: 'Can I use this card at Costco?',
@@ -66,13 +66,13 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian cash-back Mastercards add a foreign-conversion fee on foreign-currency purchases. Momentum is a domestic cash-back card, not Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm Scotiabank’s current FX rate in the agreement.',
+                'Most Canadian cash-back Mastercards add a foreign-conversion fee on foreign-currency purchases. Momentum is a domestic cash-back card, not Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm Scotiabank’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['cash-back', 'groceries'],
     relatedCardSlugs: [
         'scotia-momentum-visa-card',
-        'scotia-momentum-visa-infinite-card',
+        'scotia-momentum-visa-infinite-plus-card',
         'scotia-momentum-no-fee-visa-card',
     ],
 };

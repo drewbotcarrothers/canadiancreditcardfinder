@@ -8,7 +8,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Scotiabank Gold American Express Card review for 2027: 6x Sobeys Scene+, no FX fees, annual-fee waiver, welcome bonus, and who should skip it.',
     intro:
-        'The Scotiabank Gold American Express Card is a Scene+ earner dressed as a mid-fee Amex: 6x at Sobeys-family grocers, 5x at other eligible grocery stores and on dining, delivery, and entertainment, 3x on gas, daily transit, and select streaming services, and no foreign-transaction fees. The annual fee is often the headline people remember — and the detail line says it can be waived with an eligible Scotiabank account. This Scotiabank Gold American Express Card review covers who actually shops those grocery banners, how strict Scotiabank’s two-year welcome-bonus exclusion is, and when [Cobalt](/card/american-express-cobalt-card/) or [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the better Scene+ or dining card.',
+        'The Scotiabank Gold American Express Card is a Scene+ earner dressed as a mid-fee Amex: 6x at Sobeys-family grocers, 5x at other eligible grocery stores and on dining, delivery, and entertainment, 3x on gas, daily transit, and select streaming services, and no foreign-transaction fees. The annual fee is often the headline people remember — and the detail line says it can be waived with an eligible Scotiabank account. This Scotiabank Gold American Express Card review covers who actually shops those grocery banners, how strict Scotiabank’s two-year welcome-bonus exclusion is, and when [Cobalt](/card/american-express-cobalt-card/) or [Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) is the better Scene+ or dining card.',
     whoItsFor: [
         'Households that already shop at Sobeys, Safeway, FreshCo, Foodland, or other eligible Scene+ grocery banners often enough for 6x to move the needle.',
         'People who eat out, order delivery, and go to movies, and can stack the 5x bucket on the same Amex.',
@@ -18,7 +18,7 @@ const review: CardEditorialReview = {
     whoShouldSkip: [
         'Shoppers whose grocer is Loblaws, Metro, Walmart, or Costco. 6x at Sobeys-family stores does nothing at those tills.',
         'Anyone applying only for a welcome bonus. The full up-to-65,000-point offer (accounts opened November 2, 2026 to January 3, 2027) needs $7,500 in eligible purchases in the first year.',
-        'People who need lounge passes as the reason to pay a fee. That is [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), not Gold Amex.',
+        'People who need lounge passes as the reason to pay a fee. That is [Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), not Gold Amex.',
         'Anyone who might carry a balance. Scene+ is not a cheap line of credit.',
     ],
     pros: [
@@ -59,9 +59,9 @@ const review: CardEditorialReview = {
                 '[Cobalt](/card/american-express-cobalt-card/) pays 5x Membership Rewards on dining and is a monthly-fee Amex. Gold Amex pays 6x Scene+ at eligible grocers and 5x dining, with no FX fees. Choose Cobalt if restaurants are the whole wallet and you want Membership Rewards. Choose Gold Amex if Sobeys-family grocery and Scene+ partners are already your life.',
         },
         {
-            question: 'Gold American Express vs Scotiabank Passport Visa Infinite?',
+            question: 'Gold American Express vs Scotiabank Passport Visa Infinite +?',
             answer:
-                '[Passport](/card/scotiabank-passport-visa-infinite-card/) is the no-FX Visa with lounge passes. Gold Amex is the no-FX Scene+ grocery and dining card. Some Scotiabank customers hold both; that only works if the combined fees (after any waivers) are covered by spend you would make anyway. Passport wins at the airport; Gold Amex wins at FreshCo.',
+                '[Passport](/card/scotiabank-passport-visa-infinite-plus-card/) is the no-FX Visa with lounge passes. Gold Amex is the no-FX Scene+ grocery and dining card. Some Scotiabank customers hold both; that only works if the combined fees (after any waivers) are covered by spend you would make anyway. Passport wins at the airport; Gold Amex wins at FreshCo.',
         },
         {
             question: 'Does this card work at Costco or Loblaws?',
@@ -72,7 +72,7 @@ const review: CardEditorialReview = {
     extraHubSlugs: ['travel', 'groceries', 'premium'],
     relatedCardSlugs: [
         'american-express-cobalt-card',
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
         'tangerine-money-back-credit-card',
     ],
 };

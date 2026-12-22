@@ -44,7 +44,7 @@ function cardsEarning(program: RegExp, question: string, intro: string) {
 export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
     bmo: {
         lineup: [
-            'BMO’s cards fall into a few families. **CashBack** cards pay a statement credit, led by a high grocery rate. **Eclipse** cards earn BMO Rewards points with bonus categories for groceries, dining and gas, and **Ascend** is the travel-focused BMO Rewards card. **Blue Rewards** is the program that replaced AIR MILES at BMO, and **VIPorter** is the Porter Airlines card. A low-rate Mastercard, a U.S. dollar Mastercard and a student CashBack card round out the lineup.',
+            'BMO’s cards fall into a few families. **CashBack** cards pay a statement credit, led by a high grocery rate, including a **CashBack World Elite Business** Mastercard for business spending. **Eclipse** cards earn BMO Rewards points with bonus categories for groceries, dining and gas, and **Ascend** is the travel-focused BMO Rewards card. **Blue Rewards** is the program that replaced AIR MILES at BMO, and **VIPorter** covers Porter Airlines with World Elite and Mastercard versions. A low-rate Mastercard, a U.S. dollar Mastercard and a student CashBack card round out the lineup.',
         ],
         picks: [
             {
@@ -66,6 +66,7 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
                 cards: [
                     { slug: 'bmo-ascend-world-elite-mastercard', note: '5 points per $1 on eligible travel' },
                     { slug: 'bmo-viporter-world-elite-mastercard', note: 'Porter flyers: first checked bag and seat selection on Porter flights' },
+                    { slug: 'bmo-viporter-mastercard', note: 'lower-fee Porter card with dedicated check-in and early boarding' },
                 ],
             },
             {
@@ -86,6 +87,10 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
             {
                 need: 'Students',
                 cards: [{ slug: 'student-bmo-cashback-mastercard', note: '3% cash back on groceries, for students aged 18 to 24' }],
+            },
+            {
+                need: 'Business cash back',
+                cards: [{ slug: 'bmo-cashback-world-elite-business-mastercard', note: 'business Mastercard with higher cash back on gas, recurring expenses and business purchases' }],
             },
         ],
         faqs: [
@@ -147,7 +152,7 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
     },
     scotiabank: {
         lineup: [
-            'Many Scotiabank cards earn **Scene+**, the points program shared with Sobeys-family grocers and Cineplex. That includes the **Passport** travel Visas and the American Express cards Scotiabank issues. **Momentum** cards pay cash back instead. Scotiabank also lists more student cards than the other big banks, plus a low-rate Value Visa and a U.S. dollar Visa.',
+            'Many Scotiabank cards earn **Scene+**, the points program shared with Sobeys-family grocers and Cineplex. That includes the **Passport** travel Visas, **ScotiaGold Passport Visa**, and the American Express cards Scotiabank issues. **Momentum** cards pay cash back instead. Scotiabank also lists more student cards than the other big banks, plus a low-rate Value Visa and a U.S. dollar Visa.',
         ],
         picks: [
             {
@@ -160,14 +165,15 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
             {
                 need: 'Travel and spending abroad',
                 cards: [
-                    { slug: 'scotiabank-passport-visa-infinite-card', note: 'no foreign transaction fees and six airport lounge passes' },
+                    { slug: 'scotiabank-passport-visa-infinite-plus-card', note: 'no foreign transaction fees and six airport lounge passes' },
                     { slug: 'scotiabank-passport-visa-infinite-privilege-card', note: '10 lounge visits and a $250 annual Scene+ Travel credit' },
+                    { slug: 'scotiagold-passport-visa', note: 'Scene+ on everyday spend, with no surcharge on eligible housing bills through Casa' },
                 ],
             },
             {
                 need: 'Cash back',
                 cards: [
-                    { slug: 'scotia-momentum-visa-infinite-card', note: '4% cash back on groceries and recurring payments' },
+                    { slug: 'scotia-momentum-visa-infinite-plus-card', note: '4% cash back on groceries and recurring payments' },
                     { slug: 'scotia-momentum-mastercard-credit-card', note: 'no annual fee, 1% on gas, groceries, drugstores and recurring payments' },
                 ],
             },
@@ -203,7 +209,7 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
     },
     cibc: {
         lineup: [
-            'CIBC’s lineup has four main families. **Aeroplan** Visas are for Air Canada flyers. **Aventura** Visas earn flexible points with the most going to travel booked through the CIBC Rewards Centre. **Dividend** Visas pay cash back, led by groceries and gas. The **Costco** Mastercard is for Costco members. CIBC also sells student versions of its Aeroplan, Aventura and Dividend cards, a low-rate Select Visa and a U.S. dollar Aventura card.',
+            'CIBC’s lineup has several families. **Aeroplan** Visas are for Air Canada flyers. **Aventura** Visas earn flexible points with the most going to travel booked through the CIBC Rewards Centre. **Dividend** Visas pay cash back, led by groceries and gas. **Adapta** is a no-fee Mastercard that boosts your top spend categories each month. The **Costco** Mastercard is for Costco members. CIBC also sells student versions of its Aeroplan, Aventura and Dividend cards, a low-rate Select Visa and a U.S. dollar Aventura card.',
         ],
         picks: [
             {
@@ -223,6 +229,10 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
             {
                 need: 'Costco members',
                 cards: [{ slug: 'cibc-costco-mastercard', note: 'no annual fee, 3% at restaurants and Costco gas' }],
+            },
+            {
+                need: 'Automatic category boosts',
+                cards: [{ slug: 'cibc-adapta-mastercard', note: 'no annual fee, extra Adapta Points in your top spend categories each month' }],
             },
             {
                 need: 'Flexible travel points',
@@ -317,7 +327,7 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
     },
     'american-express': {
         lineup: [
-            'American Express Canada’s lineup centres on three tracks: **Membership Rewards** cards (**Cobalt**, **Gold Rewards**, **The Platinum Card** and the no-fee **Green** card) that can redeem for statement credits or transfer to airline and hotel partners; **Aeroplan** and **Marriott Bonvoy** cobrands for Air Canada and Marriott regulars; and **SimplyCash** cards for straightforward annual cash back. Most Amex cards in Canada do not list a strict minimum personal income requirement, which separates them from Visa Infinite and World Elite cards.',
+            'American Express Canada’s lineup centres on a few tracks: **Membership Rewards** cards (**Cobalt**, **Gold Rewards**, **The Platinum Card** and the no-fee **Green** card) that can redeem for statement credits or transfer to airline and hotel partners; **Aeroplan**, **Marriott Bonvoy** and **Hilton Honors** cobrands; **SimplyCash** cards for straightforward cash back; and the **Essential** card for a lower purchase rate. Marriott Bonvoy Bright is announced as a no-fee Bonvoy card launching in February 2027. Most Amex cards in Canada do not list a strict minimum personal income requirement, which separates them from Visa Infinite and World Elite cards.',
         ],
         picks: [
             {
@@ -346,6 +356,7 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
                     { slug: 'american-express-aeroplan-card', note: '2x direct with Air Canada, 1.5x dining, free first checked bag' },
                     { slug: 'american-express-aeroplan-reserve-card', note: '3x Air Canada, Maple Leaf Lounge access, companion pass after $25,000 spend' },
                     { slug: 'marriott-bonvoy-american-express-card', note: '5x at Marriott properties, 2x everywhere else, annual Free Night Award after year one' },
+                    { slug: 'hilton-honors-american-express-card', note: 'Hilton Honors points, complimentary Gold status, and annual bonus-point thresholds' },
                 ],
             },
             {
@@ -507,7 +518,7 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
     },
     tangerine: {
         lineup: [
-            'Tangerine keeps its lineup simple: two **$0 annual fee Mastercards** that let you choose **two 2% cash-back categories** from a list of everyday spending buckets (such as groceries, restaurants, gas, recurring bills, drugstores, furniture or public transit) — and unlock a **third 2% category** when you deposit your monthly cash back into a Tangerine Savings account. All other purchases earn 0.5%.',
+            'Tangerine’s lineup has two tracks. The **Money-Back** Mastercards list a **$0 annual fee** and let you choose **two 2% cash-back categories** from everyday spending buckets, unlocking a **third 2% category** when you deposit cash back into a Tangerine Savings account. The **Rewards World Elite Mastercard** is a paid Scene+ card with chosen Accelerator Categories, lounge passes, and Shell fuel value.',
         ],
         picks: [
             {
@@ -520,6 +531,12 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
                 need: 'Same 2% categories plus rental car and mobile insurance',
                 cards: [
                     { slug: 'tangerine-money-back-world-mastercard', note: 'no annual fee, adds rental car collision, mobile device insurance and Mastercard Travel Pass membership ($60k+ income)' },
+                ],
+            },
+            {
+                need: 'Scene+ points with chosen accelerator categories',
+                cards: [
+                    { slug: 'tangerine-rewards-world-elite-mastercard', note: 'Scene+ points, three Accelerator Categories, lounge passes and Shell fuel value' },
                 ],
             },
         ],
@@ -585,6 +602,99 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
             () => ({
                 question: 'Does the PC Financial Mastercard have an annual fee or minimum spend?',
                 answer: 'All three PC Financial Mastercards list a $0 annual fee. The World and World Elite tiers carry higher income requirements (and periodic annual spend thresholds to retain World Elite status — confirm current terms on pcfinancial.ca).',
+            }),
+        ],
+    },
+    'capital-one': {
+        lineup: [
+            'Capital One Canada’s cards split into **Quicksilver** cash-back Mastercards with no foreign-transaction fees, **Smart Rewards** for people who want points for paying down the balance, and **Guaranteed** cards for building or rebuilding credit. World and World Elite Quicksilver versions share a similar earn story with different income rules.',
+        ],
+        picks: [
+            {
+                need: 'No-fee cash back with no FX fees',
+                cards: [
+                    { slug: 'capital-one-quicksilver-world-elite-mastercard', note: 'no annual fee, higher grocery and gas cash back, World Elite income rules' },
+                    { slug: 'capital-one-quicksilver-world-mastercard', note: 'same core cash-back mix with lower World-tier income requirements' },
+                ],
+            },
+            {
+                need: 'Rewards for paying the balance',
+                cards: [{ slug: 'capital-one-smart-rewards-mastercard', note: 'no annual fee, points earned when you make payments toward the balance' }],
+            },
+            {
+                need: 'Building or rebuilding credit',
+                cards: [
+                    { slug: 'capital-one-guaranteed-mastercard', note: 'guaranteed approval if you meet Capital One’s basic conditions' },
+                    { slug: 'capital-one-guaranteed-secured-mastercard', note: 'secured version that requires refundable security funds' },
+                ],
+            },
+        ],
+        faqs: [
+            () => ({
+                question: 'Do Capital One Quicksilver cards charge foreign-transaction fees?',
+                answer: 'Capital One currently advertises 0% foreign-transaction fees on the Quicksilver World and World Elite Mastercards. Confirm the live product page before a trip.',
+            }),
+            () => ({
+                question: 'What is the difference between Capital One Guaranteed and Guaranteed Secured?',
+                answer: 'Both are credit-building Mastercards. Guaranteed Secured requires refundable security funds. Guaranteed may or may not require security funds depending on your profile. Confirm current approval conditions on Capital One’s site.',
+            }),
+        ],
+    },
+    'neo-financial': {
+        lineup: [
+            'Neo Financial issues everyday **cash-back Mastercards** with selectable earn styles, plus airline cobrands: **United MileagePlus** and **Cathay Pacific Asia Miles**. Several Neo cards also offer a secured credit option for people building a Canadian file.',
+        ],
+        picks: [
+            {
+                need: 'Everyday cash back',
+                cards: [
+                    { slug: 'neo-world-elite-mastercard', note: 'flagship cash-back card with selectable Gas & Grocery, Shop & Dine, or Everywhere styles' },
+                    { slug: 'neo-world-mastercard', note: 'no annual fee World Mastercard with the same selectable cash-back styles at lower rates' },
+                    { slug: 'neo-mastercard', note: 'entry card with partner cash-back offers and a secured option' },
+                ],
+            },
+            {
+                need: 'Airline miles',
+                cards: [
+                    { slug: 'united-mileageplus-neo-world-elite-mastercard', note: 'United MileagePlus miles, free first checked bag and Group 2 boarding on eligible United flights' },
+                    { slug: 'cathay-world-elite-mastercard-powered-by-neo', note: 'Asia Miles with extra earn on Cathay Pacific and foreign-currency purchases' },
+                ],
+            },
+        ],
+        faqs: [
+            () => ({
+                question: 'Can I get a Neo card with limited credit history?',
+                answer: 'Several Neo cards offer a secured credit-limit option backed by refundable security funds. The entry Neo Mastercard is also marketed for applicants with any credit history or income. Confirm current options in the Neo app or on Neo’s site.',
+            }),
+            cardsEarning(/mileageplus/i, 'Which Neo card earns United MileagePlus miles?', 'United MileagePlus miles are earned on the'),
+            cardsEarning(/asia miles/i, 'Which Neo card earns Asia Miles?', 'Asia Miles are earned on the'),
+        ],
+    },
+    wealthsimple: {
+        lineup: [
+            'Wealthsimple currently lists **Visa Infinite cash-back cards** rather than a points program. The **1% card is an invite-only beta**. **Visa Infinite +** and **Visa Infinite Privilege** currently use a waitlist. Privilege adds lounge passes and stronger travel insurance on top of the Infinite + cash-back card.',
+        ],
+        picks: [
+            {
+                need: 'Invite-only beta cash back',
+                cards: [{ slug: 'wealthsimple-visa-infinite-1-credit-card-beta', note: 'invite-only beta, no annual fee, 1% cash back on CAD purchases' }],
+            },
+            {
+                need: 'Flat cash back with a waitlist',
+                cards: [
+                    { slug: 'wealthsimple-visa-infinite-plus-credit-card', note: 'waitlist card, unlimited 2% cash back on CAD purchases and 0% FX fees' },
+                    { slug: 'wealthsimple-visa-infinite-privilege-credit-card', note: 'waitlist Privilege card with lounge passes and stronger travel coverage' },
+                ],
+            },
+        ],
+        faqs: [
+            () => ({
+                question: 'Can anyone apply for a Wealthsimple credit card right now?',
+                answer: 'Not through a normal public application. The Visa Infinite 1% card is an invite-only beta with no public waitlist. Visa Infinite + and Visa Infinite Privilege currently use a waitlist. Confirm access on Wealthsimple’s site.',
+            }),
+            () => ({
+                question: 'What is the difference between Wealthsimple Visa Infinite + and Privilege?',
+                answer: 'Both currently earn cash back on Canadian-dollar purchases and waive foreign-transaction fees. Privilege adds Visa Infinite Privilege extras such as complimentary lounge passes, car-rental insurance, and higher travel coverage. Confirm live benefits on Wealthsimple’s card page.',
             }),
         ],
     },

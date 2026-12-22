@@ -55,7 +55,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does the TD Aeroplan Visa Infinite Card charge foreign-exchange fees?',
             answer:
-                'Most Canadian Visa Infinite cards add a foreign-conversion fee on foreign-currency transactions (often around 2.5%). This cobrand is not marketed as a no-FX card. For trip spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm TD’s current FX rate in the certificate of insurance / cardmember agreement.',
+                'Most Canadian Visa Infinite cards add a foreign-conversion fee on foreign-currency transactions (often around 2.5%). This cobrand is not marketed as a no-FX card. For trip spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm TD’s current FX rate in the certificate of insurance / cardmember agreement.',
         },
         {
             question: 'TD Aeroplan Visa Infinite vs Infinite Privilege?',

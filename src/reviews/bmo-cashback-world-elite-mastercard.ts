@@ -56,7 +56,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. BMO adds 2.5% to foreign-currency purchases. This is a grocery card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. BMO adds 2.5% to foreign-currency purchases. This is a grocery card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
         {
             question: 'BMO CashBack World Elite vs the regular BMO CashBack Mastercard?',

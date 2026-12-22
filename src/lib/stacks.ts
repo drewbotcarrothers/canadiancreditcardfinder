@@ -174,7 +174,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
                 note: 'Watch the monthly combined cap on the 5x bucket. Superstores and warehouse clubs usually miss grocery coding.',
             },
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 role: 'Visa backup and no-foreign-fee travel card',
                 note: 'Also carries lounge passes in current features. Infinite-style income rules apply — confirm on the card page. Scotiabank welcome offers often exclude recent personal-card holders.',
             },
@@ -186,7 +186,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         ],
         alternatives: [
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 role: 'Cash path — groceries and recurring bills',
                 note: 'Pairs with a $0 Amex or Mastercard catch-all if you prefer cash back over Membership Rewards.',
             },
@@ -235,7 +235,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
             {
                 question: 'Does Cobalt skip foreign-transaction fees?',
                 answer:
-                    'No. Treat Cobalt as a domestic earner. For foreign-currency spend, use a no-foreign-fee card such as Passport Visa Infinite and confirm the live FX policy on each card page.',
+                    'No. Treat Cobalt as a domestic earner. For foreign-currency spend, use a no-foreign-fee card such as Passport Visa Infinite + and confirm the live FX policy on each card page.',
             },
         ],
     },
@@ -280,7 +280,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
                 note: 'Highest PC Financial partner earn tier in our catalog summary — confirm live partner multipliers on the issuer page. World Elite income rules apply.',
             },
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 role: 'Bills and supermarket Visa',
                 note: 'Use when recurring payments and non-Costco grocery should earn elevated cash back. Infinite income rules apply.',
             },
@@ -299,7 +299,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
                 role: '$0 bills and category backup instead of a paid Infinite',
             },
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 role: 'Family travel / no-foreign-fee slot',
             },
         ],
@@ -377,7 +377,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
                 note: 'Infinite income rules apply. Compare the live CIBC Aeroplan Infinite alternative if you already bank at CIBC.',
             },
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 role: 'No-foreign-fee trip card and lounge passes',
             },
         ],
@@ -469,7 +469,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
                 note: 'Check whether you are a current or former Cobalt cardmember before counting on a welcome bonus.',
             },
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 role: 'No-FX and lounge keeper',
                 note: 'Confirm Scotiabank personal-card welcome exclusions on the live offer.',
             },
@@ -645,7 +645,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         ],
         recommended: [
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 role: 'Primary no-foreign-fee Visa + lounge passes',
                 note: 'Infinite income rules apply. Confirm the live no-FX wording on the card page.',
             },
@@ -732,7 +732,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
         ],
         recommended: [
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 role: 'Recurring payments and grocery cash back',
                 note: 'Confirm whether your payment method codes as a recurring payment under Scotiabank’s rules.',
             },
@@ -933,7 +933,7 @@ export const STACK_PERSONAS: readonly StackPersona[] = [
                 role: 'Everyday dining and grocery earner beside Platinum',
             },
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 role: 'Lower-fee lounge and no-FX path',
                 note: 'Six lounge passes in current features — confirm details on the card page.',
             },

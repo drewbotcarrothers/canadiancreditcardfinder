@@ -11,10 +11,10 @@ hubLinks:
   - { href: "/best/premium/", label: "Best premium cards" }
   - { href: "/best/rewards/", label: "Best rewards cards" }
 relatedCardSlugs:
+  - bmo-cashback-world-elite-business-mastercard
   - rbc-avion-visa-infinite
   - cibc-aeroplan-visa-infinite-card
   - bmo-blue-rewards-world-elite-mastercard
-  - american-express-gold-rewards-card
 ---
 
 **A business credit card is a card issued for business spending, with features such as employee cards, spending controls and statements you can hand to your accountant. In Canada you don't need to be incorporated to get one: BMO and TD, for example, both accept sole proprietors. Most small business cards still check your personal credit and may hold you personally responsible for the balance, so treat one like any other card you're on the hook for.** The rewards look a lot like personal cards: cash back, flexible points, or airline programs such as Aeroplan.
@@ -37,11 +37,16 @@ The main reason to get one is separation: keeping business purchases off your pe
 | --- | --- | --- | --- |
 | BMO Blue Rewards Business Mastercard | Mastercard | $0 | Blue Points |
 | BMO Blue Rewards World Elite Business Mastercard | Mastercard | $175 | Blue Points |
+| BMO CashBack World Elite Business Mastercard | Mastercard | See the card page | Cash back |
 | RBC Avion Visa Business | Visa | $120 | Avion points |
 | CIBC Aeroplan Visa Business Card | Visa | $180 ($200 from January 12, 2027) | Aeroplan points |
 | TD Business Travel Visa | Visa | $149 | TD Rewards points |
 | TD Aeroplan Visa Business | Visa | $149 | Aeroplan points |
 | American Express Business Gold Rewards Card | Amex (charge card) | See Amex's page | Membership Rewards points |
+
+### BMO CashBack World Elite Business Mastercard
+
+BMO’s CashBack World Elite Business Mastercard is now in this site’s catalog. It is a business cash-back card for fuel, recurring expenses, and other operating costs, with employee cards and a liability waiver. See the [full review](/card/bmo-cashback-world-elite-business-mastercard/) for current fees, earn rates, and eligibility.
 
 ### BMO Blue Rewards Business Mastercard
 

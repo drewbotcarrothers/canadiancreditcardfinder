@@ -46,7 +46,7 @@ Redeeming as a statement credit is the simple door and usually the weaker cents-
 
 Category codes follow American Express, not your receipt. Both cards’ grocery rates are for *stand-alone* grocery stores; Gold’s terms specifically exclude superstores, wholesale clubs, and general merchandise retailers. A grocery-store hot bar, a restaurant inside a hotel, a pharmacy counter inside a grocer, or a warehouse club can miss the bonus bucket. Costco Canada does not take American Express. Keep a Visa or Mastercard for the till that declines Amex — that is still a real constraint in smaller towns and some independent grocers.
 
-Neither card is a no-foreign-transaction-fee card. American Express Canada’s cardmember agreements add a currency conversion commission on non-CAD purchases, at the rate set out in each card’s information box (commonly 2.5%). If you spend a lot abroad, a no-FX Visa such as [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the better trip card. Confirm the current rate in the information box before you travel.
+Neither card is a no-foreign-transaction-fee card. American Express Canada’s cardmember agreements add a currency conversion commission on non-CAD purchases, at the rate set out in each card’s information box (commonly 2.5%). If you spend a lot abroad, a no-FX Visa such as [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) is the better trip card. Confirm the current rate in the information box before you travel.
 
 ## Cobalt: the eats-and-drinks card
 

@@ -65,14 +65,14 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian travel Mastercards add a foreign-conversion fee on foreign-currency purchases. This is a WestJet cobrand, not a no-FX card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm RBC’s current FX rate in the agreement.',
+                'Most Canadian travel Mastercards add a foreign-conversion fee on foreign-currency purchases. This is a WestJet cobrand, not a no-FX card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm RBC’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['travel'],
     relatedCardSlugs: [
         'westjet-rbc-world-elite-mastercard',
         'rbc-avion-visa-infinite',
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
     ],
 };
 

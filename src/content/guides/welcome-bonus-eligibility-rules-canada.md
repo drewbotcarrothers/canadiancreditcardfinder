@@ -48,7 +48,7 @@ Two more points:
 
 ## Scotiabank: the two-year rule
 
-Scotiabank's rule is the broadest in Canada. The offer terms on the [Scotiabank Gold American Express Card](/card/scotiabank-gold-american-express-card/) page say: "Individuals who are currently or were previously primary or secondary cardholders of a Scotiabank personal credit card in the past 2 years, including those that switch from an existing Scotiabank personal credit card, as well as employees of Scotiabank, are not eligible for this offer." The same wording appears on other Scotiabank personal cards, such as the Scotiabank Passport Visa Infinite.
+Scotiabank's rule is the broadest in Canada. The offer terms on the [Scotiabank Gold American Express Card](/card/scotiabank-gold-american-express-card/) page say: "Individuals who are currently or were previously primary or secondary cardholders of a Scotiabank personal credit card in the past 2 years, including those that switch from an existing Scotiabank personal credit card, as well as employees of Scotiabank, are not eligible for this offer." The same wording appears on other Scotiabank personal cards, such as the Scotiabank Passport Visa Infinite +.
 
 What that means in practice:
 

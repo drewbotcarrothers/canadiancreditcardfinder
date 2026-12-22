@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian Platinum Visas add a foreign-conversion fee on foreign-currency purchases. Dividend Platinum is a grocery cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm CIBC’s current FX rate in the agreement.',
+                'Most Canadian Platinum Visas add a foreign-conversion fee on foreign-currency purchases. Dividend Platinum is a grocery cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm CIBC’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['cash-back', 'groceries'],

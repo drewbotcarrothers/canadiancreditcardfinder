@@ -46,7 +46,7 @@ const picks = (guide?.picks ?? [])
     }))
     .filter((pick) => pick.cards.length > 0);
 
-const CATEGORY_ORDER = ['Cash Back', 'Rewards', 'Travel', 'Low Interest', 'US', 'Student'];
+const CATEGORY_ORDER = ['Cash Back', 'Rewards', 'Travel', 'Low Interest', 'Business', 'US', 'Student'];
 const categoryRank = (category: string) => {
     const index = CATEGORY_ORDER.indexOf(category);
     return index === -1 ? CATEGORY_ORDER.length : index;

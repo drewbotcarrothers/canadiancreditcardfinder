@@ -46,7 +46,7 @@ const COMBO_PRESETS: readonly ComboPreset[] = [
         label: 'Cobalt + Passport VI',
         subtitle: '5x dining/groceries + 0% FX Visa & 6 lounges',
         slugA: 'american-express-cobalt-card',
-        slugB: 'scotiabank-passport-visa-infinite-card',
+        slugB: 'scotiabank-passport-visa-infinite-plus-card',
     },
     {
         id: 'cobalt-td-aeroplan',
@@ -76,7 +76,7 @@ const COMBO_PRESETS: readonly ComboPreset[] = [
         id: 'momentum-simplii',
         label: 'Momentum VI + Simplii ($120)',
         subtitle: '4% groceries/recurring bills + 4% restaurants',
-        slugA: 'scotia-momentum-visa-infinite-card',
+        slugA: 'scotia-momentum-visa-infinite-plus-card',
         slugB: 'simplii-financial-cash-back-visa',
     },
 ];

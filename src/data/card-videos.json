@@ -30,12 +30,12 @@
     "publishAt": "2026-11-09T17:00:03Z",
     "duration": "PT5M59S",
     "cards": [
-      "scotia-momentum-visa-infinite-card",
+      "scotia-momentum-visa-infinite-plus-card",
       "rbc-cash-back-preferred-world-elite-mastercard",
       "tangerine-money-back-credit-card",
-      "scotiabank-passport-visa-infinite-card"
+      "scotiabank-passport-visa-infinite-plus-card"
     ],
-    "description": "Four Canadian personas matched to one anchor card each: Scotia Momentum Visa Infinite for families, RBC Cash Back Preferred World Elite for freelancers, Tangerine Money-Back for landlords, and Scotiabank Passport Visa Infinite for travellers.",
+    "description": "Four Canadian personas matched to one anchor card each: Scotia Momentum Visa Infinite + for families, RBC Cash Back Preferred World Elite for freelancers, Tangerine Money-Back for landlords, and Scotiabank Passport Visa Infinite + for travellers.",
     "kind": "persona"
   },
   {
@@ -74,9 +74,9 @@
     "cards": [
       "td-u-s-dollar-visa-card",
       "bmo-u-s-dollar-mastercard",
-      "scotiabank-passport-visa-infinite-card"
+      "scotiabank-passport-visa-infinite-plus-card"
     ],
-    "description": "USD credit cards vs no-foreign-fee cards for Canadians spending in the States: the funding test that decides whether TD or BMO's U.S. dollar card, or Scotiabank Passport Visa Infinite, actually skips the conversion.",
+    "description": "USD credit cards vs no-foreign-fee cards for Canadians spending in the States: the funding test that decides whether TD or BMO's U.S. dollar card, or Scotiabank Passport Visa Infinite +, actually skips the conversion.",
     "kind": "guide"
   },
   {
@@ -125,7 +125,7 @@
     "cards": [
       "pc-world-elite-mastercard",
       "cibc-costco-mastercard",
-      "scotiabank-passport-visa-infinite-card"
+      "scotiabank-passport-visa-infinite-plus-card"
     ],
     "description": "A three-card family stack for Canada: one card for groceries, one for Costco, and one fee card for trips, with when the fee pays off.",
     "kind": "persona"
@@ -136,12 +136,12 @@
     "publishAt": "2026-11-01T17:00:21Z",
     "duration": "PT5M8S",
     "cards": [
-      "scotia-momentum-visa-infinite-card",
-      "scotiabank-passport-visa-infinite-card",
+      "scotia-momentum-visa-infinite-plus-card",
+      "scotiabank-passport-visa-infinite-plus-card",
       "scotiabank-gold-american-express-card",
       "scotiabank-scene-plus-visa-card"
     ],
-    "description": "Scotiabank credit cards ranked by welcome offer: the Gold Amex, Passport Visa Infinite, Momentum Visa Infinite and Scene+ Visa, with what the same first-months spend earns on each and who each card fits.",
+    "description": "Scotiabank credit cards ranked by welcome offer: the Gold Amex, Passport Visa Infinite +, Momentum Visa Infinite and Scene+ Visa, with what the same first-months spend earns on each and who each card fits.",
     "kind": "best-of"
   },
   {
@@ -166,9 +166,9 @@
     "cards": [
       "td-low-rate-visa-card",
       "rbc-visa-classic-low-rate-option",
-      "scotia-momentum-visa-infinite-card"
+      "scotia-momentum-visa-infinite-plus-card"
     ],
-    "description": "Low interest or rewards card in Canada? A simple break-even on a carried balance using the TD Low Rate Visa, RBC Visa Classic Low Rate Option and Scotia Momentum Visa Infinite.",
+    "description": "Low interest or rewards card in Canada? A simple break-even on a carried balance using the TD Low Rate Visa, RBC Visa Classic Low Rate Option and Scotia Momentum Visa Infinite +.",
     "kind": "guide"
   },
   {
@@ -296,9 +296,9 @@
     "duration": "PT4M37S",
     "cards": [
       "simplycash-preferred-card-from-american-express",
-      "scotia-momentum-visa-infinite-card"
+      "scotia-momentum-visa-infinite-plus-card"
     ],
-    "description": "SimplyCash Preferred from American Express vs Scotia Momentum Visa Infinite: both pay 4% cash back on groceries, compared on annual fees, welcome offers and who each one fits.",
+    "description": "SimplyCash Preferred from American Express vs Scotia Momentum Visa Infinite +: both pay 4% cash back on groceries, compared on annual fees, welcome offers and who each one fits.",
     "kind": "head-to-head"
   },
   {
@@ -309,7 +309,7 @@
     "cards": [
       "american-express-cobalt-card",
       "rogers-red-world-elite-mastercard",
-      "scotiabank-passport-visa-infinite-card",
+      "scotiabank-passport-visa-infinite-plus-card",
       "cibc-aeroplan-visa-infinite-card"
     ],
     "description": "A frequent traveller credit card stack for Canada: one points earner, a $0 backup, a no foreign transaction fee card and an optional Aeroplan card, with no wasted annual fees.",
@@ -351,7 +351,7 @@
     "cards": [
       "td-aeroplan-visa-infinite-card",
       "rbc-avion-visa-infinite",
-      "scotiabank-passport-visa-infinite-card"
+      "scotiabank-passport-visa-infinite-plus-card"
     ],
     "description": "How to choose a travel credit card in Canada: start with the points you'll actually redeem (Aeroplan, Avion or Scene+), count your trips, price foreign transaction fees and read the insurance certificate.",
     "kind": "guide"
@@ -362,10 +362,10 @@
     "publishAt": "2026-10-15T16:00:04Z",
     "duration": "PT4M56S",
     "cards": [
-      "scotiabank-passport-visa-infinite-card",
+      "scotiabank-passport-visa-infinite-plus-card",
       "scotiabank-gold-american-express-card"
     ],
-    "description": "Passport Visa Infinite vs Gold Amex: no foreign fee showdown",
+    "description": "Passport Visa Infinite + vs Gold Amex: no foreign fee showdown",
     "kind": "head-to-head"
   },
   {
@@ -402,7 +402,7 @@
     "cards": [
       "simplycash-preferred-card-from-american-express",
       "mbna-rewards-world-elite-mastercard",
-      "scotiabank-passport-visa-infinite-card"
+      "scotiabank-passport-visa-infinite-plus-card"
     ],
     "description": "Video review of the SimplyCash Preferred Card from American Express: earn rates, annual fee, welcome offer and who the card suits.",
     "kind": "review"
@@ -468,7 +468,7 @@
     "cards": [
       "pc-world-elite-mastercard",
       "bmo-cashback-world-elite-mastercard",
-      "scotia-momentum-visa-infinite-card",
+      "scotia-momentum-visa-infinite-plus-card",
       "simplycash-preferred-card-from-american-express"
     ],
     "description": "The best grocery credit card in Canada is the one your supermarket accepts: picks for Loblaw banners, any Visa or Mastercard grocer, and stand-alone grocers that take Amex.",
@@ -492,9 +492,9 @@
     "publishAt": "2026-10-05T16:00:33Z",
     "duration": "PT4M36S",
     "cards": [
-      "scotia-momentum-visa-infinite-card",
+      "scotia-momentum-visa-infinite-plus-card",
       "tangerine-money-back-credit-card",
-      "scotiabank-passport-visa-infinite-card"
+      "scotiabank-passport-visa-infinite-plus-card"
     ],
     "description": "Your family doesn't need six credit cards. It needs three jobs filled: a grocery and bills earner, a no-fee catch-all, and a no foreign transaction fee card for trips.",
     "kind": "persona"
@@ -912,9 +912,9 @@
     "publishAt": "2026-03-22T10:53:42Z",
     "duration": "PT5M39S",
     "cards": [
-      "scotia-momentum-visa-infinite-card"
+      "scotia-momentum-visa-infinite-plus-card"
     ],
-    "description": "Video review of the Scotia Momentum Visa Infinite Card: earn rates, annual fee, welcome offer and who the card suits.",
+    "description": "Video review of the Scotia Momentum Visa Infinite + Card: earn rates, annual fee, welcome offer and who the card suits.",
     "kind": "review"
   },
   {
@@ -945,9 +945,9 @@
     "publishAt": "2026-03-20T08:10:31Z",
     "duration": "PT6M31S",
     "cards": [
-      "scotiabank-passport-visa-infinite-card"
+      "scotiabank-passport-visa-infinite-plus-card"
     ],
-    "description": "Video review of the Scotiabank Passport Visa Infinite Card: earn rates, annual fee, welcome offer and who the card suits.",
+    "description": "Video review of the Scotiabank Passport Visa Infinite + Card: earn rates, annual fee, welcome offer and who the card suits.",
     "kind": "review"
   },
   {

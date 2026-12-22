@@ -13,7 +13,7 @@ relatedCardSlugs:
   - td-aeroplan-visa-infinite-card
   - scotiabank-gold-american-express-card
   - cibc-aeroplan-visa-infinite-card
-  - scotiabank-passport-visa-infinite-card
+  - scotiabank-passport-visa-infinite-plus-card
 ---
 
 **Aeroplan and Scene+ are the two points programs Canadians ask about most. The short version: Aeroplan is an airline program whose points can be worth more when you book the right flights, while Scene+ is a fixed-value program where 100 points are generally worth $1 on travel and groceries.** Neither is better in every case. The right one depends on whether you want to work for extra value or just want points that are simple to use.
@@ -48,7 +48,7 @@ Scene+ works best when you want to redeem against any travel purchase without hu
 
 **Aeroplan cards** are issued by TD, CIBC and American Express. Mid-tier options such as the [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) and [CIBC Aeroplan Visa Infinite](/card/cibc-aeroplan-visa-infinite-card/) carry a $139 annual fee and earn 1.5 points per $1 on gas, EV charging, groceries and purchases made directly with Air Canada, and 1 point per $1 on everything else. Both list a $60,000 personal or $100,000 household income requirement. TD's version adds a free first checked bag on Air Canada flights for you and up to 8 companions on the same reservation. The no-fee [CIBC Aeroplan Visa](/card/cibc-aeroplan-visa-card/) earns 1 point per $1 in those categories with a $15,000 household income minimum. American Express Membership Rewards points (earned on cards like the [Cobalt](/card/american-express-cobalt-card/)) can also be transferred to Aeroplan at 1:1.
 
-**Scene+ cards** are issued by Scotiabank. The [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/) ($120) earns 6x at Sobeys-family grocers, 5x on other groceries, dining, food delivery and entertainment, and 3x on gas, daily transit and select streaming, on the first $50,000 a year. It also has no foreign transaction fees. The [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) ($150) earns 3x at Sobeys-family grocers and 2x on dining, other groceries, entertainment and daily transit, with no foreign transaction fees and six lounge passes a year. The no-fee [Scotiabank American Express Card](/card/scotiabank-american-express-card/) earns 3x at Sobeys-family stores and 2x on other groceries, dining, entertainment, gas, transit and select streaming.
+**Scene+ cards** are issued by Scotiabank. The [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/) ($120) earns 6x at Sobeys-family grocers, 5x on other groceries, dining, food delivery and entertainment, and 3x on gas, daily transit and select streaming, on the first $50,000 a year. It also has no foreign transaction fees. The [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) ($150) earns 3x at Sobeys-family grocers and 2x on dining, other groceries, entertainment and daily transit, with no foreign transaction fees and six lounge passes a year. The no-fee [Scotiabank American Express Card](/card/scotiabank-american-express-card/) earns 3x at Sobeys-family stores and 2x on other groceries, dining, entertainment, gas, transit and select streaming.
 
 ## Comparing earn rates fairly
 

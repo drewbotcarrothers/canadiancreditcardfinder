@@ -67,7 +67,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. Fairstone’s disclosure statement sets a 2.5% foreign currency conversion markup. This is a domestic Walmart cobrand, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. Fairstone’s disclosure statement sets a 2.5% foreign currency conversion markup. This is a domestic Walmart cobrand, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['cash-back', 'no-annual-fee'],

@@ -55,7 +55,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Tangerine currently adds a 2.50% foreign currency conversion fee on foreign-currency purchases. This is a domestic cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Tangerine currently adds a 2.50% foreign currency conversion fee on foreign-currency purchases. This is a domestic cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
         {
             question: 'Tangerine Money-Back vs the Tangerine Money-Back World Mastercard?',

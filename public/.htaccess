@@ -13,6 +13,9 @@ RewriteRule ^card/bmo-air-miles-mastercard/?$ https://canadiancreditcardfinder.c
 # RBC RateAdvantage Visa is discontinued. RBC now serves Visa Classic Low Rate at that product URL.
 RewriteRule ^card/rbc-rateadvantage-visa/?$ https://canadiancreditcardfinder.com/card/rbc-visa-classic-low-rate-option/ [R=301,L]
 RewriteRule ^card/scotiabank-scene-visa-card/?$ https://canadiancreditcardfinder.com/card/scotiabank-scene-plus-visa-card/ [R=301,L]
+# Scotiabank renamed these Infinite cards to Infinite + on April 25, 2026.
+RewriteRule ^card/scotia-momentum-visa-infinite-card/?$ https://canadiancreditcardfinder.com/card/scotia-momentum-visa-infinite-plus-card/ [R=301,L]
+RewriteRule ^card/scotiabank-passport-visa-infinite-card/?$ https://canadiancreditcardfinder.com/card/scotiabank-passport-visa-infinite-plus-card/ [R=301,L]
 RewriteRule ^guides/are-premium-credit-card-worth-it-canada/?$ https://canadiancreditcardfinder.com/guides/are-premium-credit-cards-worth-it-canada/ [R=301,L]
 
 # Canonical URLs end in a slash (astro.config trailingSlash: 'always').

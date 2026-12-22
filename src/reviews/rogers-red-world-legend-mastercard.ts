@@ -32,7 +32,7 @@ const review: CardEditorialReview = {
         'The annual fee is $495. An authorized user is $95, so a household of extra cards is not a rounding error.',
         'There is no welcome offer. Year one does not get a signup cushion.',
         'Purchases are 21.99%–25.99% and cash advances are 22.99%–27.99%. Confirm where you land in that range. Pay the card in full.',
-        'Without a Rogers-brand service, 1.5% cash back after a $495 fee loses to a no-FX Visa such as [Passport Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+        'Without a Rogers-brand service, 1.5% cash back after a $495 fee loses to a no-FX Visa such as [Passport Infinite](/card/scotiabank-passport-visa-infinite-plus-card/).',
         'The income minimum is $150,000 personal or $200,000 household, subject to credit assessment and income verification. If you cannot clear it, World Elite exists for a reason.',
     ],
     feesAndValue:

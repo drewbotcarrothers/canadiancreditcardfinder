@@ -8,7 +8,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Brim World Elite Mastercard review for 2027: $89 annual fee, 1 Brim point per $1, a 1.5% foreign transaction fee, paid lounge visits, and who should skip it.',
     intro:
-        'The Brim World Elite Mastercard is Brim Financial’s $89 card: 1 Brim point per $1 spent, a 1.5% foreign transaction fee, and Mastercard Travel Pass lounge access at US$32 per person per visit. Coverage includes trip cancellation and interruption, out-of-province medical up to $5 million, mobile device coverage up to $1,500, and rental car collision damage waiver. The $0 [Brim Mastercard](/card/brim-mastercard/) earns 1 Brim point per $2, includes free global Wi-Fi, and charges the same 1.5% foreign transaction fee. This Brim World Elite Mastercard review is about whether the extra point and the insurance are worth $89, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) fits the spend better.',
+        'The Brim World Elite Mastercard is Brim Financial’s $89 card: 1 Brim point per $1 spent, a 1.5% foreign transaction fee, and Mastercard Travel Pass lounge access at US$32 per person per visit. Coverage includes trip cancellation and interruption, out-of-province medical up to $5 million, mobile device coverage up to $1,500, and rental car collision damage waiver. The $0 [Brim Mastercard](/card/brim-mastercard/) earns 1 Brim point per $2, includes free global Wi-Fi, and charges the same 1.5% foreign transaction fee. This Brim World Elite Mastercard review is about whether the extra point and the insurance are worth $89, and when [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) or [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) fits the spend better.',
     whoItsFor: [
         'People who want 1 Brim point per $1, twice the no-fee Brim card’s 1 point per $2, and who will use the insurance often enough to justify $89.',
         'Applicants outside Quebec who want trip cancellation, trip interruption, and out-of-province medical on a Mastercard.',
@@ -37,9 +37,9 @@ const review: CardEditorialReview = {
         'There is no Brim issuer hub on this site.',
     ],
     feesAndValue:
-        'The annual fee is $89. Brim does not list a first-year rebate or a welcome bonus, so the first-year snapshot on this page has no bonus to subtract from the fee. Year two is $89 for 1 Brim point per $1, compared with 1 Brim point per $2 on the $0 Brim Mastercard, plus the insurance package. Both cards charge 1.5% on foreign transactions, so the fee is paying for the higher earn rate and the coverage. For a card that waives foreign transaction fees and includes lounge visits, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/). Offers change. Pay the statement in full.',
+        'The annual fee is $89. Brim does not list a first-year rebate or a welcome bonus, so the first-year snapshot on this page has no bonus to subtract from the fee. Year two is $89 for 1 Brim point per $1, compared with 1 Brim point per $2 on the $0 Brim Mastercard, plus the insurance package. Both cards charge 1.5% on foreign transactions, so the fee is paying for the higher earn rate and the coverage. For a card that waives foreign transaction fees and includes lounge visits, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/). Offers change. Pay the statement in full.',
     rewardsExplained:
-        'You earn Brim points: 1 point per $1 on this card, and 1 point per $2 on the [Brim Mastercard](/card/brim-mastercard/). Foreign transactions add a 1.5% fee on both cards. Mastercard Travel Pass lounge access costs US$32 per person per visit. Coverage on this card includes trip cancellation and trip interruption, out-of-province emergency medical up to $5 million (15 days if you are under 65, 3 days if you are 65 or older), mobile device coverage up to $1,500, and rental car collision damage waiver for up to 48 days on vehicles with an MSRP up to $85,000. New Quebec applicants cannot get the travel insurance. If you want 2% in categories you choose, at $0, that is [Tangerine Money-Back](/card/tangerine-money-back-credit-card/). If you want foreign-currency spend without a conversion fee, and complimentary lounge visits, that is [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+        'You earn Brim points: 1 point per $1 on this card, and 1 point per $2 on the [Brim Mastercard](/card/brim-mastercard/). Foreign transactions add a 1.5% fee on both cards. Mastercard Travel Pass lounge access costs US$32 per person per visit. Coverage on this card includes trip cancellation and trip interruption, out-of-province emergency medical up to $5 million (15 days if you are under 65, 3 days if you are 65 or older), mobile device coverage up to $1,500, and rental car collision damage waiver for up to 48 days on vehicles with an MSRP up to $85,000. New Quebec applicants cannot get the travel insurance. If you want 2% in categories you choose, at $0, that is [Tangerine Money-Back](/card/tangerine-money-back-credit-card/). If you want foreign-currency spend without a conversion fee, and complimentary lounge visits, that is [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
     welcomeBonus:
         'Brim does not list a welcome bonus on the Brim World Elite Mastercard. The decision is the $89 fee, 1 Brim point per $1, the 1.5% foreign transaction fee, and the insurance.',
     faqs: [
@@ -56,7 +56,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does Brim World Elite charge foreign transaction fees?',
             answer:
-                'Yes. Brim charges a 1.5% foreign transaction fee. Mastercard Travel Pass lounge access costs US$32 per person per visit. For a Visa with no foreign transaction fee and complimentary lounge visits, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. Brim charges a 1.5% foreign transaction fee. Mastercard Travel Pass lounge access costs US$32 per person per visit. For a Visa with no foreign transaction fee and complimentary lounge visits, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
         {
             question: 'What insurance does Brim World Elite include?',
@@ -73,7 +73,7 @@ const review: CardEditorialReview = {
     relatedCardSlugs: [
         'brim-mastercard',
         'tangerine-money-back-credit-card',
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
     ],
 };
 

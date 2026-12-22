@@ -60,7 +60,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian Visa Infinite cards add a foreign-conversion fee on foreign-currency transactions. This cobrand is not marketed as a no-FX card. For trip spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm CIBC’s current FX rate in the agreement.',
+                'Most Canadian Visa Infinite cards add a foreign-conversion fee on foreign-currency transactions. This cobrand is not marketed as a no-FX card. For trip spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm CIBC’s current FX rate in the agreement.',
         },
         {
             question: 'CIBC Aeroplan vs American Express Aeroplan?',

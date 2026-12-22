@@ -15,6 +15,9 @@ export const ISSUER_HUB_SLUGS = [
     'tangerine',
     'simplii-financial',
     'pc-financial',
+    'capital-one',
+    'neo-financial',
+    'wealthsimple',
 ] as const;
 
 export type IssuerHubSlug = (typeof ISSUER_HUB_SLUGS)[number];
@@ -54,6 +57,8 @@ const ISSUER_SLUG_ALIASES: Record<string, IssuerHubSlug> = {
     'presidents-choice-financial': 'pc-financial',
     'president-s-choice': 'pc-financial',
     'president-s-choice-financial': 'pc-financial',
+    neo: 'neo-financial',
+    'capital-one-canada': 'capital-one',
 };
 
 export const ISSUER_HUBS: IssuerHubDefinition[] = [
@@ -125,7 +130,7 @@ export const ISSUER_HUBS: IssuerHubDefinition[] = [
         description:
             'Compare BMO credit cards in Canada for 2027: CashBack, Eclipse, Ascend, Blue Rewards (formerly AIR MILES) and VIPorter, with fees, rates and reviews.',
         intro:
-            'BMO cards include Eclipse rewards, CashBack, Blue Rewards, VIPorter, and a student CashBack option. Eclipse points can cover travel and everyday redemptions, while CashBack is a simpler statement-credit path. Compare annual fees, welcome bonuses, and grocery or transit earn. The cards below are the BMO cards we currently track.',
+            'BMO cards include Eclipse rewards, CashBack, Blue Rewards, VIPorter, a student CashBack option, and a CashBack World Elite Business Mastercard. Eclipse points can cover travel and everyday redemptions, while CashBack is a simpler statement-credit path. Compare annual fees, welcome bonuses, and grocery or transit earn. The cards below are the BMO cards we currently track.',
         navLabel: 'BMO',
         teaser: 'Eclipse, CashBack, Blue Rewards, and VIPorter',
     },
@@ -185,9 +190,9 @@ export const ISSUER_HUBS: IssuerHubDefinition[] = [
         description:
             'Compare Tangerine credit cards in Canada for 2027. See Money-Back category cash back, World Mastercard fees, and welcome offers.',
         intro:
-            'Tangerine Money-Back cards let you choose bonus categories for a higher cash-back rate, with a World Mastercard option above the original card. Neither card currently lists an annual fee. Compare category flexibility and welcome offers. The cards below are the Tangerine cards we currently track.',
+            'Tangerine cards include Money-Back Mastercards that let you choose bonus cash-back categories, plus a Rewards World Elite Mastercard that earns Scene+ points. Compare annual fees, category flexibility, and whether you want cash back or Scene+. The cards below are the Tangerine cards we currently track.',
         navLabel: 'Tangerine',
-        teaser: 'Money-Back category cash back',
+        teaser: 'Money-Back cash back and Scene+ Rewards',
     },
     {
         slug: 'simplii-financial',
@@ -212,6 +217,42 @@ export const ISSUER_HUBS: IssuerHubDefinition[] = [
             'PC Financial Mastercard products earn PC Optimum points on groceries and everyday spend, with World and World Elite tiers above the base card. Compare annual fees against bonus earn at PC Express, Esso, and other partners. The cards below are the PC Financial cards we currently track.',
         navLabel: 'PC Financial',
         teaser: 'PC Optimum Mastercard cards',
+    },
+    {
+        slug: 'capital-one',
+        name: 'Capital One',
+        title: 'Best Capital One Credit Cards in Canada (2027) | Canadian Credit Card Finder',
+        h1: 'Best Capital One Credit Cards in Canada (2027)',
+        description:
+            'Compare Capital One credit cards in Canada for 2027. See Quicksilver cash back, Smart Rewards, and Guaranteed cards with fees and reviews.',
+        intro:
+            'Capital One cards in Canada include Quicksilver cash-back Mastercards with no foreign-transaction fees, Smart Rewards for people who want points for paying the balance, and Guaranteed cards for building or rebuilding credit. Compare World versus World Elite income rules, whether you need a secured product, and how cash back is redeemed. The cards below are the Capital One cards we currently track.',
+        navLabel: 'Capital One',
+        teaser: 'Quicksilver cash back, Smart Rewards, and Guaranteed cards',
+    },
+    {
+        slug: 'neo-financial',
+        name: 'Neo Financial',
+        title: 'Best Neo Financial Credit Cards in Canada (2027) | Canadian Credit Card Finder',
+        h1: 'Best Neo Financial Credit Cards in Canada (2027)',
+        description:
+            'Compare Neo Financial credit cards in Canada for 2027. See Neo cash-back Mastercards, United MileagePlus, and Cathay Asia Miles cards.',
+        intro:
+            'Neo Financial issues everyday cash-back Mastercards with selectable earn styles, plus airline cobrands for United MileagePlus and Cathay Pacific Asia Miles. Several Neo cards also offer a secured option. Compare annual fees, partner cash-back offers, and whether you want cash back or airline miles. The cards below are the Neo Financial cards we currently track.',
+        navLabel: 'Neo Financial',
+        teaser: 'Cash-back Mastercards, United, and Cathay cobrands',
+    },
+    {
+        slug: 'wealthsimple',
+        name: 'Wealthsimple',
+        title: 'Best Wealthsimple Credit Cards in Canada (2027) | Canadian Credit Card Finder',
+        h1: 'Best Wealthsimple Credit Cards in Canada (2027)',
+        description:
+            'Compare Wealthsimple Visa Infinite credit cards in Canada for 2027. See cash-back Visa Infinite, Infinite +, and Privilege cards, including waitlist and beta status.',
+        intro:
+            'Wealthsimple currently lists Visa Infinite cash-back cards rather than a points program. The 1% card is an invite-only beta, while Visa Infinite + and Visa Infinite Privilege currently use a waitlist. Compare monthly-fee waiver rules, foreign-transaction fees, and lounge or insurance extras on Privilege. The cards below are the Wealthsimple cards we currently track.',
+        navLabel: 'Wealthsimple',
+        teaser: 'Visa Infinite cash back, including waitlist and beta cards',
     },
 ];
 

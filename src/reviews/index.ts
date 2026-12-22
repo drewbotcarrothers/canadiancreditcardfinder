@@ -88,11 +88,11 @@ import scotiaMomentumNoFeeVisaCard from './scotia-momentum-no-fee-visa-card';
 import scotiaMomentumNoFeeVisaCardForStudents from './scotia-momentum-no-fee-visa-card-for-students';
 import scotiaMomentumVisaCard from './scotia-momentum-visa-card';
 import scotiaMomentumVisaCardForStudents from './scotia-momentum-visa-card-for-students';
-import scotiaMomentumVisaInfiniteCard from './scotia-momentum-visa-infinite-card';
+import scotiaMomentumVisaInfiniteCard from './scotia-momentum-visa-infinite-plus-card';
 import scotiabankAmericanExpressCard from './scotiabank-american-express-card';
 import scotiabankAmericanExpressCardForStudents from './scotiabank-american-express-card-for-students';
 import scotiabankGoldAmericanExpressCard from './scotiabank-gold-american-express-card';
-import scotiabankPassportVisaInfiniteCard from './scotiabank-passport-visa-infinite-card';
+import scotiabankPassportVisaInfiniteCard from './scotiabank-passport-visa-infinite-plus-card';
 import scotiabankPassportVisaInfinitePrivilegeCard from './scotiabank-passport-visa-infinite-privilege-card';
 import scotiabankPlatinumAmericanExpressCard from './scotiabank-platinum-american-express-card';
 import scotiabankSceneVisaCard from './scotiabank-scene-visa-card';
@@ -122,6 +122,29 @@ import triangleWorldEliteMastercard from './triangle-world-elite-mastercard';
 import walmartRewardsMastercard from './walmart-rewards-mastercard';
 import westjetRbcMastercard from './westjet-rbc-mastercard';
 import westjetRbcWorldEliteMastercard from './westjet-rbc-world-elite-mastercard';
+import marriottBonvoyBrightAmericanExpressCard from './marriott-bonvoy-bright-american-express-card';
+import hiltonHonorsAmericanExpressCard from './hilton-honors-american-express-card';
+import capitalOneQuicksilverWorldEliteMastercard from './capital-one-quicksilver-world-elite-mastercard';
+import capitalOneQuicksilverWorldMastercard from './capital-one-quicksilver-world-mastercard';
+import wealthsimpleVisaInfinite1CreditCardBeta from './wealthsimple-visa-infinite-1-credit-card-beta';
+import unitedMileageplusNeoWorldEliteMastercard from './united-mileageplus-neo-world-elite-mastercard';
+import tangerineRewardsWorldEliteMastercard from './tangerine-rewards-world-elite-mastercard';
+import wealthsimpleVisaInfinitePlusCreditCard from './wealthsimple-visa-infinite-plus-credit-card';
+import wealthsimpleVisaInfinitePrivilegeCreditCard from './wealthsimple-visa-infinite-privilege-credit-card';
+import cibcAdaptaMastercard from './cibc-adapta-mastercard';
+import bmoViporterMastercard from './bmo-viporter-mastercard';
+import bmoCashbackWorldEliteBusinessMastercard from './bmo-cashback-world-elite-business-mastercard';
+import neoMastercard from './neo-mastercard';
+import neoWorldMastercard from './neo-world-mastercard';
+import neoWorldEliteMastercard from './neo-world-elite-mastercard';
+import cathayWorldEliteMastercardPoweredByNeo from './cathay-world-elite-mastercard-powered-by-neo';
+import capitalOneSmartRewardsMastercard from './capital-one-smart-rewards-mastercard';
+import capitalOneGuaranteedMastercard from './capital-one-guaranteed-mastercard';
+import capitalOneGuaranteedSecuredMastercard from './capital-one-guaranteed-secured-mastercard';
+import walmartRewardsWorldMastercard from './walmart-rewards-world-mastercard';
+import scotiagoldPassportVisa from './scotiagold-passport-visa';
+import americanExpressEssentialCreditCard from './american-express-essential-credit-card';
+import homeTrustSecuredVisa from './home-trust-secured-visa';
 
 const REVIEW_LIST: CardEditorialReview[] = [
     americanExpressCobaltCard,
@@ -240,6 +263,29 @@ const REVIEW_LIST: CardEditorialReview[] = [
     scotiabankValueVisaCard,
     scotiabankValueVisaCardForStudents,
     tdUSDollarVisaCard,
+    marriottBonvoyBrightAmericanExpressCard,
+    hiltonHonorsAmericanExpressCard,
+    capitalOneQuicksilverWorldEliteMastercard,
+    capitalOneQuicksilverWorldMastercard,
+    wealthsimpleVisaInfinite1CreditCardBeta,
+    unitedMileageplusNeoWorldEliteMastercard,
+    tangerineRewardsWorldEliteMastercard,
+    wealthsimpleVisaInfinitePlusCreditCard,
+    wealthsimpleVisaInfinitePrivilegeCreditCard,
+    cibcAdaptaMastercard,
+    bmoViporterMastercard,
+    bmoCashbackWorldEliteBusinessMastercard,
+    neoMastercard,
+    neoWorldMastercard,
+    neoWorldEliteMastercard,
+    cathayWorldEliteMastercardPoweredByNeo,
+    capitalOneSmartRewardsMastercard,
+    capitalOneGuaranteedMastercard,
+    capitalOneGuaranteedSecuredMastercard,
+    walmartRewardsWorldMastercard,
+    scotiagoldPassportVisa,
+    americanExpressEssentialCreditCard,
+    homeTrustSecuredVisa,
 ];
 
 const reviewsBySlug = new Map(REVIEW_LIST.map((review) => [review.slug, review]));

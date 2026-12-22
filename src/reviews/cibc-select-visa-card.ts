@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian low-rate Visas add a foreign-conversion fee on foreign-currency purchases. Global Money Transfer fee waivers in the card’s features are not the same as 0% FX on a Paris dinner. For overseas card spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm CIBC’s current FX rate in the agreement.',
+                'Most Canadian low-rate Visas add a foreign-conversion fee on foreign-currency purchases. Global Money Transfer fee waivers in the card’s features are not the same as 0% FX on a Paris dinner. For overseas card spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm CIBC’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['low-interest'],

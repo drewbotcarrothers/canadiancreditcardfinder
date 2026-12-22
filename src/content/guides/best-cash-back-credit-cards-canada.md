@@ -13,7 +13,7 @@ hubLinks:
 relatedCardSlugs:
   - tangerine-money-back-credit-card
   - cibc-dividend-visa-infinite-card
-  - scotia-momentum-visa-infinite-card
+  - scotia-momentum-visa-infinite-plus-card
   - simplycash-preferred-card-from-american-express
 ---
 
@@ -32,7 +32,7 @@ Rewards cards (Avion, Aeroplan, Scene+, Membership Rewards, Optimum) can beat 2%
 | Everyday pattern | Better shape | Examples to compare |
 | --- | --- | --- |
 | Two categories you control | $0 pick-your-category | [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) |
-| Heavy grocery + autopay bills, Infinite income | Paid 4%-class Visa Infinite | [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/) |
+| Heavy grocery + autopay bills, Infinite income | Paid 4%-class Visa Infinite | [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/) |
 | Already on Amex, want cash not MR | Paid Amex cash back | [SimplyCash Preferred](/card/simplycash-preferred-card-from-american-express/) |
 | Scattered spend, no homework | Flat or simple $0 Visa | [Simplii Cash Back Visa](/card/simplii-financial-cash-back-visa/) |
 | Rogers-brand bills | Bill-credit Mastercard | [Rogers Red](/card/rogers-red-mastercard/) or a paid Red tier |
@@ -56,7 +56,7 @@ Read the [no-annual-fee guide](/guides/best-no-annual-fee-credit-cards-canada/) 
 
 Paid grocery Visas exist because 3–4% on a large supermarket bill can exceed a $120-class fee. The test is **year two**, after any first-year waiver or 10% welcome window ends.
 
-**Scotia Momentum Visa Infinite** currently describes 4% on groceries and recurring payments in our review,. Its current welcome, for accounts opened November 2, 2026 to April 30, 2027, is 10% cash back on the first $2,000 in the first 3 months (up to $200) plus a first-year fee waiver. Scotiabank’s two-year personal-card exclusion on its offers is strict, so check it before you count on that cushion.
+**Scotia Momentum Visa Infinite +** currently describes 4% on groceries and recurring payments in our review,. Its current welcome, for accounts opened November 2, 2026 to April 30, 2027, is 10% cash back on the first $2,000 in the first 3 months (up to $200) plus a first-year fee waiver. Scotiabank’s two-year personal-card exclusion on its offers is strict, so check it before you count on that cushion.
 
 **CIBC Dividend Visa Infinite** pays 4% on grocery, gas, and EV charging and 2% on transit, dining, recurring payments, and CIBC by Expedia travel, then 1%. The 4% and 2% rates (except 2% on CIBC by Expedia) apply to the first $50,000 in annual card purchases or $20,000 in annual purchases in the bonus categories, whichever comes first. The current welcome, for new cards approved beginning July 16, 2026, pays up to $350 in cash back: 10% up to $300 on the first $3,000 over four statements, plus $50 for one pre-authorized payment. A $120 first-year annual-fee rebate comes on top. Additional cards are $50 each, up to 3, rebated in year one. Do not assume 4% is always 4% — the cap, merchant definitions, and “recurring” rules all cut it.
 
