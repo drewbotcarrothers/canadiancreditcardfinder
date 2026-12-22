@@ -13,6 +13,8 @@ export interface CardVideo {
     /** ISO 8601 duration from the YouTube API, e.g. PT6M26S. */
     duration?: string;
     cards: string[];
+    /** Extra site paths (hubs, guides, issuer pages) where the video is also embedded, e.g. /best/travel/. */
+    pages?: string[];
     description: string;
     kind?: string;
 }
@@ -24,6 +26,13 @@ const ALL_VIDEOS = cardVideos as CardVideo[];
 /** Videos for a card, newest first, capped at MAX_VIDEOS_PER_CARD. */
 export function getVideosForCard(slug: string, max = MAX_VIDEOS_PER_CARD): CardVideo[] {
     return ALL_VIDEOS.filter((video) => video.cards.includes(slug))
+        .sort((a, b) => Date.parse(b.publishAt) - Date.parse(a.publishAt))
+        .slice(0, max);
+}
+
+/** Videos for a hub, guide or issuer page path (with trailing slash), newest first, capped. */
+export function getVideosForPage(path: string, max = MAX_VIDEOS_PER_CARD): CardVideo[] {
+    return ALL_VIDEOS.filter((video) => video.pages?.includes(path))
         .sort((a, b) => Date.parse(b.publishAt) - Date.parse(a.publishAt))
         .slice(0, max);
 }

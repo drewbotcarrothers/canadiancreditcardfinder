@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import CardGrid from '../../components/CardGrid';
 import HubLinks from '../../components/HubLinks.astro';
 import Byline from '../../components/Byline.astro';
+import CardVideos from '../../components/CardVideos.astro';
 import BalanceTransferCalculator from '../../components/BalanceTransferCalculator';
 import FxFeeCalculator, { type NoFxCardOption } from '../../components/FxFeeCalculator';
 import PointsValueCalculator from '../../components/PointsValueCalculator';
@@ -295,6 +296,10 @@ const jsonLd = [articleJsonLd, faqJsonLd, breadcrumbJsonLd].filter(Boolean);
                 </section>
             )
         }
+
+        <div class="mb-2">
+            <CardVideos path={`/guides/${guide.id}/`} />
+        </div>
 
         <section class="mb-10" aria-labelledby="guide-related-cards-heading">
             <h2 id="guide-related-cards-heading" class="text-2xl font-bold text-gray-900 mb-4">
