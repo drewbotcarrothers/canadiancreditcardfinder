@@ -122,7 +122,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         tips: [
             {
                 heading: 'Why Visa and Amex grocery cards disappoint at Walmart',
-                body: 'Cards like the [American Express Cobalt Card](/card/american-express-cobalt-card/) and [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) explicitly exclude superstores like Walmart from their grocery categories. Swiping them at Walmart drops your earn rate down to 1x/1%.',
+                body: 'Cards like the [American Express Cobalt Card](/card/american-express-cobalt-card/) and [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/) explicitly exclude superstores like Walmart from their grocery categories. Swiping them at Walmart drops your earn rate down to 1x/1%.',
             },
             {
                 heading: 'Walmart.ca online orders vs. in-store Supercentre',
@@ -266,7 +266,7 @@ export const STORE_GUIDES: StoreGuide[] = [
                 why: 'Earns 5x À la carte Rewards on groceries & dining up to $2,500/month on Mastercard, paired with strong 60-day travel medical insurance and annual travel-fee refunds.',
             },
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 badge: 'Best Cash Back Visa (4%)',
                 why: 'Earns a clean 4% cash back on groceries and recurring bills up to $25,000/yr on Visa, stacking right on top of your PC Optimum app offers.',
             },
@@ -284,7 +284,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         tips: [
             {
                 heading: 'Always double-dip with the free PC Optimum app',
-                body: 'You do not need a PC Financial Mastercard to earn PC Optimum offers. Scan your PC Optimum app or keytag at checkout, then pay with a 4%–5% Visa or Mastercard like [MBNA Rewards World Elite](/card/mbna-rewards-world-elite-mastercard/) or [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) to stack store offers + credit card rewards.',
+                body: 'You do not need a PC Financial Mastercard to earn PC Optimum offers. Scan your PC Optimum app or keytag at checkout, then pay with a 4%–5% Visa or Mastercard like [MBNA Rewards World Elite](/card/mbna-rewards-world-elite-mastercard/) or [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/) to stack store offers + credit card rewards.',
             },
             {
                 heading: 'Why a 2-card Cobalt + Mastercard combo dominates in Canada',
@@ -298,7 +298,7 @@ export const STORE_GUIDES: StoreGuide[] = [
             },
             {
                 question: 'Is the PC World Elite Mastercard better than a 4%–5% cash back card at Loblaws?',
-                answer: 'At $0 annual fee, the PC World Elite Mastercard earns 3% (30 pts/$) at Loblaw stores and 4.5% at Shoppers Drug Mart. However, paid cards like MBNA Rewards World Elite (5x) or Scotia Momentum Visa Infinite (4%) often beat it in net CAD if your monthly grocery + bill spend is over ~$700–$1,000, because you still earn personalized PC Optimum app offers regardless of which card you pay with.',
+                answer: 'At $0 annual fee, the PC World Elite Mastercard earns 3% (30 pts/$) at Loblaw stores and 4.5% at Shoppers Drug Mart. However, paid cards like MBNA Rewards World Elite (5x) or Scotia Momentum Visa Infinite + (4%) often beat it in net CAD if your monthly grocery + bill spend is over ~$700–$1,000, because you still earn personalized PC Optimum app offers regardless of which card you pay with.',
             },
             {
                 question: 'Does Real Canadian Superstore code as a grocery store?',
@@ -428,7 +428,7 @@ export const STORE_GUIDES: StoreGuide[] = [
                 why: 'Earns 5x MBNA Rewards points on groceries with a huge $50,000/yr cap and 10% birthday bonus, and also works at Loblaws and Walmart.',
             },
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 badge: 'Best Straight Cash Back (4%)',
                 why: 'Earns 4% cash back on groceries and recurring bills with no point redemptions to manage.',
             },
@@ -508,7 +508,7 @@ export const STORE_GUIDES: StoreGuide[] = [
                 why: 'Earns 5% straight cash back on your first $500/month in groceries plus 4% transit and 3% gas.',
             },
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 badge: 'Best High-Cap Cash Back (4%)',
                 why: 'Earns 4% cash back on groceries & recurring bills up to $25,000/yr — ideal for larger families spending over $500/month.',
             },
@@ -525,7 +525,7 @@ export const STORE_GUIDES: StoreGuide[] = [
             },
             {
                 heading: 'Watch monthly vs. annual grocery caps',
-                body: 'BMO CashBack World Elite caps its 5% grocery rate at $500/month ($6,000/yr). Families spending $1,000+/month at Food Basics or Metro earn far more with [Amex Cobalt](/card/american-express-cobalt-card/) ($2,500/mo), [Scotia Momentum VI](/card/scotia-momentum-visa-infinite-card/) ($25,000/yr), or [MBNA Rewards World Elite](/card/mbna-rewards-world-elite-mastercard/) ($50,000/yr).',
+                body: 'BMO CashBack World Elite caps its 5% grocery rate at $500/month ($6,000/yr). Families spending $1,000+/month at Food Basics or Metro earn far more with [Amex Cobalt](/card/american-express-cobalt-card/) ($2,500/mo), [Scotia Momentum VI+](/card/scotia-momentum-visa-infinite-plus-card/) ($25,000/yr), or [MBNA Rewards World Elite](/card/mbna-rewards-world-elite-mastercard/) ($50,000/yr).',
             },
         ],
         faqs: [
@@ -598,7 +598,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         tips: [
             {
                 heading: 'Don’t use your 5x grocery card at Shoppers Drug Mart',
-                body: 'Even if you buy milk, eggs, and snacks at Shoppers Drug Mart, the terminal codes as a pharmacy (MCC 5912), so [Amex Cobalt](/card/american-express-cobalt-card/) and [Scotia Momentum VI](/card/scotia-momentum-visa-infinite-card/) only earn 1x/1%.',
+                body: 'Even if you buy milk, eggs, and snacks at Shoppers Drug Mart, the terminal codes as a pharmacy (MCC 5912), so [Amex Cobalt](/card/american-express-cobalt-card/) and [Scotia Momentum VI+](/card/scotia-momentum-visa-infinite-plus-card/) only earn 1x/1%.',
             },
             {
                 heading: 'Time big purchases for 20x PC Optimum and Bonus Redemption events',
@@ -810,7 +810,7 @@ export const STORE_GUIDES: StoreGuide[] = [
                 why: 'RBC Avion points convert directly to WestJet points (and British Airways Avios / Cathay / American), giving you airline flexibility plus a strong welcome bonus.',
             },
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 badge: 'Best No-FX Travel Backup',
                 why: 'Includes 6 airport lounge visits/yr, 0% FX fees once you land abroad, and lets you redeem Scene+ points directly against any WestJet booking at 1¢/point.',
             },
@@ -895,7 +895,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         tips: [
             {
                 heading: 'Switch cards when using Uber abroad',
-                body: 'Outside Canada, Uber charges in local currency (USD, EUR, GBP, MXN). Switching your payment method in the Uber app to [Scotiabank Gold Amex](/card/scotiabank-gold-american-express-card/) or [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) eliminates the 2.5% foreign transaction fee.',
+                body: 'Outside Canada, Uber charges in local currency (USD, EUR, GBP, MXN). Switching your payment method in the Uber app to [Scotiabank Gold Amex](/card/scotiabank-gold-american-express-card/) or [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) eliminates the 2.5% foreign transaction fee.',
             },
             {
                 heading: 'Watch how Uber Cash reloads code',
@@ -943,7 +943,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         },
         topPicks: [
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 badge: 'Highest Direct Bill Rate (4%)',
                 why: 'Earns 4% cash back on pre-authorized recurring bill payments (including Rogers, Fido, and Shaw) up to $25,000/yr combined with groceries.',
             },
@@ -970,12 +970,12 @@ export const STORE_GUIDES: StoreGuide[] = [
         ],
         tips: [
             {
-                heading: 'Pay the bill on Rogers Red vs. Scotia Momentum VI',
+                heading: 'Pay the bill on Rogers Red vs. Scotia Momentum VI+',
                 body: 'Remember: you must pay your Rogers/Fido/Shaw bill with your [Rogers Red World Elite](/card/rogers-red-world-elite-mastercard/) (at least for the portion you want to redeem against) to trigger the 1.5x (3% effective) cash-back redemption bonus on all your everyday spending. That 3% ecosystem lift across Costco, Amazon, and everyday bills usually dwarfs the extra 1% on just the phone bill.',
             },
             {
                 heading: 'Check mobile device insurance before financing a new phone',
-                body: 'If you finance a smartphone on a Rogers or Fido plan, charging the monthly wireless bill to a card with Mobile Device Insurance (like [Scotia Momentum VI](/card/scotia-momentum-visa-infinite-card/) or [Amex Cobalt](/card/american-express-cobalt-card/)) can protect your phone up to $1,000–$1,500 against theft or cracked screens.',
+                body: 'If you finance a smartphone on a Rogers or Fido plan, charging the monthly wireless bill to a card with Mobile Device Insurance (like [Scotia Momentum VI+](/card/scotia-momentum-visa-infinite-plus-card/) or [Amex Cobalt](/card/american-express-cobalt-card/)) can protect your phone up to $1,000–$1,500 against theft or cracked screens.',
             },
         ],
         faqs: [
@@ -1020,7 +1020,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         },
         topPicks: [
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 badge: 'Best Cash Back (4% Recurring)',
                 why: 'Earns 4% cash back on pre-authorized recurring bills and groceries (up to $25k/yr) AND includes up to $1,000 Mobile Device Insurance.',
             },
@@ -1048,7 +1048,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         tips: [
             {
                 heading: 'Do the math on carrier credit-card fees & bank auto-pay discounts',
-                body: 'If your carrier charges a 1.5% credit card fee, a 4% card like [Scotia Momentum VI](/card/scotia-momentum-visa-infinite-card/) still nets +2.5% — plus free phone insurance. However, if switching from bank debit forfeits a flat $10/month auto-pay discount on a $60 bill (a 16.7% hit), keep bank debit for the wireless bill!',
+                body: 'If your carrier charges a 1.5% credit card fee, a 4% card like [Scotia Momentum VI+](/card/scotia-momentum-visa-infinite-plus-card/) still nets +2.5% — plus free phone insurance. However, if switching from bank debit forfeits a flat $10/month auto-pay discount on a $60 bill (a 16.7% hit), keep bank debit for the wireless bill!',
             },
             {
                 heading: 'Automatic pre-authorized billing is required',
@@ -1058,7 +1058,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         faqs: [
             {
                 question: 'Which credit card earns the most on recurring bills in Canada?',
-                answer: 'The Scotia Momentum Visa Infinite Card earns 4% cash back on pre-authorized recurring bill payments (up to $25,000/yr combined with groceries). For points, the MBNA Rewards World Elite Mastercard earns 5x on eligible household utilities and memberships.',
+                answer: 'The Scotia Momentum Visa Infinite + Card earns 4% cash back on pre-authorized recurring bill payments (up to $25,000/yr combined with groceries). For points, the MBNA Rewards World Elite Mastercard earns 5x on eligible household utilities and memberships.',
             },
             {
                 question: 'Does paying my phone bill with a credit card give me cell phone insurance?',
@@ -1092,11 +1092,11 @@ export const STORE_GUIDES: StoreGuide[] = [
             primaryCode: 'Recurring Bill Payment (Visa) / General (Amex)',
             codesAsGrocery: 'no',
             summary:
-                'On Visa, recurring Chexy rent payments code as recurring bill payments (triggering Scotia Momentum VI 4% and TD Cash Back VI 3%). On Amex, Chexy earns base rate (1x) — best used strictly for hitting large welcome-bonus spend targets.',
+                'On Visa, recurring Chexy rent payments code as recurring bill payments (triggering Scotia Momentum VI+ 4% and TD Cash Back VI 3%). On Amex, Chexy earns base rate (1x) — best used strictly for hitting large welcome-bonus spend targets.',
         },
         topPicks: [
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 badge: 'Best Ongoing Net Profit (+2.25%)',
                 why: 'Earns 4% cash back on recurring Chexy rent payments up to $25,000/yr combined with groceries. Minus Chexy’s 1.75% fee, you pocket a clean +2.25% net return (~$450+/yr on $2,000/mo rent)!',
             },
@@ -1124,7 +1124,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         tips: [
             {
                 heading: 'Watch the $25,000/yr Scotia Momentum cap',
-                body: 'The [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) caps its 4% grocery + recurring category at $25,000/year. If your rent is $2,200/month ($26,400/yr), you will hit the cap before December — once past $25k, the rate drops to 1% (below Chexy’s 1.75% fee), so switch your remaining months to a welcome-bonus card or pause Chexy.',
+                body: 'The [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/) caps its 4% grocery + recurring category at $25,000/year. If your rent is $2,200/month ($26,400/yr), you will hit the cap before December — once past $25k, the rate drops to 1% (below Chexy’s 1.75% fee), so switch your remaining months to a welcome-bonus card or pause Chexy.',
             },
             {
                 heading: 'Never carry a balance when paying rent by credit card',
@@ -1134,7 +1134,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         faqs: [
             {
                 question: 'Is paying rent with Chexy worth the 1.75% fee in Canada?',
-                answer: 'Yes, in two situations: (1) ongoing with a 4% recurring Visa like Scotia Momentum Visa Infinite, where 4% minus 1.75% nets +2.25% cash back (up to the $25,000 annual cap); or (2) temporarily to clear a large credit card welcome bonus worth 8%–15%+ in points.',
+                answer: 'Yes, in two situations: (1) ongoing with a 4% recurring Visa like Scotia Momentum Visa Infinite +, where 4% minus 1.75% nets +2.25% cash back (up to the $25,000 annual cap); or (2) temporarily to clear a large credit card welcome bonus worth 8%–15%+ in points.',
             },
             {
                 question: 'Does Chexy accept Mastercard?',
@@ -1547,7 +1547,7 @@ export const STORE_GUIDES: StoreGuide[] = [
                 why: 'Earns 5x MBNA Rewards up to $50,000/yr + 10% birthday bonus, and also works at Costco and Walmart Supercentre.',
             },
             {
-                slug: 'scotia-momentum-visa-infinite-card',
+                slug: 'scotia-momentum-visa-infinite-plus-card',
                 badge: 'Best Straight Cash Back (4%)',
                 why: 'Earns 4% cash back on groceries and recurring bills up to $25,000/yr.',
             },
@@ -1614,7 +1614,7 @@ export const STORE_GUIDES: StoreGuide[] = [
                 why: 'Up to $150/yr in travel fee reimbursements (seat selection, checked bags, lounge passes) that apply cleanly to Porter flights, plus 60-day travel medical.',
             },
             {
-                slug: 'scotiabank-passport-visa-infinite-card',
+                slug: 'scotiabank-passport-visa-infinite-plus-card',
                 badge: 'Best No-FX + Lounges',
                 why: '6 airport lounge visits/yr, 0% FX fees for U.S./sun destinations Porter serves, and instant 1¢/pt Scene+ redemptions against any Porter ticket.',
             },
@@ -1627,7 +1627,7 @@ export const STORE_GUIDES: StoreGuide[] = [
         tips: [
             {
                 heading: 'Compare airline loyalty vs. flexible travel credits',
-                body: 'If you fly Porter 4+ times a year (especially out of Toronto Pearson, Billy Bishop, Ottawa, or Halifax), the [BMO VIPorter World Elite Mastercard](/card/bmo-viporter-world-elite-mastercard/) shines. Occasional Porter flyers often get more flexibility from [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) or [National Bank World Elite](/card/national-bank-world-elite-mastercard/).',
+                body: 'If you fly Porter 4+ times a year (especially out of Toronto Pearson, Billy Bishop, Ottawa, or Halifax), the [BMO VIPorter World Elite Mastercard](/card/bmo-viporter-world-elite-mastercard/) shines. Occasional Porter flyers often get more flexibility from [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) or [National Bank World Elite](/card/national-bank-world-elite-mastercard/).',
             },
         ],
         faqs: [
@@ -1676,8 +1676,8 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         amex: 'no',
         mccBadge: 'Grocery (Visa/MC)',
         codesAsGrocery: 'yes',
-        quickTip: 'No Amex. Tap MBNA WE (5x), National Bank WE (5x), or Scotia Momentum VI (4%) + scan PC Optimum.',
-        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-card'],
+        quickTip: 'No Amex. Tap MBNA WE (5x), National Bank WE (5x), or Scotia Momentum VI+ (4%) + scan PC Optimum.',
+        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-plus-card'],
         storeSlug: 'loblaws-no-frills',
     },
     {
@@ -1702,7 +1702,7 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         mccBadge: 'Grocery (Visa/MC)',
         codesAsGrocery: 'yes',
         quickTip: 'No Amex. Unlike Walmart, Superstore codes as grocery on both Visa and Mastercard.',
-        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-card'],
+        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-plus-card'],
         storeSlug: 'loblaws-no-frills',
     },
     {
@@ -1728,7 +1728,7 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         mccBadge: 'Grocery (Visa/MC)',
         codesAsGrocery: 'yes',
         quickTip: 'Loblaw banners — no Amex. Use a 4%–5% Visa/Mastercard + PC Optimum app.',
-        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-card'],
+        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-plus-card'],
         storeSlug: 'loblaws-no-frills',
     },
     {
@@ -1741,7 +1741,7 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         mccBadge: 'Grocery (Visa/MC)',
         codesAsGrocery: 'yes',
         quickTip: 'Owned by Loblaw — accepts Visa & Mastercard only, reliably codes as grocery.',
-        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-card'],
+        topCardSlugs: ['mbna-rewards-world-elite-mastercard', 'scotia-momentum-visa-infinite-plus-card'],
         storeSlug: 'loblaws-no-frills',
     },
     {
@@ -1853,7 +1853,7 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         mccBadge: 'Grocery (All 3)',
         codesAsGrocery: 'yes',
         quickTip: 'Accepts Amex, Visa, and Mastercard — triggers 5x grocery multipliers across all networks.',
-        topCardSlugs: ['american-express-cobalt-card', 'scotia-momentum-visa-infinite-card'],
+        topCardSlugs: ['american-express-cobalt-card', 'scotia-momentum-visa-infinite-plus-card'],
         storeSlug: 'save-on-foods-co-op',
     },
     {
@@ -2016,7 +2016,7 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         mccBadge: 'Electronics',
         codesAsGrocery: 'no',
         quickTip: 'Buying an iPhone outright? Pay full cost on a card with Mobile Device Insurance (up to $1,000–$1,500).',
-        topCardSlugs: ['scotia-momentum-visa-infinite-card', 'american-express-cobalt-card'],
+        topCardSlugs: ['scotia-momentum-visa-infinite-plus-card', 'american-express-cobalt-card'],
     },
     {
         name: 'LCBO, SAQ & BC Liquor',
@@ -2275,8 +2275,8 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         amex: 'yes',
         mccBadge: 'Recurring Telecom',
         codesAsGrocery: 'no',
-        quickTip: 'Scotia Momentum VI earns 4% direct; Rogers Red WE unlocks 3% effective value across ALL your spending.',
-        topCardSlugs: ['rogers-red-world-elite-mastercard', 'scotia-momentum-visa-infinite-card'],
+        quickTip: 'Scotia Momentum VI+ earns 4% direct; Rogers Red WE unlocks 3% effective value across ALL your spending.',
+        topCardSlugs: ['rogers-red-world-elite-mastercard', 'scotia-momentum-visa-infinite-plus-card'],
         storeSlug: 'rogers-fido-shaw',
     },
     {
@@ -2288,8 +2288,8 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         amex: 'yes',
         mccBadge: 'Recurring Telecom',
         codesAsGrocery: 'no',
-        quickTip: 'Auto-pay triggers 4% on Scotia Momentum VI + up to $1,000 Mobile Device Insurance.',
-        topCardSlugs: ['scotia-momentum-visa-infinite-card', 'td-cash-back-visa-infinite-card'],
+        quickTip: 'Auto-pay triggers 4% on Scotia Momentum VI+ + up to $1,000 Mobile Device Insurance.',
+        topCardSlugs: ['scotia-momentum-visa-infinite-plus-card', 'td-cash-back-visa-infinite-card'],
         storeSlug: 'bell-telus-bills',
     },
     {
@@ -2301,8 +2301,8 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         amex: 'yes',
         mccBadge: 'Recurring Telecom',
         codesAsGrocery: 'no',
-        quickTip: 'Watch carrier credit-card fees or bank auto-pay discounts; otherwise Scotia Momentum VI (4%) wins.',
-        topCardSlugs: ['scotia-momentum-visa-infinite-card', 'mbna-rewards-world-elite-mastercard'],
+        quickTip: 'Watch carrier credit-card fees or bank auto-pay discounts; otherwise Scotia Momentum VI+ (4%) wins.',
+        topCardSlugs: ['scotia-momentum-visa-infinite-plus-card', 'mbna-rewards-world-elite-mastercard'],
         storeSlug: 'bell-telus-bills',
     },
     {
@@ -2367,7 +2367,7 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         mccBadge: 'Travel / Rail',
         codesAsGrocery: 'no',
         quickTip: 'Accepts all 3 — triggers travel multipliers & trip delay insurance on travel cards.',
-        topCardSlugs: ['scotiabank-passport-visa-infinite-card', 'national-bank-world-elite-mastercard'],
+        topCardSlugs: ['scotiabank-passport-visa-infinite-plus-card', 'national-bank-world-elite-mastercard'],
     },
 
     // --- Rent & Taxes ---
@@ -2380,8 +2380,8 @@ export const MERCHANT_DIRECTORY: MerchantDirectoryEntry[] = [
         amex: 'yes',
         mccBadge: 'Recurring Visa / 1.75% Fee',
         codesAsGrocery: 'no',
-        quickTip: 'Visa & Amex ONLY (no MC). Scotia Momentum VI (4% - 1.75% = +2.25% net) or big welcome-bonus clearing.',
-        topCardSlugs: ['scotia-momentum-visa-infinite-card', 'the-platinum-card'],
+        quickTip: 'Visa & Amex ONLY (no MC). Scotia Momentum VI+ (4% - 1.75% = +2.25% net) or big welcome-bonus clearing.',
+        topCardSlugs: ['scotia-momentum-visa-infinite-plus-card', 'the-platinum-card'],
         storeSlug: 'rent-chexy-canada',
     },
     {

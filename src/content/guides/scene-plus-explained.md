@@ -14,7 +14,7 @@ hubLinks:
 relatedCardSlugs:
   - scotiabank-gold-american-express-card
   - scotiabank-scene-plus-visa-card
-  - scotiabank-passport-visa-infinite-card
+  - scotiabank-passport-visa-infinite-plus-card
   - scotiabank-american-express-card
 ---
 
@@ -37,7 +37,7 @@ Scanning your membership and paying with a Scotiabank card at the same partner s
 Earn rates differ widely across Scotiabank's lineup. A few examples from Scotiabank's card pages in October 2026:
 
 - The [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/) earns up to 6 points per $1 at Sobeys-family stores and accelerated points in other everyday categories, with no foreign transaction fees. Scotiabank notes the accelerated rates apply to purchases in Canadian dollars.
-- The [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) earns 3x at Sobeys-family stores, 2x on dining, other groceries, entertainment and daily transit, and has no foreign transaction fees.
+- The [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) earns 3x at Sobeys-family stores, 2x on dining, other groceries, entertainment and daily transit, and has no foreign transaction fees.
 - The no-fee [Scotiabank American Express](/card/scotiabank-american-express-card/) earns 3x at Sobeys-family stores and 2x in some other categories.
 - The no-fee [Scotiabank Scene+ Visa](/card/scotiabank-scene-plus-visa-card/) earns Scene+ points on every purchase, with bonus points at some partners.
 

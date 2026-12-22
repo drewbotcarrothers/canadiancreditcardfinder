@@ -93,9 +93,9 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     },
     {
         "slug": "scotia-momentum-visa-infinite-vs-cibc-dividend-visa-infinite",
-        "cardA": "scotia-momentum-visa-infinite-card",
+        "cardA": "scotia-momentum-visa-infinite-plus-card",
         "cardB": "cibc-dividend-visa-infinite-card",
-        "label": "Scotia Momentum Visa Infinite vs CIBC Dividend Visa Infinite"
+        "label": "Scotia Momentum Visa Infinite + vs CIBC Dividend Visa Infinite"
     },
     {
         "slug": "td-cash-back-visa-infinite-vs-cibc-dividend-visa-infinite",
@@ -105,15 +105,15 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     },
     {
         "slug": "scotia-momentum-visa-infinite-vs-td-cash-back-visa-infinite",
-        "cardA": "scotia-momentum-visa-infinite-card",
+        "cardA": "scotia-momentum-visa-infinite-plus-card",
         "cardB": "td-cash-back-visa-infinite-card",
-        "label": "Scotia Momentum Visa Infinite vs TD Cash Back Visa Infinite"
+        "label": "Scotia Momentum Visa Infinite + vs TD Cash Back Visa Infinite"
     },
     {
         "slug": "simplycash-preferred-vs-scotia-momentum-visa-infinite",
         "cardA": "simplycash-preferred-card-from-american-express",
-        "cardB": "scotia-momentum-visa-infinite-card",
-        "label": "Amex SimplyCash Preferred vs Scotia Momentum Visa Infinite"
+        "cardB": "scotia-momentum-visa-infinite-plus-card",
+        "label": "Amex SimplyCash Preferred vs Scotia Momentum Visa Infinite +"
     },
     {
         "slug": "simplycash-preferred-vs-rogers-red-world-elite",
@@ -123,9 +123,9 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     },
     {
         "slug": "scotia-momentum-visa-infinite-vs-bmo-cashback-world-elite",
-        "cardA": "scotia-momentum-visa-infinite-card",
+        "cardA": "scotia-momentum-visa-infinite-plus-card",
         "cardB": "bmo-cashback-world-elite-mastercard",
-        "label": "Scotia Momentum Visa Infinite vs BMO CashBack World Elite"
+        "label": "Scotia Momentum Visa Infinite + vs BMO CashBack World Elite"
     },
     {
         "slug": "cibc-dividend-visa-infinite-vs-bmo-cashback-world-elite",
@@ -160,8 +160,8 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     {
         "slug": "desjardins-cash-back-world-elite-vs-scotia-momentum-visa-infinite",
         "cardA": "desjardins-cash-back-world-elite-mastercard",
-        "cardB": "scotia-momentum-visa-infinite-card",
-        "label": "Desjardins Cash Back WE vs Scotia Momentum Visa Infinite"
+        "cardB": "scotia-momentum-visa-infinite-plus-card",
+        "label": "Desjardins Cash Back WE vs Scotia Momentum Visa Infinite +"
     },
     {
         "slug": "rogers-red-world-elite-vs-tangerine-world-mastercard",
@@ -309,31 +309,31 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     },
     {
         "slug": "scotiabank-passport-visa-infinite-vs-scotiabank-gold-amex",
-        "cardA": "scotiabank-passport-visa-infinite-card",
+        "cardA": "scotiabank-passport-visa-infinite-plus-card",
         "cardB": "scotiabank-gold-american-express-card",
         "label": "Scotiabank Passport VI vs Scotiabank Gold Amex"
     },
     {
         "slug": "scotiabank-passport-visa-infinite-vs-rbc-avion-visa-infinite",
-        "cardA": "scotiabank-passport-visa-infinite-card",
+        "cardA": "scotiabank-passport-visa-infinite-plus-card",
         "cardB": "rbc-avion-visa-infinite",
         "label": "Scotiabank Passport VI vs RBC Avion Visa Infinite"
     },
     {
         "slug": "scotiabank-passport-visa-infinite-vs-bmo-ascend-world-elite",
-        "cardA": "scotiabank-passport-visa-infinite-card",
+        "cardA": "scotiabank-passport-visa-infinite-plus-card",
         "cardB": "bmo-ascend-world-elite-mastercard",
         "label": "Scotiabank Passport VI vs BMO Ascend World Elite"
     },
     {
         "slug": "scotiabank-passport-visa-infinite-vs-home-trust-preferred-visa",
-        "cardA": "scotiabank-passport-visa-infinite-card",
+        "cardA": "scotiabank-passport-visa-infinite-plus-card",
         "cardB": "home-trust-preferred-visa",
         "label": "Scotiabank Passport VI vs Home Trust Preferred Visa"
     },
     {
         "slug": "scotiabank-passport-visa-infinite-vs-brim-world-elite",
-        "cardA": "scotiabank-passport-visa-infinite-card",
+        "cardA": "scotiabank-passport-visa-infinite-plus-card",
         "cardB": "brim-world-elite-mastercard",
         "label": "Scotiabank Passport VI vs Brim World Elite Mastercard"
     },
@@ -387,7 +387,7 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     },
     {
         "slug": "scotiabank-passport-visa-infinite-vs-scotiabank-passport-visa-infinite-privilege",
-        "cardA": "scotiabank-passport-visa-infinite-card",
+        "cardA": "scotiabank-passport-visa-infinite-plus-card",
         "cardB": "scotiabank-passport-visa-infinite-privilege-card",
         "label": "Scotiabank Passport VI vs Scotiabank Passport VIP"
     },
@@ -454,8 +454,8 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     {
         "slug": "amex-cobalt-vs-scotiabank-passport-visa-infinite",
         "cardA": "american-express-cobalt-card",
-        "cardB": "scotiabank-passport-visa-infinite-card",
-        "label": "Amex Cobalt vs Scotiabank Passport Visa Infinite"
+        "cardB": "scotiabank-passport-visa-infinite-plus-card",
+        "label": "Amex Cobalt vs Scotiabank Passport Visa Infinite +"
     },
     {
         "slug": "amex-cobalt-vs-rogers-red-world-elite",
@@ -466,14 +466,14 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     {
         "slug": "amex-cobalt-vs-scotia-momentum-visa-infinite",
         "cardA": "american-express-cobalt-card",
-        "cardB": "scotia-momentum-visa-infinite-card",
-        "label": "Amex Cobalt vs Scotia Momentum Visa Infinite"
+        "cardB": "scotia-momentum-visa-infinite-plus-card",
+        "label": "Amex Cobalt vs Scotia Momentum Visa Infinite +"
     },
     {
         "slug": "amex-gold-rewards-vs-scotiabank-passport-visa-infinite",
         "cardA": "american-express-gold-rewards-card",
-        "cardB": "scotiabank-passport-visa-infinite-card",
-        "label": "Amex Gold Rewards vs Scotiabank Passport Visa Infinite"
+        "cardB": "scotiabank-passport-visa-infinite-plus-card",
+        "label": "Amex Gold Rewards vs Scotiabank Passport Visa Infinite +"
     },
     {
         "slug": "amex-gold-rewards-vs-rbc-avion-visa-infinite",
@@ -496,8 +496,8 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     {
         "slug": "td-first-class-travel-vs-scotiabank-passport-visa-infinite",
         "cardA": "td-first-class-travel-visa-infinite-card",
-        "cardB": "scotiabank-passport-visa-infinite-card",
-        "label": "TD First Class Travel vs Scotiabank Passport Visa Infinite"
+        "cardB": "scotiabank-passport-visa-infinite-plus-card",
+        "label": "TD First Class Travel vs Scotiabank Passport Visa Infinite +"
     },
     {
         "slug": "bmo-eclipse-visa-infinite-vs-scotiabank-gold-amex",
@@ -531,9 +531,9 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     },
     {
         "slug": "scotia-momentum-visa-infinite-vs-rogers-red-world-elite",
-        "cardA": "scotia-momentum-visa-infinite-card",
+        "cardA": "scotia-momentum-visa-infinite-plus-card",
         "cardB": "rogers-red-world-elite-mastercard",
-        "label": "Scotia Momentum Visa Infinite vs Rogers Red World Elite"
+        "label": "Scotia Momentum Visa Infinite + vs Rogers Red World Elite"
     },
     {
         "slug": "td-cash-back-visa-infinite-vs-rogers-red-world-elite",
@@ -544,8 +544,8 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     {
         "slug": "rbc-cash-back-preferred-vs-scotia-momentum-visa-infinite",
         "cardA": "rbc-cash-back-preferred-world-elite-mastercard",
-        "cardB": "scotia-momentum-visa-infinite-card",
-        "label": "RBC Cash Back Preferred WE vs Scotia Momentum Visa Infinite"
+        "cardB": "scotia-momentum-visa-infinite-plus-card",
+        "label": "RBC Cash Back Preferred WE vs Scotia Momentum Visa Infinite +"
     },
     {
         "slug": "rbc-cash-back-preferred-vs-rogers-red-world-elite",
@@ -652,8 +652,8 @@ export const CURATED_MATCHUP_REFS: readonly CuratedMatchupRef[] = [
     {
         "slug": "td-aeroplan-visa-infinite-vs-scotiabank-passport-visa-infinite",
         "cardA": "td-aeroplan-visa-infinite-card",
-        "cardB": "scotiabank-passport-visa-infinite-card",
-        "label": "TD Aeroplan Visa Infinite vs Scotiabank Passport Visa Infinite"
+        "cardB": "scotiabank-passport-visa-infinite-plus-card",
+        "label": "TD Aeroplan Visa Infinite vs Scotiabank Passport Visa Infinite +"
     },
     {
         "slug": "westjet-rbc-world-elite-vs-rbc-avion-visa-infinite",

@@ -12,7 +12,7 @@ hubLinks:
   - { href: "/best/travel/", label: "Best travel cards" }
   - { href: "/best/us-dollar/", label: "Best US dollar cards" }
 relatedCardSlugs:
-  - scotiabank-passport-visa-infinite-card
+  - scotiabank-passport-visa-infinite-plus-card
   - scotiabank-gold-american-express-card
   - home-trust-preferred-visa
   - brim-mastercard
@@ -61,7 +61,7 @@ If a terminal converts without asking, ask the merchant to re-run the payment in
 
 A few Canadian cards charge no conversion fee at all, so you pay only the network exchange rate. At the time of writing, examples include:
 
-- [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) and the [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/). Scotiabank's card pages say you avoid "the typical 2.5% foreign transaction fee" and "just the exchange rate applies."
+- [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) and the [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/). Scotiabank's card pages say you avoid "the typical 2.5% foreign transaction fee" and "just the exchange rate applies."
 - [Home Trust Preferred Visa](/card/home-trust-preferred-visa/), a no-annual-fee card. Home Trust's [card page](https://www.hometrust.ca/credit-cards/preferred-visa-card/) says foreign currency transactions are converted at Visa's exchange rate "without additional surcharge." It is not available in Quebec, and foreign transactions are not eligible for its cash back.
 
 Some cards charge a reduced fee rather than none. [Brim’s personal credit cards page](https://brimfinancial.com/personal-credit-cards) lists a 1.5% foreign transaction fee on the no-fee [Brim Mastercard](/card/brim-mastercard/) and on the [Brim World Elite Mastercard](/card/brim-world-elite-mastercard/).

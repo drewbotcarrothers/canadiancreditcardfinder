@@ -302,9 +302,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     // --- Cash Back ---
     {
         slug: 'scotia-momentum-visa-infinite-vs-cibc-dividend-visa-infinite',
-        cardA: 'scotia-momentum-visa-infinite-card',
+        cardA: 'scotia-momentum-visa-infinite-plus-card',
         cardB: 'cibc-dividend-visa-infinite-card',
-        shortA: 'Scotia Momentum Visa Infinite',
+        shortA: 'Scotia Momentum Visa Infinite +',
         shortB: 'CIBC Dividend Visa Infinite',
         category: 'Cash Back',
         angle: 'Canada’s two top 4% grocery cash-back Visa Infinites: Scotiabank’s 4% on recurring bills versus CIBC’s 4% on gas/EV charging and flexible on-demand cash-back redemption.',
@@ -340,9 +340,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotia-momentum-visa-infinite-vs-td-cash-back-visa-infinite',
-        cardA: 'scotia-momentum-visa-infinite-card',
+        cardA: 'scotia-momentum-visa-infinite-plus-card',
         cardB: 'td-cash-back-visa-infinite-card',
-        shortA: 'Scotia Momentum Visa Infinite',
+        shortA: 'Scotia Momentum Visa Infinite +',
         shortB: 'TD Cash Back Visa Infinite',
         category: 'Cash Back',
         angle: '4% on groceries and recurring bills for $120/yr versus 3% on groceries, gas, and recurring bills plus free roadside assistance for $139/yr.',
@@ -360,9 +360,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'simplycash-preferred-vs-scotia-momentum-visa-infinite',
         cardA: 'simplycash-preferred-card-from-american-express',
-        cardB: 'scotia-momentum-visa-infinite-card',
+        cardB: 'scotia-momentum-visa-infinite-plus-card',
         shortA: 'Amex SimplyCash Preferred',
-        shortB: 'Scotia Momentum Visa Infinite',
+        shortB: 'Scotia Momentum Visa Infinite +',
         category: 'Cash Back',
         angle: 'Both cost ~$120/yr and pay 4% on groceries — Amex SimplyCash Preferred gives an unbeatable 2% flat base rate and no income minimum, while Scotia Momentum gives Visa acceptance and 4% on recurring bills.',
         chooseA: [
@@ -397,9 +397,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotia-momentum-visa-infinite-vs-bmo-cashback-world-elite',
-        cardA: 'scotia-momentum-visa-infinite-card',
+        cardA: 'scotia-momentum-visa-infinite-plus-card',
         cardB: 'bmo-cashback-world-elite-mastercard',
-        shortA: 'Scotia Momentum Visa Infinite',
+        shortA: 'Scotia Momentum Visa Infinite +',
         shortB: 'BMO CashBack World Elite',
         category: 'Cash Back',
         angle: '4% groceries & recurring bills with a generous $25k cap versus BMO’s headline 5% groceries capped tightly at $500/month plus roadside assistance.',
@@ -509,9 +509,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'desjardins-cash-back-world-elite-vs-scotia-momentum-visa-infinite',
         cardA: 'desjardins-cash-back-world-elite-mastercard',
-        cardB: 'scotia-momentum-visa-infinite-card',
+        cardB: 'scotia-momentum-visa-infinite-plus-card',
         shortA: 'Desjardins Cash Back WE',
-        shortB: 'Scotia Momentum Visa Infinite',
+        shortB: 'Scotia Momentum Visa Infinite +',
         category: 'Cash Back',
         angle: 'Two 4% grocery cash-back leaders: Desjardins’ lower $100 fee, Mastercard acceptance, and 3% dining versus Scotiabank’s higher $25k cap and 4% recurring bills.',
         chooseA: [
@@ -949,12 +949,12 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotiabank-passport-visa-infinite-vs-scotiabank-gold-amex',
-        cardA: 'scotiabank-passport-visa-infinite-card',
+        cardA: 'scotiabank-passport-visa-infinite-plus-card',
         cardB: 'scotiabank-gold-american-express-card',
         shortA: 'Scotiabank Passport VI',
         shortB: 'Scotiabank Gold Amex',
         category: 'Travel & Airline',
-        angle: 'Both are 0% FX Scene+ cards — Passport Visa Infinite wins abroad (Visa acceptance + 6 airport lounge passes), while Gold Amex dominates everyday Canadian earning (5x–6x food & groceries).',
+        angle: 'Both are 0% FX Scene+ cards — Passport Visa Infinite + wins abroad (Visa acceptance + 6 airport lounge passes), while Gold Amex dominates everyday Canadian earning (5x–6x food & groceries).',
         chooseA: [
             'You travel internationally and want worldwide Visa acceptance plus 6 complimentary Airport Companion lounge passes per year.',
             'You shop at Loblaws/No Frills or merchants abroad that rarely take American Express.',
@@ -966,7 +966,7 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotiabank-passport-visa-infinite-vs-rbc-avion-visa-infinite',
-        cardA: 'scotiabank-passport-visa-infinite-card',
+        cardA: 'scotiabank-passport-visa-infinite-plus-card',
         cardB: 'rbc-avion-visa-infinite',
         shortA: 'Scotiabank Passport VI',
         shortB: 'RBC Avion Visa Infinite',
@@ -983,7 +983,7 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotiabank-passport-visa-infinite-vs-bmo-ascend-world-elite',
-        cardA: 'scotiabank-passport-visa-infinite-card',
+        cardA: 'scotiabank-passport-visa-infinite-plus-card',
         cardB: 'bmo-ascend-world-elite-mastercard',
         shortA: 'Scotiabank Passport VI',
         shortB: 'BMO Ascend World Elite',
@@ -1001,7 +1001,7 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotiabank-passport-visa-infinite-vs-home-trust-preferred-visa',
-        cardA: 'scotiabank-passport-visa-infinite-card',
+        cardA: 'scotiabank-passport-visa-infinite-plus-card',
         cardB: 'home-trust-preferred-visa',
         shortA: 'Scotiabank Passport VI',
         shortB: 'Home Trust Preferred Visa',
@@ -1018,7 +1018,7 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotiabank-passport-visa-infinite-vs-brim-world-elite',
-        cardA: 'scotiabank-passport-visa-infinite-card',
+        cardA: 'scotiabank-passport-visa-infinite-plus-card',
         cardB: 'brim-world-elite-mastercard',
         shortA: 'Scotiabank Passport VI',
         shortB: 'Brim World Elite Mastercard',
@@ -1167,7 +1167,7 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotiabank-passport-visa-infinite-vs-scotiabank-passport-visa-infinite-privilege',
-        cardA: 'scotiabank-passport-visa-infinite-card',
+        cardA: 'scotiabank-passport-visa-infinite-plus-card',
         cardB: 'scotiabank-passport-visa-infinite-privilege-card',
         shortA: 'Scotiabank Passport VI',
         shortB: 'Scotiabank Passport VIP',
@@ -1344,9 +1344,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'amex-cobalt-vs-scotiabank-passport-visa-infinite',
         cardA: 'american-express-cobalt-card',
-        cardB: 'scotiabank-passport-visa-infinite-card',
+        cardB: 'scotiabank-passport-visa-infinite-plus-card',
         shortA: 'Amex Cobalt',
-        shortB: 'Scotiabank Passport Visa Infinite',
+        shortB: 'Scotiabank Passport Visa Infinite +',
         category: 'Rewards & Points',
         angle: 'Everyday Canadian 5x points juggernaut versus Canada’s #1 no-FX Visa travel card with 6 free lounge passes and 25-day travel medical insurance.',
         chooseA: [
@@ -1378,9 +1378,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'amex-cobalt-vs-scotia-momentum-visa-infinite',
         cardA: 'american-express-cobalt-card',
-        cardB: 'scotia-momentum-visa-infinite-card',
+        cardB: 'scotia-momentum-visa-infinite-plus-card',
         shortA: 'Amex Cobalt',
-        shortB: 'Scotia Momentum Visa Infinite',
+        shortB: 'Scotia Momentum Visa Infinite +',
         category: 'Rewards & Points',
         angle: '5x flexible Membership Rewards on groceries & dining versus 4% cash back on groceries & recurring bills with Visa acceptance and a lower $120 annual fee.',
         chooseA: [
@@ -1395,9 +1395,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'amex-gold-rewards-vs-scotiabank-passport-visa-infinite',
         cardA: 'american-express-gold-rewards-card',
-        cardB: 'scotiabank-passport-visa-infinite-card',
+        cardB: 'scotiabank-passport-visa-infinite-plus-card',
         shortA: 'Amex Gold Rewards',
-        shortB: 'Scotiabank Passport Visa Infinite',
+        shortB: 'Scotiabank Passport Visa Infinite +',
         category: 'Travel & Airline',
         angle: 'Mid-tier travel showdown: Amex’s transferable Membership Rewards, $100 travel credit, and 4 Plaza Premium visits versus Passport’s 0% FX fees, 6 DragonPass visits, and Visa acceptance.',
         chooseA: [
@@ -1463,9 +1463,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'td-first-class-travel-vs-scotiabank-passport-visa-infinite',
         cardA: 'td-first-class-travel-visa-infinite-card',
-        cardB: 'scotiabank-passport-visa-infinite-card',
+        cardB: 'scotiabank-passport-visa-infinite-plus-card',
         shortA: 'TD First Class Travel',
-        shortB: 'Scotiabank Passport Visa Infinite',
+        shortB: 'Scotiabank Passport Visa Infinite +',
         category: 'Travel & Airline',
         angle: 'Higher everyday Canadian earn rates & $100 Expedia credit ($139) versus 0% foreign transaction fees, 6 airport lounge passes, and simple 1¢ Scene+ travel redemptions ($150).',
         chooseA: [
@@ -1565,9 +1565,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     },
     {
         slug: 'scotia-momentum-visa-infinite-vs-rogers-red-world-elite',
-        cardA: 'scotia-momentum-visa-infinite-card',
+        cardA: 'scotia-momentum-visa-infinite-plus-card',
         cardB: 'rogers-red-world-elite-mastercard',
-        shortA: 'Scotia Momentum Visa Infinite',
+        shortA: 'Scotia Momentum Visa Infinite +',
         shortB: 'Rogers Red World Elite',
         category: 'Cash Back',
         angle: '4% on groceries & recurring bills ($120/yr Visa) versus $0 annual fee 2% flat everywhere Mastercard for Rogers/Fido/Shaw customers (Costco-friendly).',
@@ -1600,9 +1600,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'rbc-cash-back-preferred-vs-scotia-momentum-visa-infinite',
         cardA: 'rbc-cash-back-preferred-world-elite-mastercard',
-        cardB: 'scotia-momentum-visa-infinite-card',
+        cardB: 'scotia-momentum-visa-infinite-plus-card',
         shortA: 'RBC Cash Back Preferred WE',
-        shortB: 'Scotia Momentum Visa Infinite',
+        shortB: 'Scotia Momentum Visa Infinite +',
         category: 'Cash Back',
         angle: 'Flat 1.5% Mastercard accepted at Costco ($99/yr) versus 4% groceries & recurring bills Visa ($120/yr).',
         chooseA: [
@@ -1880,9 +1880,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
     {
         slug: 'td-aeroplan-visa-infinite-vs-scotiabank-passport-visa-infinite',
         cardA: 'td-aeroplan-visa-infinite-card',
-        cardB: 'scotiabank-passport-visa-infinite-card',
+        cardB: 'scotiabank-passport-visa-infinite-plus-card',
         shortA: 'TD Aeroplan Visa Infinite',
-        shortB: 'Scotiabank Passport Visa Infinite',
+        shortB: 'Scotiabank Passport Visa Infinite +',
         category: 'Travel & Airline',
         angle: 'Air Canada perks (free checked bags, NEXUS credit, 1.5x groceries/gas) versus international travel perks (0% FX fees, 6 airport lounge passes, 25-day travel medical).',
         chooseA: [

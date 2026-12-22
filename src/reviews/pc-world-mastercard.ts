@@ -69,7 +69,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. PC Financial adds a 2.5% markup to foreign-currency purchases and cash advances. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. PC Financial adds a 2.5% markup to foreign-currency purchases and cash advances. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['rewards', 'groceries', 'no-annual-fee'],

@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. CIBC charges 2.5% of the converted amount on foreign-currency transactions. For trip spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. CIBC charges 2.5% of the converted amount on foreign-currency transactions. For trip spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['travel', 'groceries', 'premium'],

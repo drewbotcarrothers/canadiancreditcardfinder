@@ -38,7 +38,7 @@ const review: CardEditorialReview = {
     feesAndValue:
         'The $150 annual fee is real until you claim the travel expense refund. If you charge up to $150 a year of eligible travel fees (airport parking, baggage, seat selection, lounges, upgrades) to the card and claim them within 60 days, ongoing cost can net toward zero and the discussion becomes “are 5x groceries, the YUL lounge, and insurance worth the hassle of another World Elite application?” If you do not travel, you are paying a travel-card fee for grocery points — compare that honestly with BMO CashBack World Elite or a $0 card. Additional cards are $50 each. Offers change. Pay in full. Interest will erase a travel credit in a single cycle.',
     rewardsExplained:
-        'You earn À la carte Rewards, National Bank’s points program. The current stack is 5 points per dollar on eligible groceries and restaurants, until the account reaches $2,500 of gross purchases in the billing month, then 2 points; 2 points per dollar on gas and EV charging, recurring bills, and À la carte Travel; and 1 point per dollar on other purchases. Points are meant for travel through À la carte, not for a 1-cent statement credit you never look up. The $150 travel expense refund is separate from points: National Bank refunds up to $150 per calendar year of airport parking, baggage fees, seat selection, airport lounge access and airline ticket upgrades charged to the card, if you claim within 60 days; unused amounts do not carry over. Lounge access is also separate: unlimited National Bank Lounge visits at YUL on international flights (not Canada or U.S. flights). If you want no foreign-transaction fees as the main travel perk, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) — National Bank charges 2.50% on foreign-currency purchases.',
+        'You earn À la carte Rewards, National Bank’s points program. The current stack is 5 points per dollar on eligible groceries and restaurants, until the account reaches $2,500 of gross purchases in the billing month, then 2 points; 2 points per dollar on gas and EV charging, recurring bills, and À la carte Travel; and 1 point per dollar on other purchases. Points are meant for travel through À la carte, not for a 1-cent statement credit you never look up. The $150 travel expense refund is separate from points: National Bank refunds up to $150 per calendar year of airport parking, baggage fees, seat selection, airport lounge access and airline ticket upgrades charged to the card, if you claim within 60 days; unused amounts do not carry over. Lounge access is also separate: unlimited National Bank Lounge visits at YUL on international flights (not Canada or U.S. flights). If you want no foreign-transaction fees as the main travel perk, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) — National Bank charges 2.50% on foreign-currency purchases.',
     welcomeBonus:
         'National Bank advertises up to 35,000 points for new World Elite primary cardholders who apply between November 5, 2026 and March 31, 2027: 5,000 after $5,000 in the first 90 days, 10,000 after $20,000 in 12 months, 10,000 for enrolling in credit card payment insurance, and 10,000 for opening a first eligible chequing account. National Bank values 10,000 points at $83 in travel discounts, or about $290 for the full offer. Eligibility excludes anyone who held a National Bank Mastercard for individuals in the past 24 months. The travel refund and lounge access are ongoing benefits, not a signup bonus, and they only count if you fly. Offers change; confirm on National Bank’s page.',
     faqs: [
@@ -65,14 +65,14 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. National Bank charges a 2.50% fee on foreign-currency purchases converted to Canadian dollars. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. National Bank charges a 2.50% fee on foreign-currency purchases converted to Canadian dollars. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['travel', 'groceries', 'premium'],
     relatedCardSlugs: [
         'national-bank-world-mastercard',
         'bmo-cashback-world-elite-mastercard',
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
     ],
 };
 

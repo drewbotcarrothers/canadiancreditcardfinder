@@ -9,7 +9,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Scotiabank Passport Visa Infinite Privilege Card review for 2027: $599-class fee, lounge visits, Scene+ Travel credit, no FX fees, and who should skip it.',
     intro:
-        'The Scotiabank Passport Visa Infinite Privilege Card is the expensive Passport: a high annual fee, no foreign-transaction fees, a Scene+ Travel credit, and a larger lounge allotment than regular Passport Infinite — ten complimentary visits per cardholder in the current features, not six on the household. It is aimed at high-income travellers who already live in Scene+ and will use those visits and the credit, not at grocery cash-back shoppers. This Scotiabank Passport Visa Infinite Privilege Card review explains when [regular Passport Infinite](/card/scotiabank-passport-visa-infinite-card/) is the card you actually need, what the ongoing perks are worth, and how Privilege compares with [The Platinum Card](/card/the-platinum-card/).',
+        'The Scotiabank Passport Visa Infinite Privilege Card is the expensive Passport: a high annual fee, no foreign-transaction fees, a Scene+ Travel credit, and a larger lounge allotment than regular Passport Infinite — ten complimentary visits per cardholder in the current features, not six on the household. It is aimed at high-income travellers who already live in Scene+ and will use those visits and the credit, not at grocery cash-back shoppers. This Scotiabank Passport Visa Infinite Privilege Card review explains when [regular Passport Infinite](/card/scotiabank-passport-visa-infinite-plus-card/) is the card you actually need, what the ongoing perks are worth, and how Privilege compares with [The Platinum Card](/card/the-platinum-card/).',
     whoItsFor: [
         'Frequent travellers who pay in foreign currency often enough that skipping FX fees is only the start of the story, and who will also use a pile of lounge visits.',
         'People who will book hotels and cars through Scene+ Travel so the 3x travel plus extra hotel/car points (up to 6x in the card’s features) is not theoretical.',
@@ -17,7 +17,7 @@ const review: CardEditorialReview = {
         'Applicants who meet Privilege-level income or assets-under-management figures in eligibility, can handle a high minimum credit limit, and pay in full.',
     ],
     whoShouldSkip: [
-        'Anyone who would be happy with no-FX and six lounge passes. That is regular [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) at a much lower fee, often waived with an eligible Scotiabank account.',
+        'Anyone who would be happy with no-FX and six lounge passes. That is regular [Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) at a much lower fee, often waived with an eligible Scotiabank account.',
         'Air Canada loyalists who want Aeroplan, not Scene+. Privilege will not feed your Star Alliance account.',
         'Domestic-only spenders. A $599-class travel card is a terrible grocery membership.',
         'Applicants who cannot clear the personal, household, or AUM bar, or who held a Scotiabank personal credit card in the past 2 years. That group, including people who switch from an existing Scotia card, and Scotiabank employees, are not eligible for the welcome.',
@@ -49,9 +49,9 @@ const review: CardEditorialReview = {
                 'It is worth it when foreign-currency spend, Scene+ Travel bookings, the travel credit, and a large lounge allotment cover a premium fee — especially if an Ultimate Package trims that fee. It is not worth it as a grocery card, an Aeroplan substitute, or a slightly nicer Passport Infinite.',
         },
         {
-            question: 'Passport Privilege vs regular Passport Visa Infinite?',
+            question: 'Passport Privilege vs regular Passport Visa Infinite +?',
             answer:
-                '[Regular Passport Infinite](/card/scotiabank-passport-visa-infinite-card/) is the no-FX workhorse: lower fee (often waived with an eligible account), six lounge passes, and its own Scene+ welcome. Privilege adds more lounge visits, a Scene+ Travel credit, richer travel earn, and a full insurance list, at Privilege income and a much higher fee. Most travellers should earn Infinite first; Privilege is for people who already know they will use the extras.',
+                '[Regular Passport Infinite](/card/scotiabank-passport-visa-infinite-plus-card/) is the no-FX workhorse: lower fee (often waived with an eligible account), six lounge passes, and its own Scene+ welcome. Privilege adds more lounge visits, a Scene+ Travel credit, richer travel earn, and a full insurance list, at Privilege income and a much higher fee. Most travellers should earn Infinite first; Privilege is for people who already know they will use the extras.',
         },
         {
             question: 'How do the lounge visits work?',
@@ -71,7 +71,7 @@ const review: CardEditorialReview = {
     ],
     extraHubSlugs: ['travel', 'premium'],
     relatedCardSlugs: [
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
         'the-platinum-card',
         'rbc-avion-visa-infinite-privilege',
     ],

@@ -8,7 +8,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Scotia Momentum Visa Card review for 2027: 2% everyday cash back up to $25,000, $49 annual fee, vs Infinite and No-Fee, and who should skip it.',
     intro:
-        'The Scotia Momentum Visa Card is Scotiabank’s mid-rung grocery-and-bills cash-back Visa: 2% on groceries, food delivery and subscriptions, drugstores, gas, EV charging, daily transit, recurring bills, and streaming, up to $25,000 a year in those 2% categories, then 1% after that and on everything else. The annual fee is $49, and each supplementary card is $15. It is not [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/)’s 4% grocery-and-recurring pair, and it is not [Momentum No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/), which is $0 for the primary card and for each additional card. This Scotia Momentum Visa Card review covers that 2% everyday mix and its $25,000 cap, the $49 fee, and a balance-transfer special offer rather than a cash welcome.',
+        'The Scotia Momentum Visa Card is Scotiabank’s mid-rung grocery-and-bills cash-back Visa: 2% on groceries, food delivery and subscriptions, drugstores, gas, EV charging, daily transit, recurring bills, and streaming, up to $25,000 a year in those 2% categories, then 1% after that and on everything else. The annual fee is $49, and each supplementary card is $15. It is not [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/)’s 4% grocery-and-recurring pair, and it is not [Momentum No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/), which is $0 for the primary card and for each additional card. This Scotia Momentum Visa Card review covers that 2% everyday mix and its $25,000 cap, the $49 fee, and a balance-transfer special offer rather than a cash welcome.',
     whoItsFor: [
         'Households that want Momentum cash back on a wide 2% list — grocery, delivery, drugstore, gas, transit, bills, streaming — and whose spend is not large enough to justify Infinite’s 4% pair after that fee, and who will stay inside the $25,000 annual cap on the 2% categories.',
         'People who want cash back, not Scene+. Passport and Gold American Express are the Scene+ products; Momentum is the cash-back ladder.',
@@ -16,7 +16,7 @@ const review: CardEditorialReview = {
         'Scotiabank customers who would rather keep cash back in the same bank as their chequing account, without Infinite income.',
     ],
     whoShouldSkip: [
-        'Households that will clear an Infinite fee with 4% grocery and recurring bills. That is [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/).',
+        'Households that will clear an Infinite fee with 4% grocery and recurring bills. That is [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/).',
         'Anyone who wanted a $0 Scotia cash-back card. [Momentum No-Fee Visa](/card/scotia-momentum-no-fee-visa-card/) is $0 for the primary card and for each additional card. [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the $0 Mastercard if you want category cash back outside Scotia.',
         'Scene+ collectors who wanted 6x at Sobeys. That is [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/), not Momentum.',
         'People who will revolve a balance. Purchases are 20.99%. Cash advances are 22.99%. Either way, 2% cash back will not win against interest.',
@@ -50,7 +50,7 @@ const review: CardEditorialReview = {
         {
             question: 'Momentum Visa vs Momentum Visa Infinite vs Momentum No-Fee Visa?',
             answer:
-                'This card is $49 a year, with each supplementary card at $15: 2% on the everyday list up to $25,000 a year in those categories, then 1%, and 1% elsewhere. [Infinite](/card/scotia-momentum-visa-infinite-card/) leads with 4% grocery and recurring at a Visa Infinite fee. [No-Fee](/card/scotia-momentum-no-fee-visa-card/) is $0 for the primary card and for each additional card. Choose this 2% Visa if that mix is the month and the cap fits. Choose Infinite if grocery and recurring bills are huge. Choose No-Fee if $0 is the point.',
+                'This card is $49 a year, with each supplementary card at $15: 2% on the everyday list up to $25,000 a year in those categories, then 1%, and 1% elsewhere. [Infinite](/card/scotia-momentum-visa-infinite-plus-card/) leads with 4% grocery and recurring at a Visa Infinite fee. [No-Fee](/card/scotia-momentum-no-fee-visa-card/) is $0 for the primary card and for each additional card. Choose this 2% Visa if that mix is the month and the cap fits. Choose Infinite if grocery and recurring bills are huge. Choose No-Fee if $0 is the point.',
         },
         {
             question: 'Is this a low-interest card?',
@@ -65,12 +65,12 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian cash-back Visas add a foreign-conversion fee on foreign-currency purchases. Momentum is a domestic cash-back card, not Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm Scotiabank’s current FX rate in the agreement.',
+                'Most Canadian cash-back Visas add a foreign-conversion fee on foreign-currency purchases. Momentum is a domestic cash-back card, not Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm Scotiabank’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['cash-back', 'groceries'],
     relatedCardSlugs: [
-        'scotia-momentum-visa-infinite-card',
+        'scotia-momentum-visa-infinite-plus-card',
         'scotia-momentum-no-fee-visa-card',
         'tangerine-money-back-credit-card',
     ],

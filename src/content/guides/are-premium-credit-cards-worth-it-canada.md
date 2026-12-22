@@ -75,8 +75,8 @@ Many Canadians who ask “is an annual fee worth it” need a $120–$150 Infini
 
 - [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) if you want flexible points.
 - [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) if you fly Air Canada and want Visa at the grocer.
-- [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) or [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/) if you want cash back, not lounges.
-- [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) if FX fees are the pain.
+- [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/) or [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/) if you want cash back, not lounges.
+- [Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) if FX fees are the pain.
 
 Those cards still fail the test if you travel once a year and grocery spend is small. A $0 card from the [no-annual-fee guide](/guides/best-no-annual-fee-credit-cards-canada/) is the adult answer.
 

@@ -9,7 +9,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Scotiabank Platinum American Express Card review for 2027: 2x Scene+ on every purchase, annual fee, welcome bonus, and vs Gold Amex and Passport.',
     intro:
-        'The Scotiabank Platinum American Express Card is Scotiabank’s flat-rate Scene+ Amex: two points per dollar on every eligible purchase, a $399 annual fee, and none of Gold Amex’s 6x Sobeys / 5x dining category stack. It is a catch-all for people who already live in Scene+ and will put the whole month on American Express, not a grocery specialist. This Scotiabank Platinum American Express Card review covers the no-FX and lounge perks, the unusually low purchase rate, how strict the two-year Scotiabank-card exclusion is, and when [Gold American Express](/card/scotiabank-gold-american-express-card/) or [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is the better Scene+ or travel card.',
+        'The Scotiabank Platinum American Express Card is Scotiabank’s flat-rate Scene+ Amex: two points per dollar on every eligible purchase, a $399 annual fee, and none of Gold Amex’s 6x Sobeys / 5x dining category stack. It is a catch-all for people who already live in Scene+ and will put the whole month on American Express, not a grocery specialist. This Scotiabank Platinum American Express Card review covers the no-FX and lounge perks, the unusually low purchase rate, how strict the two-year Scotiabank-card exclusion is, and when [Gold American Express](/card/scotiabank-gold-american-express-card/) or [Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) is the better Scene+ or travel card.',
     whoItsFor: [
         'Scene+ collectors who want 2x on the entire statement — groceries at banners that take Amex, bills, travel, shopping — without chasing Gold’s category list.',
         'Households that already use American Express at enough merchants that a catch-all 2x beats 6x at Sobeys plus 1x everywhere Gold does not boost.',
@@ -19,7 +19,7 @@ const review: CardEditorialReview = {
     whoShouldSkip: [
         'Sobeys-family grocery specialists. [Gold American Express](/card/scotiabank-gold-american-express-card/) still pays 6x at those banners for a lower fee, often waived with an eligible account.',
         'Anyone applying only for a welcome bonus. The current up-to-80,000-point offer (accounts opened November 2, 2026 to July 1, 2027) needs $10,000 in eligible purchases in the first 12 months for the first 70,000 points.',
-        'Travellers who need Visa acceptance abroad. This card has no foreign transaction fees and 10 lounge visits a year, but it is American Express; [Passport](/card/scotiabank-passport-visa-infinite-card/) is the no-FX Visa.',
+        'Travellers who need Visa acceptance abroad. This card has no foreign transaction fees and 10 lounge visits a year, but it is American Express; [Passport](/card/scotiabank-passport-visa-infinite-plus-card/) is the no-FX Visa.',
         'Shoppers who need Visa or Mastercard as their only card. Platinum Amex is still American Express, including at Costco Canada.',
     ],
     pros: [
@@ -53,9 +53,9 @@ const review: CardEditorialReview = {
                 '[Gold Amex](/card/scotiabank-gold-american-express-card/) pays 6x Scene+ at eligible Sobeys-family grocers, 5x dining, and 3x gas/transit, at a lower fee that can be waived with an eligible account. Platinum pays 2x on everything. Choose Gold if those categories are the month. Choose Platinum if the rest of the statement is large and Amex-accepted.',
         },
         {
-            question: 'Platinum American Express vs Scotiabank Passport Visa Infinite?',
+            question: 'Platinum American Express vs Scotiabank Passport Visa Infinite +?',
             answer:
-                '[Passport](/card/scotiabank-passport-visa-infinite-card/) is the no-FX Visa with lounge passes. Platinum Amex also has no foreign transaction fees and 10 lounge visits a year, but it earns a flat 2x Scene+ on American Express. Passport wins where Amex is not accepted; Platinum wins if you wanted 2x Scene+ on the whole month and will carry a backup Visa anyway.',
+                '[Passport](/card/scotiabank-passport-visa-infinite-plus-card/) is the no-FX Visa with lounge passes. Platinum Amex also has no foreign transaction fees and 10 lounge visits a year, but it earns a flat 2x Scene+ on American Express. Passport wins where Amex is not accepted; Platinum wins if you wanted 2x Scene+ on the whole month and will carry a backup Visa anyway.',
         },
         {
             question: 'Why is the purchase rate so low on this card?',
@@ -71,7 +71,7 @@ const review: CardEditorialReview = {
     extraHubSlugs: ['rewards', 'premium', 'travel'],
     relatedCardSlugs: [
         'scotiabank-gold-american-express-card',
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
         'the-platinum-card',
     ],
 };

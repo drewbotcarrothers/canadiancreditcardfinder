@@ -57,7 +57,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does the Cobalt Card charge a foreign-exchange fee?',
             answer:
-                'Yes. Cobalt is not a no-FX card. American Express Canada’s cardmember agreement adds a currency conversion commission on purchases in other currencies, at the rate set out in the card’s information box (commonly 2.5%). Confirm the current rate before a trip, and for heavy overseas spend consider a no-foreign-fee card such as [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), which also covers merchants that do not take Amex.',
+                'Yes. Cobalt is not a no-FX card. American Express Canada’s cardmember agreement adds a currency conversion commission on purchases in other currencies, at the rate set out in the card’s information box (commonly 2.5%). Confirm the current rate before a trip, and for heavy overseas spend consider a no-foreign-fee card such as [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), which also covers merchants that do not take Amex.',
         },
         {
             question: 'Cobalt vs American Express Gold Rewards — which should I get?',

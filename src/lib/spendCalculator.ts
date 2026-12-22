@@ -618,7 +618,7 @@ const CARD_EARN_PROFILES: Record<string, CardEarnProfile> = {
         caps: [{ categories: ['groceries', 'dining', 'gasTransit'], annualCap: 50000 }],
         note: '6x at Sobeys/Safeway/FreshCo, 5x other groceries & dining, 3x gas/transit/streaming (up to $50k/yr), plus 0% FX fee.',
     },
-    'scotiabank-passport-visa-infinite-card': {
+    'scotiabank-passport-visa-infinite-plus-card': {
         base: 1,
         rates: { groceries: 2, dining: 2, gasTransit: 2 },
         sobeysGroceriesRate: 3,
@@ -656,7 +656,7 @@ const CARD_EARN_PROFILES: Record<string, CardEarnProfile> = {
         base: 1,
         sobeysGroceriesRate: 2,
     },
-    'scotia-momentum-visa-infinite-card': {
+    'scotia-momentum-visa-infinite-plus-card': {
         base: 1,
         rates: { groceries: 4, recurring: 4, gasTransit: 2, dining: 1.5 }, // 2% on food delivery subset of dining
         groceryExcludesCostco: true,
@@ -1178,6 +1178,114 @@ const CARD_EARN_PROFILES: Record<string, CardEarnProfile> = {
         base: 1,
         rates: { foreign: 2.5 }, // Prime rate; non-Prime is 1%
         note: '2.5% at Amazon.ca & on foreign currency with Prime (1.5% / 1% without Prime), 1% elsewhere.',
+    },
+
+    // --- Cards added December 2026 ---
+    'marriott-bonvoy-bright-american-express-card': {
+        base: 1.25,
+        rates: { dining: 2, travel: 3 },
+        note: 'Upcoming Bonvoy card: 3x Marriott hotels, 2x dining, 1.25x elsewhere. Launch scheduled February 9, 2027.',
+    },
+    'hilton-honors-american-express-card': {
+        base: 2,
+        rates: { groceries: 4, dining: 4, gasTransit: 4, travel: 6 },
+        note: '6x Hilton stays, 4x gas/grocery/dining in Canada, 2x elsewhere.',
+    },
+    'capital-one-quicksilver-world-elite-mastercard': {
+        base: 1,
+        rates: { groceries: 3, gasTransit: 3, foreign: 1 },
+        note: '3% groceries, gas and EV charging, 1% elsewhere, 0% FX fee.',
+    },
+    'capital-one-quicksilver-world-mastercard': {
+        base: 1,
+        rates: { groceries: 3, gasTransit: 3, foreign: 1 },
+        note: '3% groceries, gas and EV charging, 1% elsewhere, 0% FX fee.',
+    },
+    'wealthsimple-visa-infinite-1-credit-card-beta': {
+        base: 1,
+        note: 'Invite-only beta: 1% cash back on CAD purchases, $0 annual fee.',
+    },
+    'united-mileageplus-neo-world-elite-mastercard': {
+        base: 0.75,
+        rates: { dining: 1, groceries: 1, travel: 1.25 },
+        note: '1.25x United/Star Alliance, 1x dining and groceries, 0.75x elsewhere.',
+    },
+    'tangerine-rewards-world-elite-mastercard': {
+        base: 1,
+        rates: { groceries: 1.5, dining: 1.5, gasTransit: 1.5, recurring: 1.5, drugstore: 1.5, travel: 1.5, foreign: 1.5 },
+        note: '1.5x Scene+ in 3 chosen Accelerator Categories, 1x elsewhere.',
+    },
+    'wealthsimple-visa-infinite-plus-credit-card': {
+        base: 2,
+        rates: { foreign: 2 },
+        note: '2% cash back on CAD purchases, 0% FX fee. Waitlist applies.',
+    },
+    'wealthsimple-visa-infinite-privilege-credit-card': {
+        base: 2,
+        rates: { foreign: 2 },
+        note: '2% cash back on CAD purchases, 0% FX fee, lounge passes. Waitlist applies.',
+    },
+    'cibc-adapta-mastercard': {
+        base: 1,
+        rates: { groceries: 1.5, dining: 1.5, gasTransit: 1.5, travel: 2 },
+        note: '1.5x Adapta Points in top monthly categories, 2x CIBC by Expedia, 1x elsewhere.',
+    },
+    'bmo-viporter-mastercard': {
+        base: 0.5,
+        rates: { travel: 1, groceries: 1, dining: 1, gasTransit: 1 },
+        note: '2x VIPorter on Porter purchases, 1x everyday travel/grocery/dining/hotels, 0.5x elsewhere.',
+    },
+    'bmo-cashback-world-elite-business-mastercard': {
+        base: 1.25,
+        rates: { gasTransit: 5, recurring: 4 },
+        note: 'Business card: 5% gas/EV, 4% recurring, 3% business expenses, 1.25% elsewhere.',
+    },
+    'neo-mastercard': {
+        base: 0.5,
+        note: 'Entry Neo card: partner cash-back offers; secured option available.',
+    },
+    'neo-world-mastercard': {
+        base: 0.5,
+        rates: { groceries: 2, gasTransit: 2, recurring: 2, dining: 2 },
+        note: 'Selectable 2% Gas & Grocery or Shop & Dine styles, or 1% Everywhere.',
+    },
+    'neo-world-elite-mastercard': {
+        base: 1,
+        rates: { groceries: 5, recurring: 4, gasTransit: 3 },
+        note: 'Gas & Grocery style: 5% groceries, 4% recurring bills, 3% gas, 1% elsewhere.',
+    },
+    'cathay-world-elite-mastercard-powered-by-neo': {
+        base: 1,
+        rates: { travel: 4, foreign: 2 },
+        note: '4x Asia Miles on Cathay, 2x foreign-currency spend, 1x in Canada.',
+    },
+    'capital-one-smart-rewards-mastercard': {
+        base: 0.5,
+        note: 'Payment rewards card; purchase earn is modest. Confirm live redemption rules.',
+    },
+    'capital-one-guaranteed-mastercard': {
+        base: 0,
+        note: 'Credit-building card with no rewards program.',
+    },
+    'capital-one-guaranteed-secured-mastercard': {
+        base: 0,
+        note: 'Secured credit-building card with no rewards program.',
+    },
+    'walmart-rewards-world-mastercard': {
+        base: 1,
+        note: '3% Walmart Reward Dollars at Walmart/Walmart.ca, 1% elsewhere.',
+    },
+    'scotiagold-passport-visa': {
+        base: 1,
+        note: '1 Scene+ per $1 everyday, plus Casa housing-bill earn when conditions are met.',
+    },
+    'american-express-essential-credit-card': {
+        base: 0,
+        note: 'Low-interest card with no rewards program.',
+    },
+    'home-trust-secured-visa': {
+        base: 0,
+        note: 'Secured Visa with no rewards program. Not available in Quebec.',
     },
 };
 

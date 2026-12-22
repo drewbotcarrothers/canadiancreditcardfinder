@@ -55,7 +55,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. RBC converts foreign-currency transactions at 2.5% over its benchmark rate. For trip spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), which has no FX markup.',
+                'Yes. RBC converts foreign-currency transactions at 2.5% over its benchmark rate. For trip spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), which has no FX markup.',
         },
         {
             question: 'Avion Infinite Privilege vs The Platinum Card?',

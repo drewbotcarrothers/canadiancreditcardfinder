@@ -8,7 +8,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Scotiabank Scene+ Visa Card review for 2027: no annual fee, 2x Sobeys Scene+, 1x everywhere else, welcome bonus, and vs Gold Amex and Momentum.',
     intro:
-        'The Scotiabank Scene+ Visa Card is the no-fee Scene+ earner: two points per dollar at Sobeys, Safeway, IGA, Foodland, participating Co-ops, and other banners in the detailed features, and one point per dollar everywhere else. It is the card you open when you already shop those grocers and will not pay for [Gold American Express](/card/scotiabank-gold-american-express-card/) or Passport. This Scotiabank Scene+ Visa Card review covers the two-year Scotiabank-card exclusion on welcome offers, and when [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) or [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the better $0-or-paid everyday card.',
+        'The Scotiabank Scene+ Visa Card is the no-fee Scene+ earner: two points per dollar at Sobeys, Safeway, IGA, Foodland, participating Co-ops, and other banners in the detailed features, and one point per dollar everywhere else. It is the card you open when you already shop those grocers and will not pay for [Gold American Express](/card/scotiabank-gold-american-express-card/) or Passport. This Scotiabank Scene+ Visa Card review covers the two-year Scotiabank-card exclusion on welcome offers, and when [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/) or [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) is the better $0-or-paid everyday card.',
     whoItsFor: [
         'Households that already shop at Sobeys-family and participating Co-op banners and want Scene+ on a Visa that those tills will take, without an annual fee.',
         'People who redeem Scene+ at the movies, on groceries, or through Scene+ Travel and would rather collect a modest pile than learn a second program.',
@@ -19,7 +19,7 @@ const review: CardEditorialReview = {
         'Shoppers whose grocer is Loblaws, Metro, Walmart, or Costco. 2x at Sobeys-family stores does nothing at those tills.',
         'Anyone applying only for a welcome bonus. The current offer is up to 10,000 Scene+ points (about $100) for $1,500 in purchases in the first 3 months, for accounts opened November 2, 2026 to April 30, 2027.',
         'People who will pay for 6x grocery and 5x dining. That mix lives on [Gold American Express](/card/scotiabank-gold-american-express-card/), often with a fee waiver if you hold an eligible Scotia account.',
-        'Cash-back shoppers who do not use Scene+. [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) or Tangerine will annoy you less at redemption time.',
+        'Cash-back shoppers who do not use Scene+. [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/) or Tangerine will annoy you less at redemption time.',
     ],
     pros: [
         'No annual fee on a Scene+ Visa is the headline. You are not racing a $120 Gold Amex bill to make grocery points “worth it.”',
@@ -51,9 +51,9 @@ const review: CardEditorialReview = {
                 '[Gold Amex](/card/scotiabank-gold-american-express-card/) pays 6x Scene+ at eligible grocers, 5x dining, and 3x gas/transit, at a mid-fee that can be waived with an eligible bank account. This Visa pays 2x grocery and 1x else at $0, with wider Visa acceptance. Choose Gold if those categories and a possible waiver are real. Choose this card if you want Scene+ without an Amex or a fee.',
         },
         {
-            question: 'Scene+ Visa vs Scotia Momentum Visa Infinite?',
+            question: 'Scene+ Visa vs Scotia Momentum Visa Infinite +?',
             answer:
-                '[Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) pays grocery and recurring-bill cash back, not Scene+, at an Infinite fee. This card pays Scene+ at $0. Choose Momentum if you want statement-credit cash. Choose Scene+ Visa if movies, Empire grocers, and Scene+ Travel are already how you redeem.',
+                '[Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/) pays grocery and recurring-bill cash back, not Scene+, at an Infinite fee. This card pays Scene+ at $0. Choose Momentum if you want statement-credit cash. Choose Scene+ Visa if movies, Empire grocers, and Scene+ Travel are already how you redeem.',
         },
         {
             question: 'Scene+ Visa vs Tangerine Money-Back?',
@@ -69,7 +69,7 @@ const review: CardEditorialReview = {
     extraHubSlugs: ['rewards', 'no-annual-fee', 'groceries'],
     relatedCardSlugs: [
         'scotiabank-gold-american-express-card',
-        'scotia-momentum-visa-infinite-card',
+        'scotia-momentum-visa-infinite-plus-card',
         'tangerine-money-back-credit-card',
     ],
 };

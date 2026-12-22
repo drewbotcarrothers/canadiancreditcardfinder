@@ -66,7 +66,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. National Bank charges a 2.50% fee on foreign-currency purchases converted to Canadian dollars. ECHO is a domestic cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. National Bank charges a 2.50% fee on foreign-currency purchases converted to Canadian dollars. ECHO is a domestic cash-back card, not a no-FX travel card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['cash-back', 'groceries'],

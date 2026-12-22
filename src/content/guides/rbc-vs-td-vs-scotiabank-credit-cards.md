@@ -14,8 +14,8 @@ hubLinks:
 relatedCardSlugs:
   - rbc-avion-visa-infinite
   - td-aeroplan-visa-infinite-card
-  - scotiabank-passport-visa-infinite-card
-  - scotia-momentum-visa-infinite-card
+  - scotiabank-passport-visa-infinite-plus-card
+  - scotia-momentum-visa-infinite-plus-card
 ---
 
 **Choose the bank whose rewards currency matches trips and weekly spend you already have, not the bank with the flashiest welcome email.** RBC is the **Avion** shop — flexible travel points, WestJet cobrands, ION everyday earn, and a low-rate Visa. TD is the **Aeroplan** shop on Visa, plus First Class / Platinum travel, cash-back Visas, and a cheap USD Visa. Scotiabank is the **Scene+** shop, with Passport for no-FX travel, Momentum for grocery cash back, and American Express cards issued by Scotia if you want Amex inside the same login.
@@ -33,7 +33,7 @@ Open the live lineups: [RBC](/issuer/rbc/), [TD](/issuer/td/), [Scotiabank](/iss
 | Airline cobrand | WestJet RBC cards | TD Aeroplan ladder | Not an AC cobrand bank |
 | Everyday cash back | Cash Back / Preferred WE | TD Cash Back Visas | Momentum ladder |
 | Everyday points | ION / ION+ | TD Rewards Visa | Scene+ Visa / Gold Amex |
-| No-FX travel Visa | Not the headline product | Not the headline product | [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) |
+| No-FX travel Visa | Not the headline product | Not the headline product | [Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) |
 | USD card | USD Visa Gold (Avion) | [USD Visa](/card/td-u-s-dollar-visa-card/) (no rewards) | USD Visa (plain) |
 | Low interest | [Classic Low Rate](/card/rbc-visa-classic-low-rate-option/) | [Low Rate Visa](/card/td-low-rate-visa-card/) | Value Visa |
 | Student | Thinner student set in our catalog | Thinner student set | Scene+, Momentum, Amex student cards |
@@ -67,7 +67,7 @@ RBC’s ION cards are everyday Avion earners — useful if you want one currency
 
 TD Cash Back Visas are simple statement-credit products, including a $0 version. They are the TD answer if you pay in full and do not want Aeroplan.
 
-Scotia Momentum Visa Infinite is the 4%-class grocery-and-bills cash-back Infinite in our review. Its current welcome is 10% cash back on the first $2,000 in 3 months (up to $200) plus a first-year fee waiver, for accounts opened November 2, 2026 to April 30, 2027; its offers carry a two-year Scotia-card exclusion. Scene+ Visa is the $0 points alternative at Empire banners.
+Scotia Momentum Visa Infinite + is the 4%-class grocery-and-bills cash-back Infinite in our review. Its current welcome is 10% cash back on the first $2,000 in 3 months (up to $200) plus a first-year fee waiver, for accounts opened November 2, 2026 to April 30, 2027; its offers carry a two-year Scotia-card exclusion. Scene+ Visa is the $0 points alternative at Empire banners.
 
 Pick cash or points. Mixing Momentum and Gold Amex only makes sense if grocery is huge *and* you redeem Scene+ elsewhere. Most households need one.
 

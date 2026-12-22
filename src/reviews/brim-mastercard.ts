@@ -35,7 +35,7 @@ const review: CardEditorialReview = {
         'There is no Brim issuer hub on this site.',
     ],
     feesAndValue:
-        'The annual fee is $0. Brim does not list a welcome bonus, so the first-year snapshot on this page has no bonus to subtract from a fee. Year one and year two are 1 Brim point per $2, free global Wi-Fi, and a 1.5% foreign transaction fee, set against Tangerine at the same $0 and against World Elite’s 1 point per $1 minus $89. The World Elite fee does not remove the foreign transaction fee: both cards charge 1.5%. For a Visa with no foreign transaction fee and complimentary lounge visits, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/). Offers change. Pay the statement in full.',
+        'The annual fee is $0. Brim does not list a welcome bonus, so the first-year snapshot on this page has no bonus to subtract from a fee. Year one and year two are 1 Brim point per $2, free global Wi-Fi, and a 1.5% foreign transaction fee, set against Tangerine at the same $0 and against World Elite’s 1 point per $1 minus $89. The World Elite fee does not remove the foreign transaction fee: both cards charge 1.5%. For a Visa with no foreign transaction fee and complimentary lounge visits, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/). Offers change. Pay the statement in full.',
     rewardsExplained:
         'You earn Brim points: 1 point per $2 on this card. The [Brim World Elite Mastercard](/card/brim-world-elite-mastercard/) earns 1 point per $1 and costs $89. Both cards charge a 1.5% foreign transaction fee. This card includes free global Wi-Fi. If you want 2% in categories you choose, at $0, that is [Tangerine Money-Back](/card/tangerine-money-back-credit-card/). If you want a $0 Visa with a published cash-back mix from a bank, that is [Simplii Financial Cash Back Visa](/card/simplii-financial-cash-back-visa/).',
     welcomeBonus:
@@ -64,7 +64,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does the Brim Mastercard charge foreign transaction fees?',
             answer:
-                'Yes. Brim charges a 1.5% foreign transaction fee. The World Elite card charges 1.5% as well. For a bank-issued Visa with no foreign transaction fee and complimentary lounge visits, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. Brim charges a 1.5% foreign transaction fee. The World Elite card charges 1.5% as well. For a bank-issued Visa with no foreign transaction fee and complimentary lounge visits, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['cash-back', 'no-annual-fee'],

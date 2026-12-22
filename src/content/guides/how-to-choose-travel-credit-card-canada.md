@@ -11,11 +11,11 @@ hubLinks:
 relatedCardSlugs:
   - rbc-avion-visa-infinite
   - td-aeroplan-visa-infinite-card
-  - scotiabank-passport-visa-infinite-card
+  - scotiabank-passport-visa-infinite-plus-card
   - american-express-cobalt-card
 ---
 
-**Start with how you fly, not with the largest welcome headline.** If most trips are Air Canada, an Aeroplan cobrand such as the [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) is simpler than converting bank points. If you do not want to lock an airline, [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) keeps the decision open. If the pain is the 2.5% foreign-transaction fee on a Canadian Visa, [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) is built for that job. If restaurants are the real travel budget at home, [Amex Cobalt](/card/american-express-cobalt-card/) can fund trips with dining points.
+**Start with how you fly, not with the largest welcome headline.** If most trips are Air Canada, an Aeroplan cobrand such as the [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/) is simpler than converting bank points. If you do not want to lock an airline, [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/) keeps the decision open. If the pain is the 2.5% foreign-transaction fee on a Canadian Visa, [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) is built for that job. If restaurants are the real travel budget at home, [Amex Cobalt](/card/american-express-cobalt-card/) can fund trips with dining points.
 
 There is no single “best travel credit card in Canada.” There is a best *shape* for your itinerary, income test, and willingness to use a portal. The [travel hub](/best/travel/) lists every card we currently categorize as travel. This guide is the decision tree.
 

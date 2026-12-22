@@ -8,7 +8,7 @@ const review: CardEditorialReview = {
     metaDescription:
         'Scotia Momentum No-Fee Visa Card review for 2027: $0 annual fee, 1% capped cash back, vs Momentum Visa and Infinite, and who should skip it.',
     intro:
-        'The Scotia Momentum No-Fee Visa Card is Scotiabank’s $0 entry cash-back Visa: 1% on grocery, gas, EV charging, transit, rideshare, food delivery, drugstores, and recurring bills on up to $15,000 a year, then 0.5% after that cap and on everything else. The annual fee is $0, and supplementary cards are $0. This Scotia Momentum No-Fee Visa Card review covers the 1% list, the $15,000 cap, and when the [Momentum Visa](/card/scotia-momentum-visa-card/) or [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) is worth paying for.',
+        'The Scotia Momentum No-Fee Visa Card is Scotiabank’s $0 entry cash-back Visa: 1% on grocery, gas, EV charging, transit, rideshare, food delivery, drugstores, and recurring bills on up to $15,000 a year, then 0.5% after that cap and on everything else. The annual fee is $0, and supplementary cards are $0. This Scotia Momentum No-Fee Visa Card review covers the 1% list, the $15,000 cap, and when the [Momentum Visa](/card/scotia-momentum-visa-card/) or [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/) is worth paying for.',
     whoItsFor: [
         'Households that want Momentum cash back on a Visa — grocery, gas, transit, delivery, drugstore, and bills — and whose bonus spend will stay under the annual 1% cap.',
         'Applicants who want a card with no minimum income listed.',
@@ -18,7 +18,7 @@ const review: CardEditorialReview = {
     whoShouldSkip: [
         'Anyone who wants more than 1% on everyday spending at $0. [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) pays 2% in categories you choose, also with no annual fee.',
         'Shoppers who can use the [Momentum Visa](/card/scotia-momentum-visa-card/) instead. That sibling pays 2% on a similar everyday mix (up to $25,000 a year) for a $49 annual fee, which is better if your category spend is high enough to cover the fee.',
-        'Households that will clear an Infinite fee with 4% grocery and recurring bills. That is [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/).',
+        'Households that will clear an Infinite fee with 4% grocery and recurring bills. That is [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/).',
         'Anyone applying only for a welcome bonus. The current offer is 5% cash back on the first $2,000 in the first 3 months (up to $100) for accounts opened November 2, 2026 to April 30, 2027.',
     ],
     pros: [
@@ -59,18 +59,18 @@ const review: CardEditorialReview = {
         {
             question: 'Momentum No-Fee vs Momentum Visa Infinite?',
             answer:
-                '[Infinite](/card/scotia-momentum-visa-infinite-card/) currently leads with 4% grocery and recurring payments at a Visa Infinite fee. This card is the 1% capped product. Choose Infinite if those two buckets are large and you meet Infinite income. Choose this card if you wanted the $0 bottom Momentum rung.',
+                '[Infinite](/card/scotia-momentum-visa-infinite-plus-card/) currently leads with 4% grocery and recurring payments at a Visa Infinite fee. This card is the 1% capped product. Choose Infinite if those two buckets are large and you meet Infinite income. Choose this card if you wanted the $0 bottom Momentum rung.',
         },
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian cash-back Visas add a foreign-conversion fee on foreign-currency purchases. Momentum is a domestic cash-back card, not Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm Scotiabank’s current FX rate in the agreement.',
+                'Most Canadian cash-back Visas add a foreign-conversion fee on foreign-currency purchases. Momentum is a domestic cash-back card, not Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm Scotiabank’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['cash-back', 'groceries'],
     relatedCardSlugs: [
         'scotia-momentum-visa-card',
-        'scotia-momentum-visa-infinite-card',
+        'scotia-momentum-visa-infinite-plus-card',
         'tangerine-money-back-credit-card',
     ],
 };

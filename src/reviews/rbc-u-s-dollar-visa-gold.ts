@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge FX on euros?',
             answer:
-                'This is a U.S. dollar billing card. Non-USD foreign transactions are not why it exists. For mixed-currency travel from CAD, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm RBC’s current treatment of non-USD charges in the agreement.',
+                'This is a U.S. dollar billing card. Non-USD foreign transactions are not why it exists. For mixed-currency travel from CAD, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm RBC’s current treatment of non-USD charges in the agreement.',
         },
     ],
     extraHubSlugs: ['us-dollar', 'rewards'],

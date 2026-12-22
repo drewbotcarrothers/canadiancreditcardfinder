@@ -93,7 +93,7 @@ International students should read the eligibility text. Some Scotiabank student
 Skip a no-annual-fee rewards card if:
 
 - You will carry a balance for months. Interest dominates. Use a low-rate Visa or Mastercard and a written payoff plan.
-- You travel enough that FX fees and lounge passes matter. [Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) or a [U.S. dollar card](/best/us-dollar/) may pay for itself — see [how to choose a travel card](/guides/how-to-choose-travel-credit-card-canada/).
+- You travel enough that FX fees and lounge passes matter. [Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) or a [U.S. dollar card](/best/us-dollar/) may pay for itself — see [how to choose a travel card](/guides/how-to-choose-travel-credit-card-canada/).
 - You already qualify for a grocery Infinite or World Elite whose extra earn clears the fee after year one.
 
 A $0 card with a 0.5% catch-all is a weak “everything card.” Two $0 cards with complementary networks and categories is a stronger everyday setup than one paid card you resent.

@@ -21,7 +21,7 @@ const review: CardEditorialReview = {
         'Scene+ collectors at Sobeys. That is the student Scotia Amex or Scene+ Visa.',
         'Anyone who will revolve a balance to “build credit.” A 20.99% purchase rate erases the 2% mix immediately.',
         'International students who expected an online application. Scotiabank’s student page says to book an in-person appointment.',
-        'Households that will clear Infinite’s 4% grocery-and-PAP pair after graduation and already meet Infinite income. That is adult [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/), not this student mid rung.',
+        'Households that will clear Infinite’s 4% grocery-and-PAP pair after graduation and already meet Infinite income. That is adult [Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/), not this student mid rung.',
     ],
     pros: [
         '2% cash back on a wide everyday list, up to $25,000 a year in those categories, is a stronger campus mix than student No-Fee’s 1% cap, and 1% on everything else beats that sibling’s 0.5% catch-all.',

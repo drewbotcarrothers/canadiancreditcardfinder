@@ -38,7 +38,7 @@ const review: CardEditorialReview = {
     feesAndValue:
         'The fee is $115 a year, and extra cards are $35 each. There is no first-year waiver and no welcome-bonus value to subtract, so the first-year snapshot on this page will show a dash or an unhelpful bonus-minus-fee figure — that is correct, not a page error. At $20,000 of yearly spend the card earns 25,000 points; at $30,000 it earns 45,000. World has to win on that, plus travel insurance you would otherwise buy. If most of your spending is groceries and restaurants, World Elite’s 5x or even Platinum’s 2x at $70 may earn more. If you wanted no-FX as the travel product, compare Passport. Offers change. Pay in full. Interest will erase a year of points in a single cycle.',
     rewardsExplained:
-        'You earn À la carte Rewards, National Bank’s points program — not Aeroplan and not statement-credit cash back. Earn depends on your net purchases over each 12-month period from the date you open the account: 1.25 points per $1 on the first $20,000, 2 points per $1 from $20,001 to $30,000, and 1.25 points per $1 above $30,000. There are no category bonuses; World Elite’s 5x grocery and dining table does not apply to this card. Redeem points for travel with any agency or airline, through À la carte Travel, for merchandise and gift cards, for financial products through À la carte Extras, or as a credit to your card balance. If you want no foreign-transaction fees as the main travel perk, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+        'You earn À la carte Rewards, National Bank’s points program — not Aeroplan and not statement-credit cash back. Earn depends on your net purchases over each 12-month period from the date you open the account: 1.25 points per $1 on the first $20,000, 2 points per $1 from $20,001 to $30,000, and 1.25 points per $1 above $30,000. There are no category bonuses; World Elite’s 5x grocery and dining table does not apply to this card. Redeem points for travel with any agency or airline, through À la carte Travel, for merchandise and gift cards, for financial products through À la carte Extras, or as a credit to your card balance. If you want no foreign-transaction fees as the main travel perk, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
     welcomeBonus:
         'No welcome bonus is currently offered. The only promotion on National Bank’s World page ended May 31, 2022. If a new offer appears on National Bank’s page, use that page. Travel insurance is an ongoing benefit, not a signup bonus, and it only counts if you travel.',
     faqs: [
@@ -58,9 +58,9 @@ const review: CardEditorialReview = {
                 'National Bank asks for $50,000 personal or $80,000 household gross annual income. Alternatively, you can qualify with $250,000 in investable assets or, as an existing client, $15,000 charged to the card each year. You must also be a Canadian resident of the age of majority. Approval is still a credit decision.',
         },
         {
-            question: 'National Bank World vs Scotiabank Passport Visa Infinite?',
+            question: 'National Bank World vs Scotiabank Passport Visa Infinite +?',
             answer:
-                '[Passport Infinite](/card/scotiabank-passport-visa-infinite-card/) is a Scene+ travel card built around no foreign transaction fees. National Bank World is À la carte points with a 2.50% FX fee and no lounge benefit. Choose Passport if foreign-currency spend and Scotia are already your life. Choose World if National Bank points and its travel insurance are the point.',
+                '[Passport Infinite](/card/scotiabank-passport-visa-infinite-plus-card/) is a Scene+ travel card built around no foreign transaction fees. National Bank World is À la carte points with a 2.50% FX fee and no lounge benefit. Choose Passport if foreign-currency spend and Scotia are already your life. Choose World if National Bank points and its travel insurance are the point.',
         },
         {
             question: 'Does this card charge foreign-exchange fees?',
@@ -71,7 +71,7 @@ const review: CardEditorialReview = {
     extraHubSlugs: ['travel'],
     relatedCardSlugs: [
         'national-bank-world-elite-mastercard',
-        'scotiabank-passport-visa-infinite-card',
+        'scotiabank-passport-visa-infinite-plus-card',
         'bmo-eclipse-visa-infinite-card',
     ],
 };

@@ -57,7 +57,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card have foreign-exchange fees?',
             answer:
-                'Expect a standard Visa foreign-conversion fee unless TD is explicitly advertising a waiver. For no-FX travel spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/). Confirm the current TD rate in the cardholder agreement.',
+                'Expect a standard Visa foreign-conversion fee unless TD is explicitly advertising a waiver. For no-FX travel spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/). Confirm the current TD rate in the cardholder agreement.',
         },
         {
             question: 'Infinite Privilege vs the regular TD Aeroplan Visa Infinite Card?',

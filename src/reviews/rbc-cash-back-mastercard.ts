@@ -65,7 +65,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Most Canadian no-fee Mastercards add a foreign-conversion fee on foreign-currency purchases. This is a domestic cash-back card, not a no-FX Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), and confirm RBC’s current FX rate in the agreement.',
+                'Most Canadian no-fee Mastercards add a foreign-conversion fee on foreign-currency purchases. This is a domestic cash-back card, not a no-FX Passport. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), and confirm RBC’s current FX rate in the agreement.',
         },
     ],
     extraHubSlugs: ['cash-back', 'groceries', 'no-annual-fee'],

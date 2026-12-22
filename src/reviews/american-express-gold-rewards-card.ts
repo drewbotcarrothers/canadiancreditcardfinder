@@ -59,7 +59,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does Gold Rewards charge foreign-exchange fees?',
             answer:
-                'Yes. Gold Rewards is not a no-FX card. American Express Canada’s cardmember agreement adds a currency conversion commission on purchases in other currencies, at the rate set out in the card’s information box (commonly 2.5%). Confirm the current rate before a trip, and carry a backup network card — ideally a no-FX Visa such as [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) — for heavy overseas spend and merchants that do not take Amex.',
+                'Yes. Gold Rewards is not a no-FX card. American Express Canada’s cardmember agreement adds a currency conversion commission on purchases in other currencies, at the rate set out in the card’s information box (commonly 2.5%). Confirm the current rate before a trip, and carry a backup network card — ideally a no-FX Visa such as [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) — for heavy overseas spend and merchants that do not take Amex.',
         },
         {
             question: 'Gold Rewards vs Cobalt — which card for everyday spend?',

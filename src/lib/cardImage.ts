@@ -44,7 +44,7 @@ export function cardImageSrc(imageFileOrPath: string | undefined | null): string
         return PLACEHOLDER_IMAGE_SRC;
     }
     const webpFilename = filename.replace(/\.png$/i, '.webp');
-    return `${CARDS_PREFIX}${encodeURIComponent(webpFilename)}`;
+    return `${CARDS_PREFIX}${encodeCardFilename(webpFilename)}`;
 }
 
 /** Fallback PNG card image URL if a newly added card PNG has not been converted to WebP yet. */
@@ -60,7 +60,16 @@ export function cardImageFallbackSrc(imageFileOrPath: string | undefined | null)
     if (!filename) {
         return PLACEHOLDER_IMAGE_SRC;
     }
-    return `${CARDS_PREFIX}${encodeURIComponent(filename)}`;
+    return `${CARDS_PREFIX}${encodeCardFilename(filename)}`;
+}
+
+/**
+ * Encode a card filename for a URL path. Keep `+` literal so hosts that do not
+ * decode `%2B` (including some static preview servers) still find files such as
+ * `Scotiabank Scene+ Visa Card.webp`.
+ */
+function encodeCardFilename(filename: string): string {
+    return encodeURIComponent(filename).replace(/%2B/g, '+');
 }
 
 function safeDecode(value: string): string {

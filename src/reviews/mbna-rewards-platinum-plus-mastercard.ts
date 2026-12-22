@@ -66,7 +66,7 @@ const review: CardEditorialReview = {
         {
             question: 'Does this card charge foreign-exchange fees?',
             answer:
-                'Yes. MBNA charges a foreign currency conversion fee on foreign-currency transactions; the exact percentage is in the disclosure statement you receive with the card. This is an everyday points card, not a no-FX card. For overseas spend, compare [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/).',
+                'Yes. MBNA charges a foreign currency conversion fee on foreign-currency transactions; the exact percentage is in the disclosure statement you receive with the card. This is an everyday points card, not a no-FX card. For overseas spend, compare [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/).',
         },
     ],
     extraHubSlugs: ['rewards', 'no-annual-fee', 'groceries'],

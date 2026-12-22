@@ -66,7 +66,7 @@ You don't always need a premium card for this benefit:
 - **[Triangle World Elite Mastercard](/card/triangle-world-elite-mastercard/)** ($0, income requirement applies): car rental collision/loss damage waiver insurance.
 - **[RBC Visa Platinum](/card/rbc-visa-platinum/)** ($0): RBC lists Auto Rental Collision/Loss Damage Waiver Insurance.
 
-Paid cards with broader travel packages, like the [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) and [RBC Cash Back Preferred World Elite](/card/rbc-cash-back-preferred-world-elite-mastercard/), also include rental collision/loss damage coverage.
+Paid cards with broader travel packages, like the [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) and [RBC Cash Back Preferred World Elite](/card/rbc-cash-back-preferred-world-elite-mastercard/), also include rental collision/loss damage coverage.
 
 ## Renting outside Canada
 

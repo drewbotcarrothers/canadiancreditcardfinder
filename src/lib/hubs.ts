@@ -44,7 +44,7 @@ export interface HubDefinition {
     faqs?: { question: string; answer: string }[];
 }
 
-const KNOWN_CATEGORY = /^(rewards|cash\s*back|cashback|travel|low\s*interest|student|us)$/i;
+const KNOWN_CATEGORY = /^(rewards|cash\s*back|cashback|travel|low\s*interest|student|business|us)$/i;
 const TRAVEL_CATEGORY = /travel/i;
 const TRAVEL_PROGRAM =
     /aeroplan|aventura|avion|westjet|marriott|bonvoy|passport|viporter|odyssey|air\s*miles/i;
@@ -327,8 +327,8 @@ export const HUBS: HubDefinition[] = [
             'Want the full breakdown of redemption rates and partners? Read [Scene+ explained](/guides/scene-plus-explained/) or compare [Aeroplan vs Scene+](/guides/aeroplan-vs-scene-plus-canada/).',
         analysis: [
             {
-                heading: 'Gold Amex vs Passport Visa Infinite: the two standouts',
-                body: 'The [Scotiabank Gold American Express Card](/card/scotiabank-gold-american-express-card/) is the everyday earning powerhouse: 6x Scene+ at Sobeys-family grocers, 5x on other eligible groceries, dining, and entertainment, plus 0% foreign transaction fees. The [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) trades those high grocery multipliers for Visa acceptance worldwide, 0% FX fees, and six complimentary airport lounge passes per year. See our full head-to-head on [Scotiabank Passport Visa Infinite vs Scotiabank Gold Amex](/compare/scotiabank-passport-visa-infinite-vs-scotiabank-gold-amex/).',
+                heading: 'Gold Amex vs Passport Visa Infinite +: the two standouts',
+                body: 'The [Scotiabank Gold American Express Card](/card/scotiabank-gold-american-express-card/) is the everyday earning powerhouse: 6x Scene+ at Sobeys-family grocers, 5x on other eligible groceries, dining, and entertainment, plus 0% foreign transaction fees. The [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) trades those high grocery multipliers for Visa acceptance worldwide, 0% FX fees, and six complimentary airport lounge passes per year. See our full head-to-head on [Scotiabank Passport Visa Infinite + vs Scotiabank Gold Amex](/compare/scotiabank-passport-visa-infinite-vs-scotiabank-gold-amex/).',
             },
             {
                 heading: 'No-fee and student Scene+ options',
@@ -342,7 +342,7 @@ export const HUBS: HubDefinition[] = [
             },
             {
                 question: 'Which Scene+ card has no foreign transaction fees?',
-                answer: 'The [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/), [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/), [Scotiabank Passport Visa Infinite Privilege](/card/scotiabank-passport-visa-infinite-privilege-card/), and [Scotiabank Platinum American Express](/card/scotiabank-platinum-american-express-card/) all waive the standard 2.5% foreign transaction fee.',
+                answer: 'The [Scotiabank Gold American Express](/card/scotiabank-gold-american-express-card/), [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/), [Scotiabank Passport Visa Infinite Privilege](/card/scotiabank-passport-visa-infinite-privilege-card/), and [Scotiabank Platinum American Express](/card/scotiabank-platinum-american-express-card/) all waive the standard 2.5% foreign transaction fee.',
             },
         ],
     },
@@ -361,7 +361,7 @@ export const HUBS: HubDefinition[] = [
         analysis: [
             {
                 heading: 'Best mid-fee cards with 4–6 free lounge passes',
-                body: 'Most occasional travellers get far better value from a $139–$250 card than a $799 metal card. Cards like the [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (6 DragonPass visits + 0% FX fee), [BMO Ascend World Elite Mastercard](/card/bmo-ascend-world-elite-mastercard/) (4 visits), [CIBC Aventura Visa Infinite](/card/cibc-aventura-visa-infinite-card/) (4 visits), and [American Express Gold Rewards Card](/card/american-express-gold-rewards-card/) (4 Plaza Premium visits in Canada + $100 travel credit) cover two or three round trips a year without a $600 fee.',
+                body: 'Most occasional travellers get far better value from a $139–$250 card than a $799 metal card. Cards like the [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) (6 DragonPass visits + 0% FX fee), [BMO Ascend World Elite Mastercard](/card/bmo-ascend-world-elite-mastercard/) (4 visits), [CIBC Aventura Visa Infinite](/card/cibc-aventura-visa-infinite-card/) (4 visits), and [American Express Gold Rewards Card](/card/american-express-gold-rewards-card/) (4 Plaza Premium visits in Canada + $100 travel credit) cover two or three round trips a year without a $600 fee.',
             },
             {
                 heading: 'When unlimited lounge cards actually pay off',
@@ -375,11 +375,11 @@ export const HUBS: HubDefinition[] = [
         faqs: [
             {
                 question: 'What is the cheapest Canadian credit card with free airport lounge passes?',
-                answer: 'Mid-tier travel cards around $139–$150 per year — including [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (6 free visits), [CIBC Aventura Visa Infinite](/card/cibc-aventura-visa-infinite-card/) (4 free visits), and [BMO Ascend World Elite Mastercard](/card/bmo-ascend-world-elite-mastercard/) (4 free visits) — offer the lowest annual fees with complimentary passes included.',
+                answer: 'Mid-tier travel cards around $139–$150 per year — including [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) (6 free visits), [CIBC Aventura Visa Infinite](/card/cibc-aventura-visa-infinite-card/) (4 free visits), and [BMO Ascend World Elite Mastercard](/card/bmo-ascend-world-elite-mastercard/) (4 free visits) — offer the lowest annual fees with complimentary passes included.',
             },
             {
                 question: 'Can I bring a guest into an airport lounge with my credit card passes?',
-                answer: 'With pass-based programs (like Visa Airport Companion / DragonPass on Passport Visa Infinite or CIBC Aventura), you can usually use one of your annual passes for a travelling companion. With unlimited lounge cards like [The Platinum Card](/card/the-platinum-card/) or Aeroplan Infinite Privilege, one guest is typically included on the same flight or lounge visit — check the issuer’s current guest policy.',
+                answer: 'With pass-based programs (like Visa Airport Companion / DragonPass on Passport Visa Infinite + or CIBC Aventura), you can usually use one of your annual passes for a travelling companion. With unlimited lounge cards like [The Platinum Card](/card/the-platinum-card/) or Aeroplan Infinite Privilege, one guest is typically included on the same flight or lounge visit — check the issuer’s current guest policy.',
             },
         ],
     },
@@ -497,7 +497,7 @@ export const HUBS: HubDefinition[] = [
         analysis: [
             {
                 heading: 'How to make the most of a first-year-free offer',
-                body: 'First-year-free waivers are most valuable on $120–$150 mid-tier cards like [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/), [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/), and [BMO CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/). In year one, your rewards and welcome bonus are pure upside; in year two, use the "Is it worth it?" calculator on any card page to check if ongoing rewards beat the renewal fee.',
+                body: 'First-year-free waivers are most valuable on $120–$150 mid-tier cards like [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/), [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/), and [BMO CashBack World Elite](/card/bmo-cashback-world-elite-mastercard/). In year one, your rewards and welcome bonus are pure upside; in year two, use the "Is it worth it?" calculator on any card page to check if ongoing rewards beat the renewal fee.',
             },
             {
                 heading: 'Watch for anniversary bonuses tied to year two',
@@ -563,7 +563,7 @@ export const HUBS: HubDefinition[] = [
         analysis: [
             {
                 heading: 'The four coverages that matter most',
-                body: 'Entry cards often include only rental car collision and basic flight delay coverage. Look for a full suite: **Emergency Travel Medical** (ideally 15–31 days for travellers under 65), **Trip Cancellation** ($1,500–$2,500+ per insured person), **Trip Interruption**, and **Flight/Baggage Delay**. Standouts in Canada include [National Bank World Elite Mastercard](/card/national-bank-world-elite-mastercard/) (up to 60 days medical under age 55), [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (25 days medical), and [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/).',
+                body: 'Entry cards often include only rental car collision and basic flight delay coverage. Look for a full suite: **Emergency Travel Medical** (ideally 15–31 days for travellers under 65), **Trip Cancellation** ($1,500–$2,500+ per insured person), **Trip Interruption**, and **Flight/Baggage Delay**. Standouts in Canada include [National Bank World Elite Mastercard](/card/national-bank-world-elite-mastercard/) (up to 60 days medical under age 55), [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) (25 days medical), and [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/).',
             },
             {
                 heading: 'Watch age limits and points-booking rules',
@@ -596,7 +596,7 @@ export const HUBS: HubDefinition[] = [
         analysis: [
             {
                 heading: 'Top recurring-bill cards in Canada',
-                body: 'The [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) sets the cash-back pace at 4% on recurring bill payments and groceries (up to its annual cap), while the [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) earns 5x MBNA Rewards on household utilities, digital media, and memberships. At $0 annual fee, the [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) lets you pick Recurring Bill Payments as a 2% category, and the [TD Cash Back Visa Infinite](/card/td-cash-back-visa-infinite-card/) earns 3% on pre-authorized bills.',
+                body: 'The [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/) sets the cash-back pace at 4% on recurring bill payments and groceries (up to its annual cap), while the [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) earns 5x MBNA Rewards on household utilities, digital media, and memberships. At $0 annual fee, the [Tangerine Money-Back](/card/tangerine-money-back-credit-card/) lets you pick Recurring Bill Payments as a 2% category, and the [TD Cash Back Visa Infinite](/card/td-cash-back-visa-infinite-card/) earns 3% on pre-authorized bills.',
             },
             {
                 heading: 'Check merchant coding before assuming every bill qualifies',
@@ -606,7 +606,7 @@ export const HUBS: HubDefinition[] = [
         faqs: [
             {
                 question: 'Which Canadian credit card earns the most on recurring bills?',
-                answer: 'For pure cash back, the [Scotia Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/) earns 4% on eligible recurring bill payments. For points, the [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) earns 5x points on eligible household utilities, memberships, and digital media.',
+                answer: 'For pure cash back, the [Scotia Momentum Visa Infinite +](/card/scotia-momentum-visa-infinite-plus-card/) earns 4% on eligible recurring bill payments. For points, the [MBNA Rewards World Elite Mastercard](/card/mbna-rewards-world-elite-mastercard/) earns 5x points on eligible household utilities, memberships, and digital media.',
             },
             {
                 question: 'Can I earn credit card rewards on property taxes or hydro bills in Canada?',
@@ -633,7 +633,7 @@ export const HUBS: HubDefinition[] = [
             },
             {
                 heading: 'Standout cards with mobile device coverage',
-                body: 'Popular Canadian cards with up to $1,000–$1,500 mobile device insurance include [American Express Cobalt](/card/american-express-cobalt-card/), [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/), [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/), [Scotiabank Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-card/), and even no-fee options like [Tangerine Money-Back World Mastercard](/card/tangerine-money-back-world-mastercard/) and [BMO Eclipse Rise](/card/bmo-eclipse-rise-visa-card/).',
+                body: 'Popular Canadian cards with up to $1,000–$1,500 mobile device insurance include [American Express Cobalt](/card/american-express-cobalt-card/), [TD Aeroplan Visa Infinite](/card/td-aeroplan-visa-infinite-card/), [CIBC Dividend Visa Infinite](/card/cibc-dividend-visa-infinite-card/), [RBC Avion Visa Infinite](/card/rbc-avion-visa-infinite/), [Scotiabank Momentum Visa Infinite](/card/scotia-momentum-visa-infinite-plus-card/), and even no-fee options like [Tangerine Money-Back World Mastercard](/card/tangerine-money-back-world-mastercard/) and [BMO Eclipse Rise](/card/bmo-eclipse-rise-visa-card/).',
             },
         ],
         faqs: [
@@ -761,7 +761,7 @@ export const HUBS: HubDefinition[] = [
         analysis: [
             {
                 heading: 'Marriott Bonvoy Amex vs. flexible travel points for hotels',
-                body: 'The [Marriott Bonvoy American Express Card](/card/marriott-bonvoy-american-express-card/) earns 5x Bonvoy points at Marriott properties, 2x everywhere else, 15 Elite Night Credits, and an Annual Free Night Award (up to 35,000 points) after year one — which alone often exceeds its annual fee. If you split nights across Hilton, Hyatt, IHG, and independent hotels, flexible cards like [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/) (Expedia for TD), [Scotiabank Passport Visa Infinite](/card/scotiabank-passport-visa-infinite-card/) (0% FX + Apply Points to Travel), or [The Platinum Card](/card/the-platinum-card/) (Fine Hotels + Resorts & Marriott/Hilton Gold status) keep you brand-agnostic.',
+                body: 'The [Marriott Bonvoy American Express Card](/card/marriott-bonvoy-american-express-card/) earns 5x Bonvoy points at Marriott properties, 2x everywhere else, 15 Elite Night Credits, and an Annual Free Night Award (up to 35,000 points) after year one — which alone often exceeds its annual fee. If you split nights across Hilton, Hyatt, IHG, and independent hotels, flexible cards like [TD First Class Travel Visa Infinite](/card/td-first-class-travel-visa-infinite-card/) (Expedia for TD), [Scotiabank Passport Visa Infinite +](/card/scotiabank-passport-visa-infinite-plus-card/) (0% FX + Apply Points to Travel), or [The Platinum Card](/card/the-platinum-card/) (Fine Hotels + Resorts & Marriott/Hilton Gold status) keep you brand-agnostic.',
             },
             {
                 heading: 'Watch out for 2.5% foreign transaction fees on international hotels',
@@ -1047,11 +1047,14 @@ export function isWestJetCard(card: CreditCard): boolean {
 
 const HOTEL_BOOKING_SLUGS = new Set([
     'marriott-bonvoy-american-express-card',
+    'marriott-bonvoy-bright-american-express-card',
+    'hilton-honors-american-express-card',
     'the-platinum-card',
     'american-express-gold-rewards-card',
     'american-express-cobalt-card',
     'american-express-green-card',
-    'scotiabank-passport-visa-infinite-card',
+    'scotiabank-passport-visa-infinite-plus-card',
+    'scotiagold-passport-visa',
     'scotiabank-passport-visa-infinite-privilege-card',
     'scotiabank-gold-american-express-card',
     'td-first-class-travel-visa-infinite-card',
