@@ -1,5 +1,11 @@
 import { useEffect, useState } from 'react';
-import { CARD_IMAGE_HEIGHT, CARD_IMAGE_WIDTH, cardImageSrc, PLACEHOLDER_IMAGE_SRC } from '../lib/cardImage';
+import {
+    CARD_IMAGE_HEIGHT,
+    CARD_IMAGE_WIDTH,
+    cardImageFallbackSrc,
+    cardImageSrc,
+    PLACEHOLDER_IMAGE_SRC,
+} from '../lib/cardImage';
 
 interface CardImageProps {
     src: string;
@@ -34,6 +40,7 @@ function CardPlaceholder({ alt, fill, className }: { alt: string; fill?: boolean
 
 export default function CardImage({ src, alt, fill, className, priority, width, height }: CardImageProps) {
     const resolvedSrc = cardImageSrc(src);
+    const fallbackPngSrc = cardImageFallbackSrc(src);
     const [imgSrc, setImgSrc] = useState(resolvedSrc);
     const [failed, setFailed] = useState(false);
 
@@ -43,6 +50,10 @@ export default function CardImage({ src, alt, fill, className, priority, width, 
     }, [resolvedSrc]);
 
     const handleError = () => {
+        if (imgSrc === resolvedSrc && fallbackPngSrc !== resolvedSrc) {
+            setImgSrc(fallbackPngSrc);
+            return;
+        }
         if (imgSrc !== PLACEHOLDER_IMAGE_SRC) {
             setImgSrc(PLACEHOLDER_IMAGE_SRC);
             return;
@@ -64,6 +75,7 @@ export default function CardImage({ src, alt, fill, className, priority, width, 
                 alt={alt}
                 width={imageWidth}
                 height={imageHeight}
+                decoding="async"
                 className={`absolute inset-0 w-full h-full object-contain ${className ?? ''}`}
                 onError={handleError}
                 loading={priority ? 'eager' : 'lazy'}
@@ -78,6 +90,7 @@ export default function CardImage({ src, alt, fill, className, priority, width, 
             alt={alt}
             width={imageWidth}
             height={imageHeight}
+            decoding="async"
             className={className}
             style={{ aspectRatio: `${imageWidth} / ${imageHeight}` }}
             onError={handleError}

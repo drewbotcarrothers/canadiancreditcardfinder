@@ -6,6 +6,7 @@ import { HUBS } from '../lib/hubs';
 import { getIssuerHubSlugs } from '../lib/issuers';
 import { isIndexableIssuer } from '../lib/issuerGuides';
 import { CURATED_MATCHUPS } from '../lib/comparisons';
+import { STORE_GUIDES } from '../lib/merchants';
 import { lastModified, latestDate, reviewSourceFile } from '../lib/contentDates';
 
 // Per-page <lastmod> from the git history of each page's own source files. Falls back to the
@@ -60,6 +61,14 @@ export const GET: APIRoute = async ({ site }) => {
         { loc: `${baseUrl}/tools/points-value-calculator/`, lastmod: dateOf('src/pages/tools/points-value-calculator/index.astro', 'src/lib/pointValues.ts', 'src/content/guides/credit-card-points-value-canada.md'), changefreq: 'monthly', priority: '0.8' },
         { loc: `${baseUrl}/tools/balance-transfer-calculator/`, lastmod: dateOf('src/pages/tools/balance-transfer-calculator/index.astro', 'src/components/BalanceTransferCalculator.tsx'), changefreq: 'monthly', priority: '0.8' },
         { loc: `${baseUrl}/tools/fx-fee-calculator/`, lastmod: dateOf('src/pages/tools/fx-fee-calculator/index.astro', 'src/components/FxFeeCalculator.tsx'), changefreq: 'monthly', priority: '0.8' },
+        { loc: `${baseUrl}/tools/merchant-acceptance/`, lastmod: dateOf('src/pages/tools/merchant-acceptance/index.astro', 'src/components/MerchantLookup.tsx', 'src/lib/merchants.ts'), changefreq: 'weekly', priority: '0.9' },
+        { loc: `${baseUrl}/store/`, lastmod: dateOf('src/pages/store/index.astro', 'src/lib/merchants.ts'), changefreq: 'weekly', priority: '0.9' },
+        ...STORE_GUIDES.map((store) => ({
+            loc: `${baseUrl}/store/${store.slug}/`,
+            lastmod: dateOf('src/lib/merchants.ts', 'src/pages/store/[slug].astro'),
+            changefreq: 'weekly',
+            priority: '0.8',
+        })),
         // Bank pages with editorial content are indexable.
         ...getIssuerHubSlugs()
             .filter(isIndexableIssuer)

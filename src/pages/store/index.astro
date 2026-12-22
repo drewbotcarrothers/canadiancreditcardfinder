@@ -1,0 +1,180 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PlaybookCTA from '../../components/PlaybookCTA.astro';
+import { authorJsonLd, publisherJsonLd } from '../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../lib/breadcrumbs';
+import { lastModified } from '../../lib/contentDates';
+import {
+    MERCHANT_CATEGORIES,
+    MERCHANT_DIRECTORY,
+    STORE_GUIDES,
+    type AcceptanceStatus,
+} from '../../lib/merchants';
+
+const updated = lastModified('src/lib/merchants.ts');
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const storesByCategory = MERCHANT_CATEGORIES.map((category) => ({
+    category,
+    stores: STORE_GUIDES.filter((s) => s.category === category),
+})).filter((group) => group.stores.length > 0);
+
+function badgeClass(status: AcceptanceStatus): string {
+    if (status === 'yes') return 'bg-emerald-50 text-emerald-800 border-emerald-200';
+    if (status === 'online-only') return 'bg-amber-50 text-amber-800 border-amber-200';
+    return 'bg-red-50 text-red-700 border-red-200';
+}
+
+function statusText(label: string, status: AcceptanceStatus): string {
+    if (status === 'yes') return `${label} ✓`;
+    if (status === 'online-only') return `${label} (Online)`;
+    return `No ${label}`;
+}
+
+const collectionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Best Credit Cards by Canadian Store (2027)',
+    description:
+        'Find which credit cards are accepted and earn the highest rewards at major Canadian stores including Costco, Walmart, Loblaws, No Frills, Sobeys, Amazon.ca, and Chexy.',
+    url: canonical,
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    ...(updated ? { dateModified: updated.toISOString() } : {}),
+    mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: STORE_GUIDES.length,
+        itemListElement: STORE_GUIDES.map((store, index) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            name: store.h1,
+            url: new URL(`/store/${store.slug}/`, Astro.site).href,
+        })),
+    },
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Best Cards by Store', path: '/store/' },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout
+    title="Best Credit Cards by Canadian Store (2027) — Acceptance & MCC Coding | Credit Card Finder"
+    description="See which Visa, Mastercard, and American Express cards are accepted and earn the most at Costco, Walmart Canada, Loblaws, No Frills, Sobeys, Metro, Amazon.ca, Shoppers, and more."
+>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex items-center space-x-2 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium">Best Cards by Store</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8">
+            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-2">
+                Canadian Store &amp; Acceptance Guides
+            </p>
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                Best Credit Cards by Canadian Store (2027)
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl leading-relaxed">
+                Network acceptance and merchant category coding (MCC) change everything in Canada:
+                Costco warehouses only take Mastercard, Loblaws and No Frills block Amex, and Walmart
+                Supercentre only codes as groceries on Mastercard. Pick a store below to see live top
+                cards and insider quirks.
+            </p>
+        </header>
+
+        <!-- Interactive 56-Store Lookup CTA -->
+        <section class="rounded-2xl bg-gray-900 text-white p-6 lg:p-8 mb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-red-400 mb-1">
+                    Interactive Directory
+                </p>
+                <h2 class="text-xl lg:text-2xl font-bold">
+                    Search all {MERCHANT_DIRECTORY.length} Canadian stores for Amex acceptance &amp; grocery coding
+                </h2>
+                <p class="text-sm text-gray-300 mt-1 max-w-2xl">
+                    Quickly check whether Visa, Mastercard, or American Express works — and which card
+                    earns the most — across Canadian grocers, warehouses, gas stations, and billers.
+                </p>
+            </div>
+            <a
+                href="/tools/merchant-acceptance/"
+                class="inline-flex items-center justify-center rounded-lg bg-red-600 hover:bg-red-700 px-5 py-3 text-sm font-semibold text-white transition-colors shrink-0"
+            >
+                Open Store &amp; Amex Lookup →
+            </a>
+        </section>
+
+        <!-- Categorized Store Guides -->
+        <div class="space-y-10">
+            {storesByCategory.map((group) => (
+                <section aria-labelledby={`cat-${group.category.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>
+                    <h2
+                        id={`cat-${group.category.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+                        class="text-2xl font-bold text-gray-900 mb-4"
+                    >
+                        {group.category}
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        {group.stores.map((store) => (
+                            <a
+                                href={`/store/${store.slug}/`}
+                                class="group flex flex-col justify-between bg-white rounded-2xl border border-gray-200 p-5 shadow-sm hover:border-red-300 hover:shadow-md transition-all"
+                            >
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-1.5 mb-3">
+                                        <span
+                                            class={`text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass(store.acceptance.visa)}`}
+                                        >
+                                            {statusText('Visa', store.acceptance.visa)}
+                                        </span>
+                                        <span
+                                            class={`text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass(store.acceptance.mastercard)}`}
+                                        >
+                                            {statusText('MC', store.acceptance.mastercard)}
+                                        </span>
+                                        <span
+                                            class={`text-[11px] font-semibold px-2 py-0.5 rounded-full border ${badgeClass(store.acceptance.amex)}`}
+                                        >
+                                            {statusText('Amex', store.acceptance.amex)}
+                                        </span>
+                                    </div>
+                                    <h3 class="text-lg font-bold text-gray-900 group-hover:text-red-600 transition-colors mb-1.5">
+                                        {store.name}
+                                    </h3>
+                                    <p class="text-sm text-gray-600 leading-relaxed mb-3">
+                                        {store.mccCoding.summary}
+                                    </p>
+                                </div>
+                                <div class="pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-semibold">
+                                    <span class="text-gray-500">
+                                        {store.topPicks.length} top Canadian cards ranked
+                                    </span>
+                                    <span class="text-red-600 group-hover:translate-x-0.5 transition-transform">
+                                        See picks →
+                                    </span>
+                                </div>
+                            </a>
+                        ))}
+                    </div>
+                </section>
+            ))}
+        </div>
+
+        <div class="mt-12">
+            <PlaybookCTA variant="card" />
+        </div>
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify([collectionJsonLd, breadcrumbJsonLd])} />
+</BaseLayout>

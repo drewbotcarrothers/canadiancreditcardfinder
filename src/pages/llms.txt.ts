@@ -4,6 +4,7 @@ import { getCards } from '../lib/data';
 import { getGuides, guidePath } from '../lib/guides';
 import { HUBS } from '../lib/hubs';
 import { ISSUER_HUBS } from '../lib/issuers';
+import { MERCHANT_DIRECTORY, STORE_GUIDES } from '../lib/merchants';
 import { getStackPersonas, stackPath } from '../lib/stacks';
 
 /**
@@ -25,12 +26,17 @@ export const GET: APIRoute = async ({ site }) => {
         `- [All Tools & Calculators](${base}/tools/): Directory of every Canadian credit card calculator and dataset.`,
         `- [Spend Calculator & Card Finder](${base}/finder/?mode=calculator): Enter monthly Canadian spend across 8 categories to rank 100+ cards by net annual CAD value after annual fees, welcome bonuses, and FX charges.`,
         `- [2-Card Credit Card Combo Builder](${base}/tools/credit-card-combo-builder/): Pair any two Canadian cards with automatic category routing, acceptance checks, and shareable combo links.`,
+        `- [Canadian Store & Amex Acceptance Lookup](${base}/tools/merchant-acceptance/): Search ${MERCHANT_DIRECTORY.length} Canadian stores (Costco, Walmart, Loblaws, No Frills, Sobeys, Amazon.ca, Chexy) for Visa/Mastercard/Amex acceptance, grocery MCC coding, and best cards.`,
         `- [Canadian Points Value Calculator](${base}/tools/points-value-calculator/): Convert balances to CAD across Aeroplan, CIBC Aventura, WestJet points, Marriott Bonvoy, Amex MR, RBC Avion, Scene+, TD Rewards, BMO Rewards, and PC Optimum, plus a flight/hotel CPP checker.`,
         `- [Balance Transfer Savings Calculator](${base}/tools/balance-transfer-calculator/): Two-phase payoff calculator modeling 0% promo APRs, 1%–3% transfer fees, and revert rates.`,
         `- [Foreign Transaction Fee Calculator](${base}/tools/fx-fee-calculator/): Models 2.5% FX markup cost vs. every 0% FX Canadian credit card.`,
         `- [Active Canadian Credit Card Welcome Bonuses](${base}/credit-card-offers/): Filterable tracker of live Canadian welcome bonuses, First-Year-Free waivers, and apply-by deadlines.`,
         `- [No Foreign Transaction Fee Credit Cards](${base}/no-foreign-transaction-fee-credit-cards/): Complete live list of Canadian cards charging 0% FX fees.`,
         `- [Canadian Credit Card Index & CSV](${base}/data/credit-card-index/): Median annual fees, median APRs, issuer counts, and downloadable open CSV.`,
+        '',
+        `## Best Credit Cards by Canadian Store (${STORE_GUIDES.length} Guides)`,
+        `- [All Canadian Store Guides](${base}/store/): Acceptance and MCC grocery-coding guides across major Canadian retailers.`,
+        ...STORE_GUIDES.map((s) => `- [${s.h1}](${base}/store/${s.slug}/): ${s.mccCoding.summary}`),
         '',
         '## Best Credit Cards by Category',
         ...HUBS.map((hub) => `- [${hub.h1}](${base}/best/${hub.slug}/): ${hub.teaser}`),

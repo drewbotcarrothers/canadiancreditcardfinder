@@ -1,0 +1,436 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Byline from '../../components/Byline.astro';
+import PlaybookCTA from '../../components/PlaybookCTA.astro';
+import { authorJsonLd, publisherJsonLd } from '../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../lib/breadcrumbs';
+import {
+    CARD_IMAGE_HEIGHT,
+    CARD_IMAGE_WIDTH,
+    cardImageSrc,
+    PLACEHOLDER_IMAGE_SRC,
+} from '../../lib/cardImage';
+import { CURATED_MATCHUPS } from '../../lib/comparisons';
+import { lastModified } from '../../lib/contentDates';
+import { getCards, getDataFetchedAt } from '../../lib/data';
+import { getGuides, guidePath } from '../../lib/guides';
+import { HUBS, isHubSlug } from '../../lib/hubs';
+import { renderInlineMarkdown } from '../../lib/inlineMarkdown';
+import {
+    getStoreGuideBySlug,
+    getStoreGuideSlugs,
+    STORE_GUIDES,
+    type AcceptanceStatus,
+} from '../../lib/merchants';
+import type { CreditCard } from '../../lib/types';
+
+export async function getStaticPaths() {
+    return getStoreGuideSlugs().map((slug) => ({
+        params: { slug },
+    }));
+}
+
+const { slug } = Astro.params;
+const store = slug ? getStoreGuideBySlug(slug) : undefined;
+if (!store) {
+    throw new Error(`Unknown store guide: ${slug ?? '(missing)'}`);
+}
+
+const [allCards, allGuides] = await Promise.all([getCards(), getGuides()]);
+const cardBySlug = new Map<string, CreditCard>(allCards.map((c) => [c.slug, c]));
+
+const resolvedPicks = store.topPicks
+    .map((pick) => {
+        const card = cardBySlug.get(pick.slug);
+        if (!card) return null;
+        return { ...pick, card };
+    })
+    .filter((entry): entry is { slug: string; badge: string; why: string; card: CreditCard } => entry !== null);
+
+const relatedMatchups = store.relatedMatchupSlugs
+    .map((mSlug) => CURATED_MATCHUPS.find((m) => m.slug === mSlug))
+    .filter((m): m is (typeof CURATED_MATCHUPS)[number] => Boolean(m));
+
+const relatedHubs = store.relatedHubSlugs
+    .filter((h) => isHubSlug(h))
+    .map((h) => HUBS.find((hub) => hub.slug === h))
+    .filter((h): h is (typeof HUBS)[number] => Boolean(h));
+
+const relatedGuides = store.relatedGuideSlugs
+    .map((gId) => allGuides.find((g) => g.id === gId))
+    .filter((g): g is (typeof allGuides)[number] => Boolean(g));
+
+const otherStores = STORE_GUIDES.filter((s) => s.slug !== store.slug).slice(0, 8);
+
+const updated = lastModified('src/lib/merchants.ts');
+const dataFetchedAt = getDataFetchedAt();
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+function networkCardClasses(status: AcceptanceStatus): string {
+    if (status === 'yes') return 'bg-emerald-50 border-emerald-200 text-emerald-900';
+    if (status === 'online-only') return 'bg-amber-50 border-amber-200 text-amber-900';
+    return 'bg-red-50 border-red-200 text-red-900';
+}
+
+function networkStatusLabel(status: AcceptanceStatus): string {
+    if (status === 'yes') return 'Accepted ✓';
+    if (status === 'online-only') return 'Online Only';
+    return 'Not Accepted ✕';
+}
+
+function groceryCodeBadge(code: 'yes' | 'no' | 'mastercard-only'): { label: string; cls: string } {
+    if (code === 'yes') {
+        return { label: 'Codes as Grocery ✓', cls: 'bg-emerald-100 text-emerald-800' };
+    }
+    if (code === 'mastercard-only') {
+        return { label: 'Codes as Grocery on Mastercard ONLY', cls: 'bg-amber-100 text-amber-900' };
+    }
+    return { label: 'Does NOT Code as Grocery', cls: 'bg-gray-200 text-gray-800' };
+}
+
+const groceryBadge = groceryCodeBadge(store.mccCoding.codesAsGrocery);
+
+const collectionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: store.h1,
+    description: store.description,
+    url: canonical,
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    ...(updated ? { dateModified: updated.toISOString() } : {}),
+    mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: resolvedPicks.length,
+        itemListElement: resolvedPicks.map((pick, index) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            name: pick.card.creditCardName,
+            url: new URL(`/card/${pick.card.slug}/`, Astro.site).href,
+        })),
+    },
+};
+
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: store.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+        },
+    })),
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Best Cards by Store', path: '/store/' },
+        { name: store.shortName, path: `/store/${store.slug}/` },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout title={store.title} description={store.description}>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li>
+                    <a href="/store/" class="text-gray-500 hover:text-red-600 transition-colors">
+                        Best Cards by Store
+                    </a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium">{store.shortName}</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8">
+            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-2">
+                {store.category} · Canadian Store Guide
+            </p>
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                {store.h1}
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl leading-relaxed mb-4">
+                {store.intro}
+            </p>
+            <Byline updated={updated} dataAsOf={dataFetchedAt} />
+        </header>
+
+        <!-- Quick-Scan Network Acceptance + MCC Coding Panel -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-10" aria-label="Acceptance and merchant coding">
+            <div class="lg:col-span-7 bg-white rounded-2xl border border-gray-200 p-5 shadow-sm">
+                <h2 class="text-sm font-bold uppercase tracking-wide text-gray-500 mb-3">
+                    Credit Card Network Acceptance at {store.shortName}
+                </h2>
+                <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-3">
+                    <div class={`rounded-xl border px-2 py-3 sm:p-3 text-center ${networkCardClasses(store.acceptance.visa)}`}>
+                        <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-wide opacity-80">Visa</p>
+                        <p class="text-xs sm:text-sm font-bold mt-1">{networkStatusLabel(store.acceptance.visa)}</p>
+                    </div>
+                    <div class={`rounded-xl border px-2 py-3 sm:p-3 text-center ${networkCardClasses(store.acceptance.mastercard)}`}>
+                        <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-wide opacity-80">Mastercard</p>
+                        <p class="text-xs sm:text-sm font-bold mt-1">{networkStatusLabel(store.acceptance.mastercard)}</p>
+                    </div>
+                    <div class={`rounded-xl border px-2 py-3 sm:p-3 text-center ${networkCardClasses(store.acceptance.amex)}`}>
+                        <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-wide opacity-80">Amex</p>
+                        <p class="text-xs sm:text-sm font-bold mt-1">{networkStatusLabel(store.acceptance.amex)}</p>
+                    </div>
+                </div>
+                <p class="text-sm text-gray-600 leading-relaxed">{store.acceptance.note}</p>
+            </div>
+
+            <div class="lg:col-span-5 bg-white rounded-2xl border border-gray-200 p-5 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                        <h2 class="text-sm font-bold uppercase tracking-wide text-gray-500">
+                            Merchant Category (MCC) Coding
+                        </h2>
+                        <span class={`text-xs font-semibold px-2.5 py-1 rounded-full ${groceryBadge.cls}`}>
+                            {groceryBadge.label}
+                        </span>
+                    </div>
+                    <p class="text-sm font-semibold text-gray-900 mb-1.5">{store.mccCoding.primaryCode}</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">{store.mccCoding.summary}</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-gray-100">
+                    <a
+                        href="/tools/merchant-acceptance/"
+                        class="text-xs font-semibold text-red-600 hover:text-red-700"
+                    >
+                        Check 55+ other Canadian stores in our Acceptance Lookup →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ranked Top Cards from Live Catalog -->
+        <section class="mb-12" aria-labelledby="top-picks-heading">
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-6">
+                <div>
+                    <h2 id="top-picks-heading" class="text-2xl lg:text-3xl font-bold text-gray-900">
+                        Top Credit Cards for {store.shortName}
+                    </h2>
+                    <p class="text-sm text-gray-600 mt-1">
+                        Fees, rates, and active welcome bonuses are pulled live from our Canadian card catalog.
+                    </p>
+                </div>
+                <a
+                    href="/finder/?mode=calculator"
+                    class="text-sm font-semibold text-red-600 hover:text-red-700 shrink-0"
+                >
+                    Calculate exact $/yr for your spend →
+                </a>
+            </div>
+
+            <div class="space-y-5">
+                {resolvedPicks.map(({ card, badge, why }, index) => (
+                    <article class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden hover:border-red-200 transition-colors">
+                        <div class="p-5 lg:p-6 flex flex-col md:flex-row gap-5 items-start">
+                            <a
+                                href={`/card/${card.slug}/`}
+                                class="relative block w-36 sm:w-44 aspect-[250/200] rounded-xl bg-gray-50 border border-gray-100 p-2 shrink-0 mx-auto md:mx-0"
+                            >
+                                <img
+                                    src={cardImageSrc(card.imageFile)}
+                                    alt={`${card.creditCardName} credit card`}
+                                    width={CARD_IMAGE_WIDTH}
+                                    height={CARD_IMAGE_HEIGHT}
+                                    loading={index < 2 ? 'eager' : 'lazy'}
+                                    fetchpriority={index === 0 ? 'high' : undefined}
+                                    decoding="async"
+                                    class="absolute inset-0 w-full h-full object-contain p-1.5"
+                                    onerror={`this.onerror=null;this.src='${PLACEHOLDER_IMAGE_SRC}'`}
+                                />
+                            </a>
+
+                            <div class="flex-1 min-w-0 w-full">
+                                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                                    <span class="inline-flex items-center rounded-full bg-red-50 text-red-700 border border-red-100 px-2.5 py-0.5 text-xs font-bold">
+                                        #{index + 1} · {badge}
+                                    </span>
+                                    <span class="text-xs font-medium text-gray-500">{card.issuer}</span>
+                                </div>
+
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">
+                                    <a href={`/card/${card.slug}/`} class="hover:text-red-600 transition-colors">
+                                        {card.creditCardName}
+                                    </a>
+                                </h3>
+
+                                <p class="text-sm text-gray-700 leading-relaxed mb-4">{why}</p>
+
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 bg-gray-50 rounded-xl p-3 mb-4 text-xs">
+                                    <div>
+                                        <span class="block text-gray-500">Annual Fee</span>
+                                        <span class="font-bold text-gray-900">{card.annualFeeDisplay}</span>
+                                    </div>
+                                    <div>
+                                        <span class="block text-gray-500">Rewards</span>
+                                        <span class="font-semibold text-gray-900 truncate block">
+                                            {card.rewardsProgram || 'Cash Back / Points'}
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <span class="block text-gray-500">Purchase APR</span>
+                                        <span class="font-semibold text-gray-900">
+                                            {card.purchaseInterestRateDisplay || 'See review'}
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <span class="block text-gray-500">Welcome Bonus</span>
+                                        <span class="font-semibold text-gray-900 line-clamp-1">
+                                            {card.welcomeBonus || 'None listed'}
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="flex flex-wrap items-center gap-3">
+                                    <a
+                                        href={`/card/${card.slug}/`}
+                                        class="inline-flex items-center justify-center rounded-lg bg-red-600 hover:bg-red-700 px-4 py-2 text-sm font-semibold text-white transition-colors"
+                                    >
+                                        Full Review &amp; Calculator →
+                                    </a>
+                                    <a
+                                        href={`/tools/credit-card-combo-builder/?a=${card.slug}`}
+                                        class="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white hover:bg-gray-50 px-3.5 py-2 text-xs font-semibold text-gray-700 transition-colors"
+                                    >
+                                        Pair in 2-Card Combo Builder
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                ))}
+            </div>
+        </section>
+
+        <!-- Store Insider Tips -->
+        {store.tips.length > 0 && (
+            <section class="bg-white rounded-2xl border border-gray-200 p-6 lg:p-8 mb-10 shadow-sm">
+                <h2 class="text-2xl font-bold text-gray-900 mb-5">
+                    Tips &amp; Gotchas When Paying at {store.shortName}
+                </h2>
+                <div class="space-y-5">
+                    {store.tips.map((tip) => (
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-1.5">{tip.heading}</h3>
+                            <p
+                                class="text-gray-700 leading-relaxed prose prose-sm max-w-none [&_a]:text-red-600 [&_a]:font-medium [&_a:hover]:underline"
+                                set:html={renderInlineMarkdown(tip.body)}
+                            />
+                        </div>
+                    ))}
+                </div>
+            </section>
+        )}
+
+        <!-- Related Head-to-Head Matchups -->
+        {relatedMatchups.length > 0 && (
+            <section class="mb-10" aria-labelledby="store-matchups-heading">
+                <h2 id="store-matchups-heading" class="text-2xl font-bold text-gray-900 mb-4">
+                    Head-to-Head Comparisons for {store.shortName}
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    {relatedMatchups.map((m) => (
+                        <a
+                            href={`/compare/${m.slug}/`}
+                            class="block bg-white rounded-xl border border-gray-200 p-4 hover:border-red-300 hover:shadow-sm transition-all"
+                        >
+                            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-1">
+                                Head-to-Head
+                            </p>
+                            <h3 class="text-base font-bold text-gray-900 mb-1">
+                                {m.shortA} vs {m.shortB}
+                            </h3>
+                            <p class="text-xs text-gray-600 line-clamp-2">{m.angle}</p>
+                        </a>
+                    ))}
+                </div>
+            </section>
+        )}
+
+        <!-- FAQs -->
+        <section class="bg-white rounded-2xl border border-gray-200 p-6 lg:p-8 mb-10 shadow-sm">
+            <h2 class="text-2xl font-bold text-gray-900 mb-5">
+                Frequently Asked Questions
+            </h2>
+            <div class="divide-y divide-gray-100">
+                {store.faqs.map((faq) => (
+                    <div class="py-4 first:pt-0 last:pb-0">
+                        <h3 class="text-base font-bold text-gray-900 mb-1.5">{faq.question}</h3>
+                        <p class="text-sm text-gray-700 leading-relaxed">{faq.answer}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <!-- Cross-links: Related Hubs, Guides & Other Canadian Stores -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+            <div class="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm">
+                <h2 class="text-lg font-bold text-gray-900 mb-3">Related Category Hubs &amp; Guides</h2>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    {relatedHubs.map((hub) => (
+                        <a
+                            href={`/best/${hub.slug}/`}
+                            class="inline-flex items-center rounded-lg bg-gray-100 hover:bg-red-50 hover:text-red-700 px-3 py-1.5 text-xs font-semibold text-gray-800 transition-colors"
+                        >
+                            {hub.navLabel} →
+                        </a>
+                    ))}
+                </div>
+                {relatedGuides.length > 0 && (
+                    <ul class="space-y-2 border-t border-gray-100 pt-3">
+                        {relatedGuides.map((g) => (
+                            <li>
+                                <a
+                                    href={guidePath(g)}
+                                    class="text-sm font-medium text-red-600 hover:underline"
+                                >
+                                    {g.data.title}
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                )}
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm">
+                <div class="flex items-center justify-between mb-3">
+                    <h2 class="text-lg font-bold text-gray-900">More Canadian Stores</h2>
+                    <a href="/store/" class="text-xs font-semibold text-red-600 hover:underline">
+                        All {STORE_GUIDES.length} stores →
+                    </a>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    {otherStores.map((other) => (
+                        <a
+                            href={`/store/${other.slug}/`}
+                            class="inline-flex items-center rounded-lg border border-gray-200 bg-gray-50 hover:border-red-300 hover:bg-red-50 hover:text-red-700 px-3 py-1.5 text-xs font-medium text-gray-800 transition-colors"
+                        >
+                            {other.shortName}
+                        </a>
+                    ))}
+                </div>
+            </div>
+        </section>
+
+        <p class="text-xs text-gray-500 mb-8">
+            Merchant network acceptance and category codes (MCC) can vary occasionally by franchise location or online vs. in-store checkout. Offers, annual fees, and earn rates change — verify terms with the issuer before applying.
+        </p>
+
+        <PlaybookCTA variant="card" />
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify([collectionJsonLd, faqJsonLd, breadcrumbJsonLd])} />
+</BaseLayout>

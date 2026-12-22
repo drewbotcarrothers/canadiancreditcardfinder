@@ -6,6 +6,7 @@ import { authorJsonLd, publisherJsonLd } from '../../lib/author';
 import { buildBreadcrumbJsonLd } from '../../lib/breadcrumbs';
 import { lastModified } from '../../lib/contentDates';
 import { getDataFetchedAt } from '../../lib/data';
+import { MERCHANT_DIRECTORY, STORE_GUIDES } from '../../lib/merchants';
 
 const dataFetchedAt = getDataFetchedAt();
 const pageUpdated = lastModified('src/pages/tools/index.astro');
@@ -55,6 +56,22 @@ const tools = [
         summary:
             'See how much the standard 2.5% Canadian foreign currency markup costs you on travel abroad and USD online shopping, and compare every 0% FX Canadian card side by side.',
         cta: 'Calculate FX Fees →',
+    },
+    {
+        href: '/tools/merchant-acceptance/',
+        badge: `${MERCHANT_DIRECTORY.length} Stores`,
+        title: 'Store & Amex Acceptance Lookup',
+        summary:
+            `Search ${MERCHANT_DIRECTORY.length} Canadian stores (Costco, Walmart, Loblaws, No Frills, Sobeys, Amazon.ca, Chexy, LCBO) for Visa, Mastercard, and Amex acceptance, grocery MCC coding, and the best card.`,
+        cta: 'Open Store & Amex Lookup →',
+    },
+    {
+        href: '/store/',
+        badge: `${STORE_GUIDES.length} Store Guides`,
+        title: 'Best Credit Cards by Canadian Store',
+        summary:
+            'Deep-dive store guides showing which cards work and earn the most at Costco, Walmart Supercentre, Loblaws, Sobeys/FreshCo, Shoppers Drug Mart, Air Canada, WestJet, and more.',
+        cta: 'Browse Store Guides →',
     },
     {
         href: '/data/credit-card-index/',

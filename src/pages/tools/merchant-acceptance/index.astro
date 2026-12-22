@@ -1,0 +1,204 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import MerchantLookup, { type LookupCardSummary } from '../../../components/MerchantLookup';
+import PlaybookCTA from '../../../components/PlaybookCTA.astro';
+import { authorJsonLd, publisherJsonLd } from '../../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../../lib/breadcrumbs';
+import { getCards } from '../../../lib/data';
+import { MERCHANT_DIRECTORY, STORE_GUIDES } from '../../../lib/merchants';
+
+const allCards = await getCards();
+const neededSlugs = new Set(MERCHANT_DIRECTORY.flatMap((m) => m.topCardSlugs));
+const cardMap: Record<string, LookupCardSummary> = {};
+for (const c of allCards) {
+    if (neededSlugs.has(c.slug)) {
+        cardMap[c.slug] = {
+            slug: c.slug,
+            name: c.creditCardName,
+            annualFeeDisplay: c.annualFeeDisplay,
+        };
+    }
+}
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const faqs = [
+    {
+        question: 'Where is American Express NOT accepted in Canada?',
+        answer: 'The two biggest Canadian gaps for American Express are Costco (Mastercard only in-warehouse; Visa/MC online) and Loblaw grocery banners (Loblaws, No Frills, Real Canadian Superstore, Maxi, Provigo, Fortinos, Zehrs, and T&T Supermarket). Note that Shoppers Drug Mart, Walmart, Sobeys, FreshCo, Safeway, Farm Boy, Metro, Food Basics, Save-On-Foods, Canadian Tire, Tim Hortons, and Amazon.ca all DO accept Amex.',
+    },
+    {
+        question: 'Does Walmart Supercentre code as groceries in Canada?',
+        answer: 'Only on Mastercard. Most Canadian Walmart Supercentre in-store checkouts code as grocery stores (MCC 5411) on Mastercard (earning 5x on MBNA Rewards World Elite and 5% on BMO CashBack World Elite), whereas Visa and American Express exclude Walmart from grocery multipliers.',
+    },
+    {
+        question: 'What is the best backup card to pair with Amex Cobalt in Canada?',
+        answer: 'Pair an Amex Cobalt with a $0 Mastercard that works at both Costco and Loblaws/No Frills — such as the Rogers Red World Elite Mastercard (2%–3% everywhere for Rogers/Fido/Shaw customers), Tangerine Money-Back (2% groceries), or PC World Elite Mastercard (3% at Loblaw stores).',
+    },
+    {
+        question: 'Can I pay rent with a credit card in Canada?',
+        answer: 'Yes, services like Chexy let Canadian tenants pay rent with Visa or American Express (not Mastercard) for a 1.75% fee. Paying with a 4% recurring Visa like Scotia Momentum Visa Infinite nets +2.25% cash back up to the $25,000 annual cap, and rent also makes clearing high-spend welcome bonuses effortless.',
+    },
+];
+
+const webAppJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Canadian Credit Card Store & Amex Acceptance Lookup',
+    description:
+        'Search 57 major Canadian stores, grocers, gas stations, and billers to check Visa, Mastercard, and American Express acceptance, grocery MCC coding, and the best card for each merchant.',
+    url: canonical,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Any',
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'CAD' },
+};
+
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Tools & Calculators', path: '/tools/' },
+        { name: 'Store & Amex Acceptance Lookup', path: '/tools/merchant-acceptance/' },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout
+    title="Canadian Store & Amex Acceptance Lookup (2027) — MCC Coding & Best Card | Credit Card Finder"
+    description="Search 57 Canadian stores (Costco, Walmart, Loblaws, No Frills, Sobeys, Metro, Amazon.ca, Chexy, LCBO) to check Visa, Mastercard, and Amex acceptance, grocery coding, and top credit cards."
+>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li>
+                    <a href="/tools/" class="text-gray-500 hover:text-red-600 transition-colors">
+                        Tools &amp; Calculators
+                    </a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium">Store &amp; Amex Acceptance Lookup</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8">
+            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-2">
+                Free Canadian Merchant Tool
+            </p>
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-3">
+                Canadian Store &amp; Amex Acceptance Lookup (2027)
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl leading-relaxed">
+                Check which networks (Visa, Mastercard, American Express) are accepted, whether a store
+                actually codes as groceries, and which Canadian credit cards earn the highest return
+                across {MERCHANT_DIRECTORY.length} major retailers and billers.
+            </p>
+        </header>
+
+        <MerchantLookup client:load cards={cardMap} />
+
+        <!-- 3 Biggest Canadian MCC & Acceptance Traps -->
+        <section class="mt-12 bg-white rounded-2xl border border-gray-200 p-6 lg:p-8 shadow-sm">
+            <h2 class="text-2xl font-bold text-gray-900 mb-5">
+                The 3 Biggest Credit Card Acceptance &amp; MCC Traps in Canada
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="rounded-xl bg-gray-50 border border-gray-100 p-4">
+                    <p class="text-xs font-bold uppercase tracking-wide text-red-600 mb-1">Trap #1</p>
+                    <h3 class="text-base font-bold text-gray-900 mb-1.5">
+                        Loblaw Grocers Block Amex (Shoppers Doesn’t)
+                    </h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        Loblaws, No Frills, Real Canadian Superstore, Maxi, Provigo, and T&amp;T only take Visa &amp;
+                        Mastercard. Meanwhile, Sobeys, FreshCo, Metro, Food Basics, Save-On-Foods, and Shoppers Drug
+                        Mart all accept Amex.{' '}
+                        <a href="/store/loblaws-no-frills/" class="text-red-600 font-semibold hover:underline">
+                            See Loblaws picks →
+                        </a>
+                    </p>
+                </div>
+                <div class="rounded-xl bg-gray-50 border border-gray-100 p-4">
+                    <p class="text-xs font-bold uppercase tracking-wide text-amber-700 mb-1">Trap #2</p>
+                    <h3 class="text-base font-bold text-gray-900 mb-1.5">
+                        Walmart Only Codes as Grocery on Mastercard
+                    </h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        Walmart accepts all 3 networks, but Visa and Amex exclude Walmart from grocery bonuses.
+                        Only Mastercard codes Walmart Supercentre checkouts as grocery (MCC 5411).{' '}
+                        <a href="/store/walmart-canada/" class="text-red-600 font-semibold hover:underline">
+                            See Walmart picks →
+                        </a>
+                    </p>
+                </div>
+                <div class="rounded-xl bg-gray-50 border border-gray-100 p-4">
+                    <p class="text-xs font-bold uppercase tracking-wide text-gray-700 mb-1">Trap #3</p>
+                    <h3 class="text-base font-bold text-gray-900 mb-1.5">
+                        Costco Never Codes as Grocery (MC Only)
+                    </h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        Costco warehouses accept Mastercard only and code as Wholesale Club (MCC 5300), so flat
+                        base rate rules — Rogers Red World Elite (2%–3%) beats the CIBC Costco MC (1%) in-store.{' '}
+                        <a href="/store/costco-canada/" class="text-red-600 font-semibold hover:underline">
+                            See Costco picks →
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deep-dive store links -->
+        <section class="mt-10 bg-white rounded-2xl border border-gray-200 p-6 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <h2 class="text-xl font-bold text-gray-900">
+                    Full Store-by-Store Credit Card Guides ({STORE_GUIDES.length} Guides)
+                </h2>
+                <a href="/store/" class="text-sm font-semibold text-red-600 hover:underline">
+                    View all store guides →
+                </a>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                {STORE_GUIDES.map((s) => (
+                    <a
+                        href={`/store/${s.slug}/`}
+                        class="inline-flex items-center rounded-lg border border-gray-200 bg-gray-50 hover:border-red-300 hover:bg-red-50 hover:text-red-700 px-3 py-1.5 text-xs font-semibold text-gray-800 transition-colors"
+                    >
+                        {s.shortName}
+                    </a>
+                ))}
+            </div>
+        </section>
+
+        <!-- FAQs -->
+        <section class="mt-10 bg-white rounded-2xl border border-gray-200 p-6 lg:p-8 shadow-sm mb-10">
+            <h2 class="text-2xl font-bold text-gray-900 mb-5">Frequently Asked Questions</h2>
+            <div class="divide-y divide-gray-100">
+                {faqs.map((faq) => (
+                    <div class="py-4 first:pt-0 last:pb-0">
+                        <h3 class="text-base font-bold text-gray-900 mb-1.5">{faq.question}</h3>
+                        <p class="text-sm text-gray-700 leading-relaxed">{faq.answer}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <PlaybookCTA variant="card" />
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify([webAppJsonLd, faqJsonLd, breadcrumbJsonLd])} />
+</BaseLayout>
