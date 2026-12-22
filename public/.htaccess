@@ -7,6 +7,10 @@ AddDefaultCharset UTF-8
 <IfModule mod_rewrite.c>
 RewriteEngine On
 
+# www -> apex, always on https (one hop, works for http:// and https:// www).
+RewriteCond %{HTTP_HOST} ^www\.canadiancreditcardfinder\.com$ [NC]
+RewriteRule ^(.*)$ https://canadiancreditcardfinder.com/$1 [R=301,L]
+
 # Retired URLs that still get Google impressions (one is the 404 in Search Console).
 # BMO AIR MILES Mastercard became the BMO Blue Rewards Mastercard (BMO calls it "formerly AIR MILES").
 RewriteRule ^card/bmo-air-miles-mastercard/?$ https://canadiancreditcardfinder.com/card/bmo-blue-rewards-mastercard/ [R=301,L]
