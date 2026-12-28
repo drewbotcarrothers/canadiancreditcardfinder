@@ -32,7 +32,7 @@ const review: CardEditorialReview = {
         'This is not the no-FX Passport Infinite + card.',
         'Housing-bill earn depends on Casa and a monthly everyday-spend condition.',
         'Supplementary-card fees apply after any first-year waiver.',
-        'The two-year Scotiabank-card exclusion can block the welcome offer.',
+        'The welcome offer excludes people who are, or were, ScotiaGold Passport Visa cardholders in the two years preceding October 29, 2025.',
         'Everyday earn is 1x unless the Casa condition is doing real work.',
     ],
     feesAndValue:
@@ -40,7 +40,7 @@ const review: CardEditorialReview = {
     rewardsExplained:
         'ScotiaGold earns Scene+ points. Everyday purchases earn the base rate. Eligible housing bills paid through Casa can also earn Scene+ with no surcharge when you meet the monthly everyday-spend condition. Redeem Scene+ for travel, groceries, and more at the published value. If you wanted no FX fees, this is the wrong Passport.',
     welcomeBonus:
-        'The live welcome offer is on this page. Scotiabank’s current special offer pairs a Scene+ bonus with a first-year fee waiver, and it typically excludes people who held a Scotiabank personal card in the past two years. Read eligibility before you apply.',
+        'The live welcome offer is on this page. Scotiabank’s current special offer pairs up to 10,000 bonus Scene+ points, earned with at least $2,000 in eligible purchases in the first 3 months, with a first-year fee waiver. It excludes people who are, or were, primary or secondary ScotiaGold Passport Visa cardholders in the two years preceding October 29, 2025. Read eligibility before you apply.',
     faqs: [
         {
             question: 'How does ScotiaGold earn on rent?',
