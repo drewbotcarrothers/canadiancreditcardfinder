@@ -1,0 +1,551 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Byline from '../../components/Byline.astro';
+import PlaybookCTA from '../../components/PlaybookCTA.astro';
+import PointsValueCalculator from '../../components/PointsValueCalculator';
+import { authorJsonLd, publisherJsonLd } from '../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../lib/breadcrumbs';
+import {
+    CARD_IMAGE_HEIGHT,
+    CARD_IMAGE_WIDTH,
+    cardImageSrc,
+    PLACEHOLDER_IMAGE_SRC,
+} from '../../lib/cardImage';
+import { CURATED_MATCHUPS } from '../../lib/comparisons';
+import { lastModified } from '../../lib/contentDates';
+import { getCards, getDataFetchedAt } from '../../lib/data';
+import { getGuides, guidePath } from '../../lib/guides';
+import { HUBS, isHubSlug } from '../../lib/hubs';
+import { renderInlineMarkdown } from '../../lib/inlineMarkdown';
+import { getStoreGuideBySlug } from '../../lib/merchants';
+import { formatCentsPerPoint } from '../../lib/pointValues';
+import {
+    getCalculatorProgramForPillar,
+    getDirectCardsForProgram,
+    getLoyaltyProgramBySlug,
+    getLoyaltyProgramSlugs,
+    getTransferCardsForProgram,
+    LOYALTY_PROGRAMS,
+    type ProgramRedemptionOption,
+} from '../../lib/programs';
+
+export async function getStaticPaths() {
+    return getLoyaltyProgramSlugs().map((slug) => ({
+        params: { slug },
+    }));
+}
+
+const { slug } = Astro.params;
+const program = slug ? getLoyaltyProgramBySlug(slug) : undefined;
+if (!program) {
+    throw new Error(`Unknown loyalty program: ${slug ?? '(missing)'}`);
+}
+
+const [allCards, allGuides] = await Promise.all([getCards(), getGuides()]);
+const calcProgram = getCalculatorProgramForPillar(program);
+const directCards = getDirectCardsForProgram(allCards, program);
+const transferCards = getTransferCardsForProgram(allCards, program);
+
+const relatedMatchups = program.relatedMatchupSlugs
+    .map((mSlug) => CURATED_MATCHUPS.find((m) => m.slug === mSlug))
+    .filter((m): m is (typeof CURATED_MATCHUPS)[number] => Boolean(m));
+
+const relatedHubs = program.relatedHubSlugs
+    .filter((h) => isHubSlug(h))
+    .map((h) => HUBS.find((hub) => hub.slug === h))
+    .filter((h): h is (typeof HUBS)[number] => Boolean(h));
+
+const relatedGuides = program.relatedGuideSlugs
+    .map((gId) => allGuides.find((g) => g.id === gId))
+    .filter((g): g is (typeof allGuides)[number] => Boolean(g));
+
+const relatedStores = program.relatedStoreSlugs
+    .map((sSlug) => getStoreGuideBySlug(sSlug))
+    .filter((s): s is NonNullable<ReturnType<typeof getStoreGuideBySlug>> => Boolean(s));
+
+const otherPrograms = LOYALTY_PROGRAMS.filter((p) => p.slug !== program.slug);
+
+const updated = lastModified('src/lib/programs.ts');
+const dataFetchedAt = getDataFetchedAt();
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+function verdictBadgeClass(verdict: ProgramRedemptionOption['verdict']): string {
+    if (verdict === 'Sweet Spot') return 'bg-emerald-50 text-emerald-800 border-emerald-200';
+    if (verdict === 'Solid Floor') return 'bg-blue-50 text-blue-800 border-blue-200';
+    return 'bg-red-50 text-red-700 border-red-200';
+}
+
+const allListedCards = [...directCards, ...transferCards];
+
+const collectionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: program.h1,
+    description: program.description,
+    url: canonical,
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    ...(updated ? { dateModified: updated.toISOString() } : {}),
+    mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: allListedCards.length,
+        itemListElement: allListedCards.map((card, index) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            name: card.creditCardName,
+            url: new URL(`/card/${card.slug}/`, Astro.site).href,
+        })),
+    },
+};
+
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: program.faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+            '@type': 'Answer',
+            text: faq.answer,
+        },
+    })),
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Loyalty Programs', path: '/programs/' },
+        { name: program.name, path: `/programs/${program.slug}/` },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout title={program.title} description={program.description}>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li>
+                    <a href="/programs/" class="text-gray-500 hover:text-red-600 transition-colors">
+                        Loyalty Programs
+                    </a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium">{program.name}</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8">
+            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-2">
+                {program.category} · Canadian Loyalty Program Pillar
+            </p>
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                {program.h1}
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl leading-relaxed mb-4">
+                {program.intro}
+            </p>
+            <Byline updated={updated} dataAsOf={dataFetchedAt} />
+        </header>
+
+        <!-- Valuation KPIs & Quick Facts -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-5 mb-10" aria-label="Program valuation and quick facts">
+            <div class="lg:col-span-5 bg-white rounded-2xl border border-gray-200 p-5 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h2 class="text-sm font-bold uppercase tracking-wide text-gray-500 mb-3">
+                        2027 CAD Point Valuation
+                    </h2>
+                    <div class="grid grid-cols-2 gap-3 mb-4">
+                        <div class="rounded-xl bg-gray-50 border border-gray-100 p-3.5">
+                            <p class="text-xs font-medium text-gray-500">Conservative Floor</p>
+                            <p class="text-2xl font-bold text-gray-900 mt-0.5">
+                                {calcProgram ? formatCentsPerPoint(calcProgram.floorCents) : '—'}
+                            </p>
+                        </div>
+                        <div class="rounded-xl bg-emerald-50 border border-emerald-100 p-3.5">
+                            <p class="text-xs font-medium text-emerald-800">Typical / Sweet Spot</p>
+                            <p class="text-2xl font-bold text-emerald-900 mt-0.5">
+                                {calcProgram ? formatCentsPerPoint(calcProgram.highCents) : '—'}
+                            </p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        {calcProgram?.basis}
+                    </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-gray-100 flex flex-wrap gap-3 text-xs font-semibold">
+                    <a href="#program-calculator" class="text-red-600 hover:underline">
+                        Calculate your balance ↓
+                    </a>
+                    <a href="#earning-cards" class="text-gray-700 hover:text-red-600">
+                        Jump to {allListedCards.length} earning cards ↓
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-white rounded-2xl border border-gray-200 p-5 shadow-sm">
+                <h2 class="text-sm font-bold uppercase tracking-wide text-gray-500 mb-3">
+                    {program.name} At a Glance
+                </h2>
+                <dl class="space-y-2.5 text-sm">
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-3">
+                        <dt class="sm:col-span-4 font-semibold text-gray-700">Currency type</dt>
+                        <dd class="sm:col-span-8 text-gray-600">{program.quickFacts.currencyType}</dd>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-3 pt-2 border-t border-gray-100">
+                        <dt class="sm:col-span-4 font-semibold text-gray-700">Expiry policy</dt>
+                        <dd class="sm:col-span-8 text-gray-600">{program.quickFacts.expiryRule}</dd>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-3 pt-2 border-t border-gray-100">
+                        <dt class="sm:col-span-4 font-semibold text-gray-700">Transfer partners</dt>
+                        <dd class="sm:col-span-8 text-gray-600">{program.quickFacts.transferPartnersSummary}</dd>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-3 pt-2 border-t border-gray-100">
+                        <dt class="sm:col-span-4 font-semibold text-emerald-800">Best redemption</dt>
+                        <dd class="sm:col-span-8 text-gray-800 font-medium">{program.quickFacts.bestUse}</dd>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-12 gap-1 sm:gap-3 pt-2 border-t border-gray-100">
+                        <dt class="sm:col-span-4 font-semibold text-red-700">Avoid redeeming for</dt>
+                        <dd class="sm:col-span-8 text-gray-600">{program.quickFacts.worstUse}</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- Redemption Options Table -->
+        <section class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden mb-10" aria-labelledby="redemption-options-heading">
+            <div class="p-5 sm:p-6 border-b border-gray-100">
+                <h2 id="redemption-options-heading" class="text-2xl font-bold text-gray-900">
+                    How to Redeem {program.name} Points (Best to Worst)
+                </h2>
+                <p class="text-sm text-gray-600 mt-1">
+                    Compare every major {program.name} redemption path in cents per point (CAD) before spending your balance.
+                </p>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-gray-50 text-xs uppercase tracking-wide text-gray-500 border-b border-gray-200">
+                        <tr>
+                            <th class="px-5 py-3 font-semibold">Redemption Option</th>
+                            <th class="px-4 py-3 font-semibold">Est. Value / Pt</th>
+                            <th class="px-4 py-3 font-semibold">Verdict</th>
+                            <th class="px-5 py-3 font-semibold">What to Know</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        {program.redemptionOptions.map((opt) => (
+                            <tr>
+                                <td class="px-5 py-3.5 font-semibold text-gray-900 min-w-[200px]">
+                                    {opt.method}
+                                </td>
+                                <td class="px-4 py-3.5 font-bold text-gray-900 whitespace-nowrap">
+                                    {opt.centsPerPoint}
+                                </td>
+                                <td class="px-4 py-3.5 whitespace-nowrap">
+                                    <span class={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold ${verdictBadgeClass(opt.verdict)}`}>
+                                        {opt.verdict}
+                                    </span>
+                                </td>
+                                <td class="px-5 py-3.5 text-gray-600 min-w-[240px]">{opt.note}</td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Transfer Partners Table (when applicable) -->
+        {program.transferPartners && program.transferPartners.length > 0 && (
+            <section class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden mb-10" aria-labelledby="transfer-partners-heading">
+                <div class="p-5 sm:p-6 border-b border-gray-100">
+                    <h2 id="transfer-partners-heading" class="text-2xl font-bold text-gray-900">
+                        {program.name} Transfer Partners &amp; Ratios
+                    </h2>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-gray-50 text-xs uppercase tracking-wide text-gray-500 border-b border-gray-200">
+                            <tr>
+                                <th class="px-5 py-3 font-semibold">Partner</th>
+                                <th class="px-4 py-3 font-semibold">Transfer Ratio</th>
+                                <th class="px-5 py-3 font-semibold">Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-100">
+                            {program.transferPartners.map((tp) => (
+                                <tr>
+                                    <td class="px-5 py-3.5 font-semibold text-gray-900">{tp.partner}</td>
+                                    <td class="px-4 py-3.5 font-bold text-red-700 whitespace-nowrap">{tp.ratio}</td>
+                                    <td class="px-5 py-3.5 text-gray-600">{tp.note}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        )}
+
+        <!-- Live Embedded Points Value Calculator pre-selected to this program -->
+        <section id="program-calculator" class="mb-12 scroll-mt-20" aria-labelledby="calc-heading">
+            <div class="mb-4">
+                <h2 id="calc-heading" class="text-2xl font-bold text-gray-900">
+                    {program.name} Points Value &amp; Redemption Calculator
+                </h2>
+                <p class="text-sm text-gray-600 mt-1">
+                    Convert your {program.name} balance to CAD or switch to the Redemption CPP Checker to grade a specific flight or hotel booking.
+                </p>
+            </div>
+            <PointsValueCalculator client:visible initialProgramId={program.calculatorId} />
+        </section>
+
+        <!-- Direct Earning Cards from Live Catalog -->
+        <section id="earning-cards" class="mb-12 scroll-mt-20" aria-labelledby="direct-cards-heading">
+            <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2 mb-5">
+                <div>
+                    <h2 id="direct-cards-heading" class="text-2xl lg:text-3xl font-bold text-gray-900">
+                        Canadian Credit Cards Earning {program.name} ({directCards.length})
+                    </h2>
+                    <p class="text-sm text-gray-600 mt-1">
+                        Live fees, APRs, and active welcome bonuses pulled directly from our Canadian catalog.
+                    </p>
+                </div>
+                <a href="/finder/?mode=calculator" class="text-sm font-semibold text-red-600 hover:underline shrink-0">
+                    Rank these by your monthly spend →
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                {directCards.map((card, index) => (
+                    <article class="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm hover:border-red-200 transition-colors flex flex-col justify-between gap-4">
+                        <div class="flex gap-4 items-start">
+                            <a
+                                href={`/card/${card.slug}/`}
+                                class="relative block w-28 sm:w-32 aspect-[250/200] rounded-xl bg-gray-50 border border-gray-100 p-2 shrink-0"
+                            >
+                                <img
+                                    src={cardImageSrc(card.imageFile)}
+                                    alt={`${card.creditCardName} credit card`}
+                                    width={CARD_IMAGE_WIDTH}
+                                    height={CARD_IMAGE_HEIGHT}
+                                    loading={index < 2 ? 'eager' : 'lazy'}
+                                    decoding="async"
+                                    class="absolute inset-0 w-full h-full object-contain p-1"
+                                    onerror={`this.onerror=null;this.src='${PLACEHOLDER_IMAGE_SRC}'`}
+                                />
+                            </a>
+                            <div class="min-w-0 flex-1">
+                                <p class="text-xs font-semibold text-gray-500">{card.issuer}</p>
+                                <h3 class="text-lg font-bold text-gray-900 leading-snug mt-0.5 mb-2">
+                                    <a href={`/card/${card.slug}/`} class="hover:text-red-600 transition-colors">
+                                        {card.creditCardName}
+                                    </a>
+                                </h3>
+                                <div class="flex flex-wrap gap-2 text-xs">
+                                    <span class="rounded-md bg-gray-100 px-2 py-0.5 font-semibold text-gray-900">
+                                        Fee: {card.annualFeeDisplay}
+                                    </span>
+                                    {card.purchaseInterestRateDisplay && (
+                                        <span class="rounded-md bg-gray-100 px-2 py-0.5 font-medium text-gray-700">
+                                            APR: {card.purchaseInterestRateDisplay}
+                                        </span>
+                                    )}
+                                </div>
+                            </div>
+                        </div>
+
+                        {card.welcomeBonus && (
+                            <p class="text-xs text-gray-700 bg-red-50/60 border border-red-100 rounded-lg px-3 py-2 line-clamp-2">
+                                <span class="font-semibold text-red-800">Welcome offer:</span> {card.welcomeBonus}
+                            </p>
+                        )}
+
+                        <div class="flex flex-wrap items-center gap-2 pt-2 border-t border-gray-100">
+                            <a
+                                href={`/card/${card.slug}/`}
+                                class="inline-flex items-center justify-center rounded-lg bg-red-600 hover:bg-red-700 px-3.5 py-2 text-xs font-semibold text-white transition-colors"
+                            >
+                                Full Review &amp; Calculator →
+                            </a>
+                            <a
+                                href={`/tools/credit-card-combo-builder/?a=${card.slug}`}
+                                class="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white hover:bg-gray-50 px-3 py-2 text-xs font-semibold text-gray-700 transition-colors"
+                            >
+                                Build 2-Card Combo
+                            </a>
+                        </div>
+                    </article>
+                ))}
+            </div>
+        </section>
+
+        <!-- Transfer Cards Block (for Aeroplan, WestJet, Marriott Bonvoy) -->
+        {transferCards.length > 0 && (
+            <section class="mb-12 bg-gray-50 rounded-2xl border border-gray-200 p-5 sm:p-6" aria-labelledby="transfer-cards-heading">
+                <h2 id="transfer-cards-heading" class="text-2xl font-bold text-gray-900 mb-2">
+                    Transfer Cards That Earn Into {program.name} ({transferCards.length})
+                </h2>
+                {program.transferCardsNote && (
+                    <p class="text-sm text-gray-700 mb-5 max-w-3xl">{program.transferCardsNote}</p>
+                )}
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    {transferCards.map((card) => (
+                        <a
+                            href={`/card/${card.slug}/`}
+                            class="group bg-white rounded-xl border border-gray-200 p-4 flex items-center gap-4 hover:border-red-300 transition-colors"
+                        >
+                            <div class="relative w-20 aspect-[250/200] rounded-lg bg-gray-50 border border-gray-100 p-1 shrink-0">
+                                <img
+                                    src={cardImageSrc(card.imageFile)}
+                                    alt={`${card.creditCardName} credit card`}
+                                    width={CARD_IMAGE_WIDTH}
+                                    height={CARD_IMAGE_HEIGHT}
+                                    loading="lazy"
+                                    decoding="async"
+                                    class="absolute inset-0 w-full h-full object-contain p-0.5"
+                                    onerror={`this.onerror=null;this.src='${PLACEHOLDER_IMAGE_SRC}'`}
+                                />
+                            </div>
+                            <div class="min-w-0">
+                                <p class="text-xs text-gray-500 font-medium">{card.issuer} · {card.annualFeeDisplay}</p>
+                                <h3 class="text-base font-bold text-gray-900 group-hover:text-red-600 transition-colors truncate">
+                                    {card.creditCardName}
+                                </h3>
+                                <p class="text-xs text-gray-600 mt-0.5 line-clamp-1">
+                                    {card.welcomeBonus || card.rewardsProgram}
+                                </p>
+                            </div>
+                        </a>
+                    ))}
+                </div>
+            </section>
+        )}
+
+        <!-- Strategy Sections -->
+        {program.strategySections.length > 0 && (
+            <section class="bg-white rounded-2xl border border-gray-200 p-6 lg:p-8 mb-10 shadow-sm">
+                <h2 class="text-2xl font-bold text-gray-900 mb-5">
+                    Canadian {program.name} Strategy &amp; Sweet Spots
+                </h2>
+                <div class="space-y-5">
+                    {program.strategySections.map((sec) => (
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900 mb-1.5">{sec.heading}</h3>
+                            <p
+                                class="text-gray-700 leading-relaxed prose prose-sm max-w-none [&_a]:text-red-600 [&_a]:font-medium [&_a:hover]:underline"
+                                set:html={renderInlineMarkdown(sec.body)}
+                            />
+                        </div>
+                    ))}
+                </div>
+            </section>
+        )}
+
+        <!-- Related Head-to-Head Matchups -->
+        {relatedMatchups.length > 0 && (
+            <section class="mb-10" aria-labelledby="prog-matchups-heading">
+                <h2 id="prog-matchups-heading" class="text-2xl font-bold text-gray-900 mb-4">
+                    Top {program.name} Head-to-Head Comparisons
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    {relatedMatchups.map((m) => (
+                        <a
+                            href={`/compare/${m.slug}/`}
+                            class="block bg-white rounded-xl border border-gray-200 p-4 hover:border-red-300 hover:shadow-sm transition-all"
+                        >
+                            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-1">
+                                Head-to-Head
+                            </p>
+                            <h3 class="text-base font-bold text-gray-900 mb-1">
+                                {m.shortA} vs {m.shortB}
+                            </h3>
+                            <p class="text-xs text-gray-600 line-clamp-2">{m.angle}</p>
+                        </a>
+                    ))}
+                </div>
+            </section>
+        )}
+
+        <!-- FAQs -->
+        <section class="bg-white rounded-2xl border border-gray-200 p-6 lg:p-8 mb-10 shadow-sm">
+            <h2 class="text-2xl font-bold text-gray-900 mb-5">
+                {program.name} Frequently Asked Questions
+            </h2>
+            <div class="divide-y divide-gray-100">
+                {program.faqs.map((faq) => (
+                    <div class="py-4 first:pt-0 last:pb-0">
+                        <h3 class="text-base font-bold text-gray-900 mb-1.5">{faq.question}</h3>
+                        <p class="text-sm text-gray-700 leading-relaxed">{faq.answer}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <!-- Cross-links: Hubs, Stores, Guides & Other Loyalty Programs -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-10">
+            <div class="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm">
+                <h2 class="text-lg font-bold text-gray-900 mb-3">Related Hubs, Stores &amp; Guides</h2>
+                <div class="flex flex-wrap gap-2 mb-4">
+                    {relatedHubs.map((hub) => (
+                        <a
+                            href={`/best/${hub.slug}/`}
+                            class="inline-flex items-center rounded-lg bg-gray-100 hover:bg-red-50 hover:text-red-700 px-3 py-1.5 text-xs font-semibold text-gray-800 transition-colors"
+                        >
+                            {hub.navLabel} →
+                        </a>
+                    ))}
+                    {relatedStores.map((st) => (
+                        <a
+                            href={`/store/${st.slug}/`}
+                            class="inline-flex items-center rounded-lg border border-gray-200 bg-white hover:border-red-300 hover:text-red-700 px-3 py-1.5 text-xs font-semibold text-gray-700 transition-colors"
+                        >
+                            {st.shortName}
+                        </a>
+                    ))}
+                </div>
+                {relatedGuides.length > 0 && (
+                    <ul class="space-y-2 border-t border-gray-100 pt-3">
+                        {relatedGuides.map((g) => (
+                            <li>
+                                <a href={guidePath(g)} class="text-sm font-medium text-red-600 hover:underline">
+                                    {g.data.title}
+                                </a>
+                            </li>
+                        ))}
+                    </ul>
+                )}
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm">
+                <div class="flex items-center justify-between mb-3">
+                    <h2 class="text-lg font-bold text-gray-900">Other Canadian Loyalty Programs</h2>
+                    <a href="/programs/" class="text-xs font-semibold text-red-600 hover:underline">
+                        Compare all {LOYALTY_PROGRAMS.length} →
+                    </a>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    {otherPrograms.map((other) => (
+                        <a
+                            href={`/programs/${other.slug}/`}
+                            class="inline-flex items-center rounded-lg border border-gray-200 bg-gray-50 hover:border-red-300 hover:bg-red-50 hover:text-red-700 px-3 py-1.5 text-xs font-medium text-gray-800 transition-colors"
+                        >
+                            {other.name}
+                        </a>
+                    ))}
+                </div>
+            </div>
+        </section>
+
+        <p class="text-xs text-gray-500 mb-8">
+            Loyalty program redemption rules, transfer partners, and card earn rates change without notice. Point valuations reflect conservative Canadian benchmarks and are general information, not financial advice.
+        </p>
+
+        <PlaybookCTA variant="card" />
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify([collectionJsonLd, faqJsonLd, breadcrumbJsonLd])} />
+</BaseLayout>

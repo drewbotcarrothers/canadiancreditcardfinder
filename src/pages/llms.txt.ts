@@ -5,6 +5,7 @@ import { getGuides, guidePath } from '../lib/guides';
 import { HUBS } from '../lib/hubs';
 import { ISSUER_HUBS } from '../lib/issuers';
 import { MERCHANT_DIRECTORY, STORE_GUIDES } from '../lib/merchants';
+import { LOYALTY_PROGRAMS } from '../lib/programs';
 import { getStackPersonas, stackPath } from '../lib/stacks';
 
 /**
@@ -33,6 +34,10 @@ export const GET: APIRoute = async ({ site }) => {
         `- [Active Canadian Credit Card Welcome Bonuses](${base}/credit-card-offers/): Filterable tracker of live Canadian welcome bonuses, First-Year-Free waivers, and apply-by deadlines.`,
         `- [No Foreign Transaction Fee Credit Cards](${base}/no-foreign-transaction-fee-credit-cards/): Complete live list of Canadian cards charging 0% FX fees.`,
         `- [Canadian Credit Card Index & CSV](${base}/data/credit-card-index/): Median annual fees, median APRs, issuer counts, and downloadable open CSV.`,
+        '',
+        `## Canadian Loyalty Program Pillar Hubs (${LOYALTY_PROGRAMS.length} Programs)`,
+        `- [All Canadian Loyalty Programs & 2027 Valuation Chart](${base}/programs/): Side-by-side cent-per-point floors, sweet spots, transfer partners, and earning cards.`,
+        ...LOYALTY_PROGRAMS.map((p) => `- [${p.h1}](${base}/programs/${p.slug}/): ${p.quickFacts.bestUse}`),
         '',
         `## Best Credit Cards by Canadian Store (${STORE_GUIDES.length} Guides)`,
         `- [All Canadian Store Guides](${base}/store/): Acceptance and MCC grocery-coding guides across major Canadian retailers.`,

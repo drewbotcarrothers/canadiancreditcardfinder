@@ -7,6 +7,7 @@ import { getIssuerHubSlugs } from '../lib/issuers';
 import { isIndexableIssuer } from '../lib/issuerGuides';
 import { CURATED_MATCHUPS } from '../lib/comparisons';
 import { STORE_GUIDES } from '../lib/merchants';
+import { LOYALTY_PROGRAMS } from '../lib/programs';
 import { lastModified, latestDate, reviewSourceFile } from '../lib/contentDates';
 
 // Per-page <lastmod> from the git history of each page's own source files. Falls back to the
@@ -68,6 +69,13 @@ export const GET: APIRoute = async ({ site }) => {
             lastmod: dateOf('src/lib/merchants.ts', 'src/pages/store/[slug].astro'),
             changefreq: 'weekly',
             priority: '0.8',
+        })),
+        { loc: `${baseUrl}/programs/`, lastmod: dateOf('src/pages/programs/index.astro', 'src/lib/programs.ts'), changefreq: 'weekly', priority: '0.9' },
+        ...LOYALTY_PROGRAMS.map((program) => ({
+            loc: `${baseUrl}/programs/${program.slug}/`,
+            lastmod: dateOf('src/lib/programs.ts', 'src/pages/programs/[slug].astro', 'src/lib/pointValues.ts'),
+            changefreq: 'weekly',
+            priority: '0.9',
         })),
         // Bank pages with editorial content are indexable.
         ...getIssuerHubSlugs()

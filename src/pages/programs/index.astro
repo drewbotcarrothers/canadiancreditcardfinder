@@ -1,0 +1,208 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PlaybookCTA from '../../components/PlaybookCTA.astro';
+import { authorJsonLd, publisherJsonLd } from '../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../lib/breadcrumbs';
+import { lastModified } from '../../lib/contentDates';
+import { getCards } from '../../lib/data';
+import { formatCentsPerPoint } from '../../lib/pointValues';
+import {
+    getCalculatorProgramForPillar,
+    getDirectCardsForProgram,
+    getTransferCardsForProgram,
+    LOYALTY_PROGRAMS,
+    PROGRAM_CATEGORIES,
+} from '../../lib/programs';
+
+const cards = await getCards();
+const updated = lastModified('src/lib/programs.ts');
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const enrichedPrograms = LOYALTY_PROGRAMS.map((program) => {
+    const calc = getCalculatorProgramForPillar(program);
+    const directCards = getDirectCardsForProgram(cards, program);
+    const transferCards = getTransferCardsForProgram(cards, program);
+    return {
+        program,
+        calc,
+        directCount: directCards.length,
+        transferCount: transferCards.length,
+    };
+});
+
+const grouped = PROGRAM_CATEGORIES.map((category) => ({
+    category,
+    items: enrichedPrograms.filter((item) => item.program.category === category),
+})).filter((g) => g.items.length > 0);
+
+const collectionJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Canadian Credit Card Loyalty Programs & Point Values (2027)',
+    description:
+        'Compare all 10 major Canadian credit card loyalty programs: Aeroplan, Amex Membership Rewards, RBC Avion, CIBC Aventura, Scene+, TD Rewards, WestJet Rewards, BMO Rewards, PC Optimum, and Marriott Bonvoy.',
+    url: canonical,
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    ...(updated ? { dateModified: updated.toISOString() } : {}),
+    mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: LOYALTY_PROGRAMS.length,
+        itemListElement: LOYALTY_PROGRAMS.map((p, index) => ({
+            '@type': 'ListItem',
+            position: index + 1,
+            name: p.h1,
+            url: new URL(`/programs/${p.slug}/`, Astro.site).href,
+        })),
+    },
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Loyalty Programs', path: '/programs/' },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout
+    title="Canadian Credit Card Loyalty Programs & Points Guide (2027) | Credit Card Finder"
+    description="Compare all 10 major Canadian points programs — Aeroplan, Amex MR, RBC Avion, CIBC Aventura, Scene+, TD Rewards, WestJet, BMO Rewards, PC Optimum & Marriott Bonvoy — with live CAD valuations and earning cards."
+>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex items-center space-x-2 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium">Loyalty Programs</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8">
+            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-2">
+                Canadian Points &amp; Miles Pillars
+            </p>
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                Canadian Credit Card Loyalty Programs (2027)
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl leading-relaxed">
+                Every Canadian points currency has a different cent-per-point floor, sweet-spot ceiling,
+                and transfer partner list. Explore our {LOYALTY_PROGRAMS.length} pillar guides below to
+                see real CAD valuations, redemption tables, and every live Canadian card earning each currency.
+            </p>
+        </header>
+
+        <!-- Quick-reference valuation comparison table -->
+        <section class="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden mb-10" aria-labelledby="valuation-table-heading">
+            <div class="p-5 sm:p-6 border-b border-gray-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                <div>
+                    <h2 id="valuation-table-heading" class="text-xl font-bold text-gray-900">
+                        2027 Canadian Credit Card Points Value Chart
+                    </h2>
+                    <p class="text-sm text-gray-600 mt-0.5">
+                        Conservative published floors beside realistic travel sweet-spot estimates in CAD.
+                    </p>
+                </div>
+                <a
+                    href="/tools/points-value-calculator/"
+                    class="inline-flex items-center justify-center rounded-lg bg-red-600 hover:bg-red-700 px-4 py-2 text-sm font-semibold text-white transition-colors shrink-0"
+                >
+                    Open Points Value Calculator →
+                </a>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-sm">
+                    <thead class="bg-gray-50 text-xs uppercase tracking-wide text-gray-500 border-b border-gray-200">
+                        <tr>
+                            <th class="px-5 py-3 font-semibold">Program</th>
+                            <th class="px-4 py-3 font-semibold">Valuation Range</th>
+                            <th class="px-4 py-3 font-semibold">Floor</th>
+                            <th class="px-4 py-3 font-semibold">Live Earning Cards</th>
+                            <th class="px-4 py-3 font-semibold">Best Use</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        {enrichedPrograms.map(({ program, calc, directCount, transferCount }) => (
+                            <tr class="hover:bg-gray-50/70 transition-colors">
+                                <td class="px-5 py-3.5 font-bold text-gray-900 whitespace-nowrap">
+                                    <a href={`/programs/${program.slug}/`} class="text-red-700 hover:underline">
+                                        {program.name}
+                                    </a>
+                                </td>
+                                <td class="px-4 py-3.5 font-semibold text-gray-900 whitespace-nowrap">
+                                    {calc?.rangeDisplay ?? 'Variable'}
+                                </td>
+                                <td class="px-4 py-3.5 text-gray-700 whitespace-nowrap">
+                                    {calc ? formatCentsPerPoint(calc.floorCents) : '—'}
+                                </td>
+                                <td class="px-4 py-3.5 text-gray-700 whitespace-nowrap">
+                                    {directCount} direct{transferCount > 0 ? ` + ${transferCount} transfer` : ''}
+                                </td>
+                                <td class="px-4 py-3.5 text-gray-600 min-w-[240px]">
+                                    {program.quickFacts.bestUse}
+                                </td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Categorized Program Cards -->
+        <div class="space-y-10">
+            {grouped.map((group) => (
+                <section aria-labelledby={`prog-${group.category.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}>
+                    <h2
+                        id={`prog-${group.category.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`}
+                        class="text-2xl font-bold text-gray-900 mb-4"
+                    >
+                        {group.category}
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                        {group.items.map(({ program, calc, directCount, transferCount }) => (
+                            <a
+                                href={`/programs/${program.slug}/`}
+                                class="group flex flex-col justify-between bg-white rounded-2xl border border-gray-200 p-5 shadow-sm hover:border-red-300 hover:shadow-md transition-all"
+                            >
+                                <div>
+                                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                                        <span class="inline-flex items-center rounded-full bg-red-50 text-red-700 border border-red-100 px-2.5 py-0.5 text-xs font-bold">
+                                            {calc?.rangeDisplay ?? 'Variable'}
+                                        </span>
+                                        <span class="text-xs font-medium text-gray-500">
+                                            {directCount}{transferCount > 0 ? `+${transferCount}` : ''} cards
+                                        </span>
+                                    </div>
+                                    <h3 class="text-xl font-bold text-gray-900 group-hover:text-red-600 transition-colors mb-2">
+                                        {program.name}
+                                    </h3>
+                                    <p class="text-sm text-gray-600 leading-relaxed mb-3 line-clamp-3">
+                                        {program.intro}
+                                    </p>
+                                </div>
+                                <div class="pt-3 border-t border-gray-100 flex items-center justify-between text-xs font-semibold">
+                                    <span class="text-gray-500">
+                                        Transfers, sweet spots &amp; calculator
+                                    </span>
+                                    <span class="text-red-600 group-hover:translate-x-0.5 transition-transform">
+                                        Open guide →
+                                    </span>
+                                </div>
+                            </a>
+                        ))}
+                    </div>
+                </section>
+            ))}
+        </div>
+
+        <div class="mt-12">
+            <PlaybookCTA variant="card" />
+        </div>
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify([collectionJsonLd, breadcrumbJsonLd])} />
+</BaseLayout>

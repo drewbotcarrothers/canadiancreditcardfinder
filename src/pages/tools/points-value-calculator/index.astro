@@ -15,6 +15,10 @@ import {
     formatCentsPerPoint,
     pointsValueCad,
 } from '../../../lib/pointValues';
+import { LOYALTY_PROGRAMS } from '../../../lib/programs';
+
+const pillarByCalcId = new Map(LOYALTY_PROGRAMS.map((p) => [p.calculatorId, `/programs/${p.slug}/`]));
+const programPillarHref = (calcId: string, fallback: string) => pillarByCalcId.get(calcId) ?? fallback;
 
 const guides = await getGuides();
 const pointsGuide = guides.find((guide) => guide.id === 'credit-card-points-value-canada');
@@ -190,7 +194,7 @@ const tdClass = 'py-3 pr-4 align-top text-gray-900';
                                     <tr class="border-b border-gray-100">
                                         <th scope="row" class={`${tdClass} font-semibold whitespace-nowrap`}>
                                             <a
-                                                href={program.topCardHref}
+                                                href={programPillarHref(program.id, program.topCardHref)}
                                                 class="text-gray-900 hover:text-red-600 transition-colors"
                                             >
                                                 {program.name}
@@ -236,7 +240,7 @@ const tdClass = 'py-3 pr-4 align-top text-gray-900';
                                     <tr class="border-b border-gray-100">
                                         <th scope="row" class={`${tdClass} font-semibold whitespace-nowrap`}>
                                             <a
-                                                href={program.topCardHref}
+                                                href={programPillarHref(program.id, program.topCardHref)}
                                                 class="text-gray-900 hover:text-red-600 transition-colors"
                                             >
                                                 {program.name}
