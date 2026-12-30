@@ -122,7 +122,12 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd(
 );
 ---
 
-<BaseLayout title={program.title} description={program.description}>
+<BaseLayout
+    title={program.title}
+    description={program.description}
+    image={`/og/programs/${program.slug}.png`}
+    imageAlt={program.h1}
+>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <nav class="mb-6" aria-label="Breadcrumb">
             <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">

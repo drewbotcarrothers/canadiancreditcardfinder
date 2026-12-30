@@ -7,7 +7,7 @@ export const GET: APIRoute = async ({ site }) => {
     return new Response(cardIndexToCsv(index.rows), {
         headers: {
             'Content-Type': 'text/csv; charset=utf-8',
-            'Content-Disposition': 'attachment; filename="credit-card-index-2026-q4.csv"',
+            'Content-Disposition': 'attachment; filename="credit-card-index-2027-q1.csv"',
         },
     });
 };

@@ -123,7 +123,12 @@ const videoJsonLd = videos.map((v) => buildVideoObjectJsonLd(v));
 const jsonLd = [articleJsonLd, faqJsonLd, breadcrumbJsonLd, ...videoJsonLd];
 ---
 
-<BaseLayout title={built.seoTitle} description={built.metaDescription}>
+<BaseLayout
+    title={built.seoTitle}
+    description={built.metaDescription}
+    image={`/og/compare/${matchup.slug}.png`}
+    imageAlt={`${matchup.shortA} vs ${matchup.shortB} comparison`}
+>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <nav class="mb-6" aria-label="Breadcrumb">
             <ol class="flex items-center space-x-2 text-sm">

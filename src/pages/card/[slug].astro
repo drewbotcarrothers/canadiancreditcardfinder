@@ -121,7 +121,12 @@ const breadcrumbJsonLd = buildBreadcrumbJsonLd(
 const jsonLd = [productJsonLd, articleJsonLd, faqJsonLd, breadcrumbJsonLd].filter(Boolean);
 ---
 
-<BaseLayout title={title} description={description}>
+<BaseLayout
+    title={title}
+    description={description}
+    image={`/og/card/${card.slug}.png`}
+    imageAlt={`${card.creditCardName} — 2027 Canadian Review`}
+>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <nav class="mb-6" aria-label="Breadcrumb">
             <ol class="flex items-center space-x-2 text-sm">

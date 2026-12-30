@@ -10,6 +10,7 @@ import { lastModified, latestDate } from '../../lib/contentDates';
 import { getCardsForIssuerHub, getDataFetchedAt } from '../../lib/data';
 import { getRelatedGuidesForIssuer } from '../../lib/guides';
 import { getIssuerHubBySlug, getIssuerHubSlugs, isIssuerHubSlug } from '../../lib/issuers';
+import { getIssuerCategoryPagesForIssuer } from '../../lib/issuerCategories';
 import { getIssuerGuide } from '../../lib/issuerGuides';
 import { renderInlineMarkdown } from '../../lib/inlineMarkdown';
 import { isUsDollarCard } from '../../lib/hubs';
@@ -173,10 +174,18 @@ const breadcrumbJsonLd = {
         { '@type': 'ListItem', position: 2, name: hub.h1, item: canonical },
     ],
 };
+const categorySubPages = getIssuerCategoryPagesForIssuer(issuer);
 const jsonLd = [collectionJsonLd, faqJsonLd, breadcrumbJsonLd].filter(Boolean);
 ---
 
-<BaseLayout title={hub.title} description={hub.description} noindex={!indexable} noAds>
+<BaseLayout
+    title={hub.title}
+    description={hub.description}
+    image={`/og/issuer/${issuer}.png`}
+    imageAlt={hub.h1}
+    noindex={!indexable}
+    noAds
+>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <nav class="mb-6" aria-label="Breadcrumb">
             <ol class="flex items-center space-x-2 text-sm">
@@ -208,6 +217,21 @@ const jsonLd = [collectionJsonLd, faqJsonLd, breadcrumbJsonLd].filter(Boolean);
                 )
             }
             {indexable && <Byline updated={issuerUpdated} dataAsOf={dataFetchedAt} class="mt-4" />}
+            {categorySubPages.length > 0 && (
+                <div class="mt-5 flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-semibold uppercase tracking-wide text-gray-500 mr-1">
+                        Browse {hub.navLabel} by category:
+                    </span>
+                    {categorySubPages.map((sub) => (
+                        <a
+                            href={`/issuer/${sub.issuer}/${sub.category}/`}
+                            class="inline-flex items-center rounded-lg border border-gray-200 bg-white hover:border-red-300 hover:bg-red-50 hover:text-red-700 px-3 py-1.5 text-xs font-semibold text-gray-800 transition-colors"
+                        >
+                            {sub.categoryLabel} →
+                        </a>
+                    ))}
+                </div>
+            )}
         </header>
 
         {

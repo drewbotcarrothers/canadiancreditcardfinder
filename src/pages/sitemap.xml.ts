@@ -4,6 +4,7 @@ import { getGuides, guidePath } from '../lib/guides';
 import { getStackPersonas, stackPath } from '../lib/stacks';
 import { HUBS } from '../lib/hubs';
 import { getIssuerHubSlugs } from '../lib/issuers';
+import { ISSUER_CATEGORY_PAGES } from '../lib/issuerCategories';
 import { isIndexableIssuer } from '../lib/issuerGuides';
 import { CURATED_MATCHUPS } from '../lib/comparisons';
 import { STORE_GUIDES } from '../lib/merchants';
@@ -62,6 +63,7 @@ export const GET: APIRoute = async ({ site }) => {
         { loc: `${baseUrl}/tools/points-value-calculator/`, lastmod: dateOf('src/pages/tools/points-value-calculator/index.astro', 'src/lib/pointValues.ts', 'src/content/guides/credit-card-points-value-canada.md'), changefreq: 'monthly', priority: '0.8' },
         { loc: `${baseUrl}/tools/balance-transfer-calculator/`, lastmod: dateOf('src/pages/tools/balance-transfer-calculator/index.astro', 'src/components/BalanceTransferCalculator.tsx'), changefreq: 'monthly', priority: '0.8' },
         { loc: `${baseUrl}/tools/fx-fee-calculator/`, lastmod: dateOf('src/pages/tools/fx-fee-calculator/index.astro', 'src/components/FxFeeCalculator.tsx'), changefreq: 'monthly', priority: '0.8' },
+        { loc: `${baseUrl}/tools/annual-fee-calculator/`, lastmod: dateOf('src/pages/tools/annual-fee-calculator/index.astro', 'src/components/AnnualFeeCalculator.tsx'), changefreq: 'monthly', priority: '0.8' },
         { loc: `${baseUrl}/tools/merchant-acceptance/`, lastmod: dateOf('src/pages/tools/merchant-acceptance/index.astro', 'src/components/MerchantLookup.tsx', 'src/lib/merchants.ts'), changefreq: 'weekly', priority: '0.9' },
         { loc: `${baseUrl}/store/`, lastmod: dateOf('src/pages/store/index.astro', 'src/lib/merchants.ts'), changefreq: 'weekly', priority: '0.9' },
         ...STORE_GUIDES.map((store) => ({
@@ -86,6 +88,12 @@ export const GET: APIRoute = async ({ site }) => {
                 changefreq: 'weekly',
                 priority: '0.8',
             })),
+        ...ISSUER_CATEGORY_PAGES.map((entry) => ({
+            loc: `${baseUrl}/issuer/${entry.issuer}/${entry.category}/`,
+            lastmod: dateOf('src/lib/issuerCategories.ts', 'src/pages/issuer/[issuer]/[category].astro'),
+            changefreq: 'weekly',
+            priority: '0.8',
+        })),
         ...guides.map((guide) => ({
             loc: `${baseUrl}${guidePath(guide)}`,
             lastmod: (latestDate(lastModified(`src/content/guides/${guide.id}.md`), guide.data.updatedAt) ?? guide.data.publishedAt ?? buildTime).toISOString(),

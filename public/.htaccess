@@ -21,6 +21,7 @@ RewriteRule ^card/scotiabank-scene-visa-card/?$ https://canadiancreditcardfinder
 RewriteRule ^card/scotia-momentum-visa-infinite-card/?$ https://canadiancreditcardfinder.com/card/scotia-momentum-visa-infinite-plus-card/ [R=301,L]
 RewriteRule ^card/scotiabank-passport-visa-infinite-card/?$ https://canadiancreditcardfinder.com/card/scotiabank-passport-visa-infinite-plus-card/ [R=301,L]
 RewriteRule ^guides/are-premium-credit-card-worth-it-canada/?$ https://canadiancreditcardfinder.com/guides/are-premium-credit-cards-worth-it-canada/ [R=301,L]
+RewriteRule ^data/credit-card-index-2026-q4\.csv$ https://canadiancreditcardfinder.com/data/credit-card-index-2027-q1.csv [R=301,L]
 
 # Canonical URLs end in a slash (astro.config trailingSlash: 'always').
 # 301 /path -> /path/ in one hop when /path/index.html exists and the request is not a file.

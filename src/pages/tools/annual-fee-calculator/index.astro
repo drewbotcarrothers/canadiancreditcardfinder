@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import AnnualFeeCalculator from '../../../components/AnnualFeeCalculator';
+import PlaybookCTA from '../../../components/PlaybookCTA.astro';
+import { authorJsonLd, publisherJsonLd } from '../../../lib/author';
+import { buildBreadcrumbJsonLd } from '../../../lib/breadcrumbs';
+
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const faqs = [
+    {
+        question: 'How much do I need to spend to make a $120 annual fee credit card worth it in Canada?',
+        answer: 'It depends on the earn-rate gap over your $0 alternative. Against a 1.5% no-fee card, a paid card earning 3.5% blended (+2.0% lift) breaks even at $6,000/year ($500/month). If you compare it to a 2%–3% Rogers Red Mastercard, you need a bigger category lift or built-in travel credits/insurance to come out ahead.',
+    },
+    {
+        question: 'Should I count welcome bonuses when deciding if an annual fee is worth it?',
+        answer: 'Count welcome bonuses and First-Year-Free waivers for Year 1 — they frequently make a $120–$250 card hugely profitable in Year 1. Always check Year 2+ ongoing math separately so you know whether to keep the card or downgrade to a $0 card at renewal.',
+    },
+    {
+        question: 'Can my Canadian bank chequing account waive my credit card annual fee?',
+        answer: 'Yes. Premium chequing plans at TD (All-Inclusive), Scotiabank (Ultimate Package), BMO (Premium Plan), and CIBC (Smart Plus) rebate $120–$150/year on eligible credit cards — effectively turning a top Visa Infinite or World Elite card into a $0 card if you already maintain the minimum chequing balance.',
+    },
+    {
+        question: 'How conservatively should I value perks like airport lounges or checked bags?',
+        answer: 'Only count perks you would actually spend money on (or genuinely value). A free Air Canada or WestJet checked bag on a single round trip for two people saves ~$140 in real cash, whereas an unused dining credit or lounge pass you never visit is worth $0.',
+    },
+];
+
+const webAppJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Canadian Credit Card Annual Fee Break-Even Calculator',
+    description:
+        'Calculate the exact monthly and annual spend required for a $120–$799 Canadian annual fee credit card to beat a $0 alternative, including Year-1 welcome bonuses, First-Year-Free waivers, and ongoing credits.',
+    url: canonical,
+    applicationCategory: 'FinanceApplication',
+    operatingSystem: 'Any',
+    inLanguage: 'en-CA',
+    author: authorJsonLd(Astro.site),
+    publisher: publisherJsonLd(Astro.site),
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'CAD' },
+};
+
+const faqJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((faq) => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: { '@type': 'Answer', text: faq.answer },
+    })),
+};
+
+const breadcrumbJsonLd = buildBreadcrumbJsonLd(
+    [
+        { name: 'Home', path: '/' },
+        { name: 'Tools & Calculators', path: '/tools/' },
+        { name: 'Annual Fee Break-Even Calculator', path: '/tools/annual-fee-calculator/' },
+    ],
+    Astro.site,
+);
+---
+
+<BaseLayout
+    title="Credit Card Annual Fee Break-Even Calculator Canada (2027) | Credit Card Finder"
+    description="Is a $120–$799 Canadian credit card annual fee worth it vs. a $0 card? Calculate your exact monthly break-even spend, Year-1 vs. Year-2+ net value, and 5-year difference."
+    image="/og/tool/annual-fee-calculator.png"
+    imageAlt="Canadian Credit Card Annual Fee Break-Even Calculator"
+>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <nav class="mb-6" aria-label="Breadcrumb">
+            <ol class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm">
+                <li>
+                    <a href="/" class="text-gray-500 hover:text-red-600 transition-colors">Home</a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li>
+                    <a href="/tools/" class="text-gray-500 hover:text-red-600 transition-colors">
+                        Tools &amp; Calculators
+                    </a>
+                </li>
+                <li class="text-gray-400">/</li>
+                <li class="text-gray-900 font-medium">Annual Fee Break-Even Calculator</li>
+            </ol>
+        </nav>
+
+        <header class="mb-8">
+            <p class="text-xs font-semibold uppercase tracking-wide text-red-600 mb-2">
+                Free Canadian Credit Card Calculator
+            </p>
+            <h1 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-3">
+                Credit Card Annual Fee Break-Even Calculator (Canada, 2027)
+            </h1>
+            <p class="text-lg text-gray-600 max-w-3xl leading-relaxed">
+                Don’t guess whether a $120, $191.88, or $799 annual fee is worth paying. Model your
+                exact monthly break-even spend against a $0 card across Year 1 (with welcome bonus &amp;
+                FYF waivers) and Year 2+ ongoing.
+            </p>
+        </header>
+
+        <AnnualFeeCalculator client:load />
+
+        <!-- Helpful links -->
+        <section class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a
+                href="/best/first-year-free/"
+                class="bg-white rounded-2xl border border-gray-200 p-5 hover:border-red-300 transition-colors shadow-sm"
+            >
+                <p class="text-xs font-bold uppercase tracking-wide text-red-600 mb-1">Zero Year-1 Fee</p>
+                <h2 class="text-base font-bold text-gray-900 mb-1">First-Year-Free Canadian Cards →</h2>
+                <p class="text-xs text-gray-600">Test $120–$150 Visa Infinite &amp; World Elite cards with $0 fee in Year 1.</p>
+            </a>
+            <a
+                href="/best/no-annual-fee/"
+                class="bg-white rounded-2xl border border-gray-200 p-5 hover:border-red-300 transition-colors shadow-sm"
+            >
+                <p class="text-xs font-bold uppercase tracking-wide text-gray-500 mb-1">Baseline Cards</p>
+                <h2 class="text-base font-bold text-gray-900 mb-1">Best $0 Annual Fee Cards →</h2>
+                <p class="text-xs text-gray-600">See Canada’s highest-earning $0 cards (Rogers Red, Tangerine, Simplii, BMO).</p>
+            </a>
+            <a
+                href="/guides/are-premium-credit-cards-worth-it-canada/"
+                class="bg-white rounded-2xl border border-gray-200 p-5 hover:border-red-300 transition-colors shadow-sm"
+            >
+                <p class="text-xs font-bold uppercase tracking-wide text-gray-500 mb-1">Editorial Guide</p>
+                <h2 class="text-base font-bold text-gray-900 mb-1">Are Premium Credit Cards Worth It? →</h2>
+                <p class="text-xs text-gray-600">Deep dive into bank fee waivers, lounge math, and renewal strategy.</p>
+            </a>
+        </section>
+
+        <!-- FAQs -->
+        <section class="mt-10 bg-white rounded-2xl border border-gray-200 p-6 lg:p-8 shadow-sm mb-10">
+            <h2 class="text-2xl font-bold text-gray-900 mb-5">Frequently Asked Questions</h2>
+            <div class="divide-y divide-gray-100">
+                {faqs.map((faq) => (
+                    <div class="py-4 first:pt-0 last:pb-0">
+                        <h3 class="text-base font-bold text-gray-900 mb-1.5">{faq.question}</h3>
+                        <p class="text-sm text-gray-700 leading-relaxed">{faq.answer}</p>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <PlaybookCTA variant="card" />
+    </div>
+
+    <script type="application/ld+json" set:html={JSON.stringify([webAppJsonLd, faqJsonLd, breadcrumbJsonLd])} />
+</BaseLayout>

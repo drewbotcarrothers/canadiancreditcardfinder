@@ -56,7 +56,7 @@ export default function Header() {
                             </picture>
                         </a>
 
-                        <nav className="hidden md:flex items-center space-x-6">
+                        <nav className="hidden md:flex items-center space-x-4 lg:space-x-5 text-sm lg:text-[15px]">
                             <a
                                 href="/finder/"
                                 className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
@@ -70,16 +70,22 @@ export default function Header() {
                                 Offers
                             </a>
                             <a
+                                href="/store/"
+                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                            >
+                                Stores
+                            </a>
+                            <a
+                                href="/programs/"
+                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                            >
+                                Programs
+                            </a>
+                            <a
                                 href="/guides/"
                                 className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
                             >
                                 Guides
-                            </a>
-                            <a
-                                href="/stacks/"
-                                className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
-                            >
-                                Stacks
                             </a>
                             <a
                                 href="/tools/"
@@ -89,9 +95,9 @@ export default function Header() {
                             </a>
                             <a
                                 href="/playbook/?utm_source=site&utm_medium=cta&utm_campaign=ebook&utm_content=nav"
-                                className="bg-red-600 hover:bg-red-700 text-white font-semibold px-3 py-1.5 rounded-lg transition-colors"
+                                className="bg-red-600 hover:bg-red-700 text-white font-semibold px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap"
                             >
-                                $29 Card Playbook
+                                $29 Playbook
                             </a>
                             <a
                                 href={compareHref}
@@ -147,6 +153,20 @@ export default function Header() {
                                     Card Offers This Month
                                 </a>
                                 <a
+                                    href="/store/"
+                                    className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                    onClick={() => setMobileMenuOpen(false)}
+                                >
+                                    Best Cards by Store
+                                </a>
+                                <a
+                                    href="/programs/"
+                                    className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                    onClick={() => setMobileMenuOpen(false)}
+                                >
+                                    Loyalty Programs
+                                </a>
+                                <a
                                     href="/guides/"
                                     className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
                                     onClick={() => setMobileMenuOpen(false)}
@@ -166,6 +186,20 @@ export default function Header() {
                                     onClick={() => setMobileMenuOpen(false)}
                                 >
                                     All Tools &amp; Calculators
+                                </a>
+                                <a
+                                    href="/tools/merchant-acceptance/"
+                                    className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                    onClick={() => setMobileMenuOpen(false)}
+                                >
+                                    Store &amp; Amex Lookup
+                                </a>
+                                <a
+                                    href="/tools/annual-fee-calculator/"
+                                    className="text-gray-600 hover:text-gray-900 font-medium transition-colors"
+                                    onClick={() => setMobileMenuOpen(false)}
+                                >
+                                    Annual Fee Break-Even Calculator
                                 </a>
                                 <a
                                     href="/tools/credit-card-combo-builder/"

@@ -11,9 +11,9 @@ import { cardNetwork, offerDollarValue } from './networkAndOffers';
 export const OFFERS_CHANGE_NOTE =
     'Offers, fees, and rates change. Confirm the current terms with the issuer before you apply.';
 
-export const CARD_INDEX_EDITION = 'Q4 2026';
+export const CARD_INDEX_EDITION = 'Q1 2027';
 export const CARD_INDEX_PATH = '/data/credit-card-index/';
-export const CARD_INDEX_CSV_PATH = '/data/credit-card-index-2026-q4.csv';
+export const CARD_INDEX_CSV_PATH = '/data/credit-card-index-2027-q1.csv';
 export const CARD_INDEX_EMBED_PATH = '/embed/credit-card-index/';
 export const NO_FX_PATH = '/no-foreign-transaction-fee-credit-cards/';
 export const NO_FX_EMBED_PATH = '/embed/no-fx-fee-cards/';
