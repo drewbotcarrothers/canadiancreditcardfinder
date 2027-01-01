@@ -1,7 +1,7 @@
 /**
  * Paid ebook: The Canadian Credit Card Playbook 2027.
  * Checkout and buyer download URLs come from GitHub Actions repository variables at build time
- * (Hostinger env vars never reach this static FTP build). Paid files are never stored in this repo.
+ * (Hostinger env vars never reach this static FTPS build). Paid files are never stored in this repo.
  */
 export const PLAYBOOK_PATH = '/playbook/';
 export const PLAYBOOK_THANK_YOU_PATH = '/playbook/thank-you/';

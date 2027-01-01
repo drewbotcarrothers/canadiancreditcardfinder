@@ -2,12 +2,14 @@
 
 ## Automatic deploy (current setup)
 
-`.github/workflows/deploy.yml` builds the site on GitHub (Node 22) and uploads `dist/` to Hostinger over FTP:
+`.github/workflows/deploy.yml` builds the site on GitHub (Node 22) and uploads `dist/` to Hostinger over explicit FTPS (FTP over TLS) on port 21:
 
 * Every push to `main` (a merged PR) builds and deploys, live in about 3 minutes.
 * A daily run at 13:30 UTC rebuilds so card-data sheet edits go live without a code change.
 * Pull requests only build, to catch broken builds before merge.
 * It can be run by hand from the Actions tab ("Run workflow").
+
+From 6 January 2027 Hostinger accepts only encrypted FTP. The workflow uses `protocol: ftps` (explicit TLS / `AUTH TLS`). Host, username, password, port, and target folder stay the same. Hostinger does not require a dashboard toggle for this.
 
 It needs these GitHub repo secrets (Settings > Secrets and variables > Actions), taken from hPanel > Files > FTP Accounts:
 
@@ -16,6 +18,8 @@ It needs these GitHub repo secrets (Settings > Secrets and variables > Actions),
 | `FTP_SERVER` | FTP host (IP or `ftp.canadiancreditcardfinder.com`) |
 | `FTP_USERNAME` | FTP username |
 | `FTP_PASSWORD` | FTP password |
+
+The workflow keeps `security: loose` because Hostinger's FTPS certificate is issued for `*.hstgr.io`. Strict hostname checks fail when `FTP_SERVER` is an IP or `ftp.canadiancreditcardfinder.com`.
 
 If the FTP account's root is not the site's `public_html`, set the repo variable `FTP_SERVER_DIR` to the path of `public_html` relative to the FTP root, ending in `/`.
 
@@ -73,6 +77,8 @@ The production output includes:
 * **Missing styles or scripts:** Upload the `_astro/` folder from `dist/`.
 * **Missing images:** Confirm `images/` from `dist/` is on the server.
 * **Stale site:** Clear the browser cache and Hostinger cache if enabled.
+* **FTP deploy fails with `550 SSL/TLS required on the control channel`:** The client is still using plain FTP. The GitHub workflow must keep `protocol: ftps` on port 21.
+* **FTP deploy times out on the control socket:** That is a connection failure to Hostinger FTP, separate from the FTPS protocol change. Confirm port 21 answers and retry the workflow.
 
 ## Future updates
 
@@ -83,7 +89,7 @@ If you deploy manually, rebuild locally and replace the contents of `public_html
 ## Paid ebook (Playbook 2027) variables
 
 The sales page `/playbook/` and the noindexed `/playbook/thank-you/` read checkout and buyer-download URLs at build time.
-Hostinger env vars do not reach this static FTP build, so set these under **GitHub → Settings → Secrets and variables → Actions → Variables**
+Hostinger env vars do not reach this static FTPS build, so set these under **GitHub → Settings → Secrets and variables → Actions → Variables**
 (they must be passed to `npm run build` in `.github/workflows/deploy.yml` with an `env:` block; see the PR description). Leave them empty locally. Paid files are never committed here.
 
 | Variable | Value |

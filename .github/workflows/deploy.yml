@@ -1,6 +1,6 @@
 name: Build and deploy
 
-# Builds the static Astro site on GitHub and uploads dist/ to Hostinger over FTP.
+# Builds the static Astro site on GitHub and uploads dist/ to Hostinger over explicit FTPS (FTP over TLS).
 # - Pull requests: build only (catches broken builds before merge).
 # - Push to main (i.e. a merged PR): build + deploy.
 # - Daily schedule: rebuild + deploy so card-data sheet edits go live without a code change.
@@ -71,14 +71,18 @@ jobs:
           name: dist
           path: dist/
 
-      - name: Upload to Hostinger over FTP
+      - name: Upload to Hostinger over FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ secrets.FTP_SERVER }}
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
-          protocol: ftp
+          # Hostinger requires explicit FTP over TLS from 6 Jan 2027. Same host, port 21, and credentials.
+          protocol: ftps
           port: 21
+          # Hostinger's FTPS certificate is issued for *.hstgr.io, so strict hostname checks fail
+          # when FTP_SERVER is an IP or ftp.<domain>. The action default is already loose.
+          security: loose
           local-dir: ./dist/
           # Folder on the server that serves canadiancreditcardfinder.com, relative to the FTP account root.
           # Set the repo variable FTP_SERVER_DIR if it isn't the FTP root (e.g. domains/canadiancreditcardfinder.com/public_html/).

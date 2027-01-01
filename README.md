@@ -50,4 +50,4 @@ public/
 
 ## Deploy
 
-This site is meant for Hostinger static hosting / GitHub auto-deploy. See [DEPLOYMENT.md](./DEPLOYMENT.md) for the build command and publish directory.
+This site is meant for Hostinger static hosting. GitHub Actions builds the site and uploads `dist/` over explicit FTPS. See [DEPLOYMENT.md](./DEPLOYMENT.md) for secrets, the build command, and the publish directory.
