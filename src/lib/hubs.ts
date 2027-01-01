@@ -353,7 +353,7 @@ export const HUBS: HubDefinition[] = [
         description:
             'Compare Canadian credit cards with airport lounge access in 2027: unlimited Maple Leaf & Centurion Lounges, Visa Airport Companion passes, and fees weighed against visits.',
         intro:
-            'Airport lounge access in Canada splits cleanly into two tiers: mid-fee travel cards ($139–$250) that include 4 to 6 complimentary DragonPass or Priority Pass visits per year, and premium $599–$799 cards with unlimited lounge visits for you and a guest. Before paying extra for lounge access, count how many trips you actually take in a year and verify whether your home airport even has a participating lounge.',
+            'Airport lounge access in Canada splits cleanly into two tiers: mid-fee travel cards ($139–$250) that include 4 to 6 complimentary DragonPass or Priority Pass visits per year, and premium $599–$799 cards with broader lounge access. From January 1, 2027, The Platinum Card from American Express includes a limited number of complimentary Plaza Premium and Priority Pass visits each year unless $20,000 in eligible calendar-year spend unlocks unlimited visits in those programs; other lounges in its collection remain unlimited. Before paying extra for lounge access, count how many trips you actually take in a year and verify whether your home airport even has a participating lounge.',
         navLabel: 'Airport Lounge',
         teaser: 'Complimentary lounge passes, Maple Leaf & Centurion access',
         guideNote:
@@ -365,7 +365,7 @@ export const HUBS: HubDefinition[] = [
             },
             {
                 heading: 'When unlimited lounge cards actually pay off',
-                body: 'Unlimited lounge cards — such as [The Platinum Card from American Express](/card/the-platinum-card/) (Centurion, Priority Pass, Plaza Premium, and Delta Sky Clubs when flying Delta) or the $599 Aeroplan Visa Infinite Privilege / [Amex Aeroplan Reserve](/card/american-express-aeroplan-reserve-card/) (Maple Leaf Lounges in North America) — only make financial sense if you fly frequently, travel with a companion, and also use their annual dining/travel credits and insurance.',
+                body: 'Unlimited lounge cards — such as [The Platinum Card from American Express](/card/the-platinum-card/) (Centurion, Priority Pass, Plaza Premium, and Delta Sky Clubs when flying Delta; from January 1, 2027, complimentary Plaza Premium and Priority Pass visits are limited unless $20,000 in eligible calendar-year spend unlocks unlimited visits in those programs) or the $599 Aeroplan Visa Infinite Privilege / [Amex Aeroplan Reserve](/card/american-express-aeroplan-reserve-card/) (Maple Leaf Lounges in North America) — only make financial sense if you fly frequently, travel with a companion, and also use their annual dining/travel credits and insurance.',
             },
             {
                 heading: 'Watch out for "membership included, visits extra"',
@@ -379,7 +379,7 @@ export const HUBS: HubDefinition[] = [
             },
             {
                 question: 'Can I bring a guest into an airport lounge with my credit card passes?',
-                answer: 'With pass-based programs (like Visa Airport Companion / DragonPass on Passport Visa Infinite + or CIBC Aventura), you can usually use one of your annual passes for a travelling companion. With unlimited lounge cards like [The Platinum Card](/card/the-platinum-card/) or Aeroplan Infinite Privilege, one guest is typically included on the same flight or lounge visit — check the issuer’s current guest policy.',
+                answer: 'With pass-based programs (like Visa Airport Companion / DragonPass on Passport Visa Infinite + or CIBC Aventura), you can usually use one of your annual passes for a travelling companion. With premium lounge cards like [The Platinum Card](/card/the-platinum-card/) or Aeroplan Infinite Privilege, one guest is typically included on the same flight or lounge visit — check the issuer’s current guest policy.',
             },
         ],
     },

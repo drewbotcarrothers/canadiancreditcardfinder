@@ -91,7 +91,7 @@ const PRESETS: readonly PresetCard[] = [
         paidRatePct: 2.0,
         freeRatePct: 1.5,
         monthlySpend: 2500,
-        note: '$200 travel + $200 dining credits + unlimited lounges (~$150+ conservative value).',
+        note: '$200 travel + $200 dining credits + lounges (limited Plaza Premium and Priority Pass visits from January 1, 2027 unless the $20,000 spend unlock applies; ~$150+ conservative value).',
     },
 ];
 

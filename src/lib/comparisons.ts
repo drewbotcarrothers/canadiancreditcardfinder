@@ -1089,9 +1089,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
         shortA: 'Amex Platinum',
         shortB: 'Scotiabank Passport VIP',
         category: 'Premium & Lounges',
-        angle: 'Canada’s top luxury lounge cards: Amex’s Centurion/Plaza Premium unlimited lounge network and hotel elite status ($799/yr) versus Scotiabank’s $250 travel credit, 0% FX fees, and Visa acceptance ($599/yr).',
+        angle: 'Canada’s top luxury lounge cards: Amex’s Global Lounge Collection (limited Plaza Premium visits from January 1, 2027 unless the $20,000 spend unlock applies) and hotel elite status ($799/yr) versus Scotiabank’s $250 travel credit, 0% FX fees, and Visa acceptance ($599/yr).',
         chooseA: [
-            'You want unlimited airport lounge access (Centurion, Priority Pass, Plaza Premium, Delta Sky Club) plus Marriott & Hilton Gold status.',
+            'You want access to Centurion, Priority Pass, Plaza Premium and Delta Sky Club lounges (limited Plaza Premium and Priority Pass visits from January 1, 2027 unless the $20,000 spend unlock applies) plus Marriott & Hilton Gold status.',
             'You will easily use Amex’s annual travel and dining credits and value transferable Membership Rewards.',
             'You do not meet the $150k personal / $200k household Privilege income requirement.',
         ],
@@ -1107,9 +1107,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
         shortA: 'Amex Platinum',
         shortB: 'RBC Avion VIP',
         category: 'Premium & Lounges',
-        angle: 'Luxury travel perks and unlimited lounges ($799/yr) versus RBC’s $399/yr Privilege Visa with 1.25x flat Avion earn and double-value business-class redemptions.',
+        angle: 'Luxury travel perks and Global Lounge Collection access ($799/yr) versus RBC’s $399/yr Privilege Visa with 1.25x flat Avion earn and double-value business-class redemptions.',
         chooseA: [
-            'You fly frequently enough to maximize unlimited lounges, Centurion Lounges, hotel Gold status, and annual dining/travel credits.',
+            'You fly frequently enough to maximize Global Lounge Collection access, Centurion Lounges, hotel Gold status, and annual dining/travel credits.',
             'You do not meet the $200k household income requirement for Privilege.',
         ],
         chooseB: [
@@ -1124,9 +1124,9 @@ export const CURATED_MATCHUPS: readonly CuratedMatchup[] = [
         shortA: 'Amex Platinum',
         shortB: 'Amex Gold Rewards',
         category: 'Premium & Lounges',
-        angle: 'The $799 unlimited-lounge flagship versus the $250 everyday travel workhorse (2x on groceries, gas, drugstores & travel + $100 travel credit + 4 Plaza Premium visits).',
+        angle: 'The $799 premium-lounge flagship versus the $250 everyday travel workhorse (2x on groceries, gas, drugstores & travel + $100 travel credit + 4 Plaza Premium visits).',
         chooseA: [
-            'You fly 6+ times per year, want unlimited lounge access + hotel Gold status, and will spend both annual dining and travel credits.',
+            'You fly 6+ times per year, want Global Lounge Collection access + hotel Gold status, and will spend both annual dining and travel credits.',
         ],
         chooseB: [
             'You want a much lower net fee ($150 after the $100 Amex Travel credit), better everyday 2x multipliers on groceries/gas/drugstores, and 4 lounge visits a year.',
