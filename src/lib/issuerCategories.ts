@@ -536,7 +536,7 @@ export const ISSUER_CATEGORY_PAGES: IssuerCategoryPage[] = [
             'Compare Canada’s best Amex travel cards: Amex Cobalt, Amex Gold Rewards, The Platinum Card, Amex Aeroplan Reserve, and Marriott Bonvoy Amex — all with no published income minimums.',
         intro: 'American Express dominates Canadian travel rewards: 1:1 Membership Rewards transfers to Aeroplan/Avios/Flying Blue, industry-leading airport lounge access on Platinum & Aeroplan Reserve, and no published $60k/$80k income thresholds.',
         editorialAngle:
-            'Earn your points fastest with [Amex Cobalt](/card/american-express-cobalt-card/) (5x food/groceries → 1:1 Aeroplan); add [Amex Gold Rewards](/card/american-express-gold-rewards-card/) ($100 travel credit + 4 Plaza Premium visits) or [The Platinum Card](/card/the-platinum-card/) (unlimited Centurion + Priority Pass lounges + $400 annual credits) for luxury airport perks.',
+            'Earn your points fastest with [Amex Cobalt](/card/american-express-cobalt-card/) (5x food/groceries → 1:1 Aeroplan); add [Amex Gold Rewards](/card/american-express-gold-rewards-card/) ($100 travel credit + 4 Plaza Premium visits) or [The Platinum Card](/card/the-platinum-card/) (unlimited Centurion lounges + limited Priority Pass visits from January 1, 2027 unless the $20,000 spend unlock applies + $400 annual credits) for luxury airport perks.',
         faqs: [
             {
                 question: 'Do Canadian American Express cards have a minimum income requirement?',

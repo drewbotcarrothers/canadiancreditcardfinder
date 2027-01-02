@@ -340,7 +340,7 @@ export const ISSUER_GUIDES: Partial<Record<IssuerHubSlug, IssuerGuide>> = {
                 need: 'Flexible travel and lounge perks',
                 cards: [
                     { slug: 'american-express-gold-rewards-card', note: '2x on travel, gas, groceries and drugstores, plus a $100 annual travel credit and 4 Plaza Premium visits' },
-                    { slug: 'the-platinum-card', note: 'unlimited lounge access, dining and travel credits, and hotel status for frequent flyers' },
+                    { slug: 'the-platinum-card', note: 'Global Lounge Collection access (limited Plaza Premium and Priority Pass visits from January 1, 2027), dining and travel credits, and hotel status for frequent flyers' },
                 ],
             },
             {
